@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-11-28T16:02:13.703Z",
+  "generated_at": "2026-11-28T19:13:21.130Z",
   "version": 1,
   "cards": [
+    {
+      "id": "646a9194cd5f",
+      "category": "release",
+      "tldr": "The Botanist and the Translator, a hand-drawn plant mystery puzzle game, was shown at Team Cherry's presentation.",
+      "why_it_matters": "A hand-drawn puzzle game set on an alien planet, published by Team Cherry, is worth adding to your wishlist. No release date or platforms are confirmed yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Botanist and the Translator",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+        "published_at": "2026-11-28T16:52:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571450/2886770f53477d13623e31461cc511967e1ebf27/header.jpg?t=1795792163",
+        "steam_appid": 5571450,
+        "steam_url": "https://store.steampowered.com/app/5571450/"
+      },
+      "created_at": "2026-11-28T19:13:14.135Z"
+    },
     {
       "id": "529376f77f5a",
       "category": "release",
@@ -112,7 +133,12 @@
         "url": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
         "published_at": "2026-11-27T20:00:00.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date"
+        }
+      ],
       "image": {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
         "steam_appid": 230410,
@@ -1176,23 +1202,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-25T16:26:47.445Z"
-    },
-    {
-      "id": "299bf5c1fa45",
-      "category": "industry",
-      "tldr": "Analyst says console makers are unlikely to cut hardware prices until at least 2028.",
-      "why_it_matters": "Players hoping for cheaper consoles should not expect relief soon, since new DRAM capacity is not expected until then. Hardware buyers may need to plan budgets accordingly.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/analyst-dont-expect-hardware-price-cuts-until-at-least-2028",
-        "published_at": "2026-11-25T13:09:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-25T13:40:20.850Z"
     }
   ]
 }
