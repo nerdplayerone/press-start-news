@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-11-29T13:21:10.796Z",
+  "generated_at": "2026-11-29T16:00:34.668Z",
   "version": 1,
   "cards": [
+    {
+      "id": "b0c5911c6fa6",
+      "category": "release",
+      "tldr": "Reina, a character from Tekken, is launching as downloadable content for Fatal Fury: City of the Wolves on December 17.",
+      "why_it_matters": "Fighting fans can plan to pick up Reina's DLC from December 17, and Season 4 has also been announced. Other details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Fatal Fury: City of the Wolves",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced",
+        "published_at": "2026-11-29T15:48:37.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492040/20f8f1e03649d45e095315cc4a99104dda0364ab/header.jpg?t=1792688653",
+        "steam_appid": 2492040,
+        "steam_url": "https://store.steampowered.com/app/2492040/"
+      },
+      "created_at": "2026-11-29T16:00:21.033Z"
+    },
+    {
+      "id": "69ad128dfe03",
+      "category": "industry",
+      "tldr": "Report: Leaked footage reportedly shows Orca, a cancelled open-world Star Wars game from EA.",
+      "why_it_matters": "The game was cancelled, so there is nothing to buy or wait for. Players can ignore it unless the footage is confirmed.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Orca",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+        "published_at": "2026-11-29T15:32:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-29T16:00:22.316Z"
+    },
+    {
+      "id": "e1bfa3f6981c",
+      "category": "industry",
+      "tldr": "John Romero praises id Software's current Doom work and says he would like to see Quake revisited.",
+      "why_it_matters": "Romero's comments suggest interest in a Quake return, but no announcement is made here, so nothing to wishlist or act on yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+        "published_at": "2026-11-29T13:43:47.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-29T16:00:27.004Z"
+    },
     {
       "id": "e9cb15557799",
       "category": "industry",
@@ -1120,70 +1175,6 @@
         "steam_url": "https://store.steampowered.com/app/1286320/"
       },
       "created_at": "2026-11-25T19:12:49.623Z"
-    },
-    {
-      "id": "1b6eec7fc164",
-      "category": "release",
-      "tldr": "Yooka-Laylee and the Impossible Lair is getting a Definitive Edition, with a Switch 2 version offering better visuals and 120FPS.",
-      "why_it_matters": "Players who missed this platformer can look out for the enhanced re-release. Release dates and pricing are still unknown, so wishlisting is worth considering for now.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Yooka-Laylee and the Impossible Lair",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/yooka-laylee-and-the-impossible-lair-is-getting-a-switch-2-definitive-edition/",
-        "published_at": "2026-11-25T17:09:21.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Gematsu",
-          "url": "https://www.gematsu.com/2026/11/yooka-laylee-and-the-impossible-lair-definitive-edition-announced-for-ps5-switch-2-and-pc"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1777472370",
-        "steam_appid": 846870,
-        "steam_url": "https://store.steampowered.com/app/846870/"
-      },
-      "created_at": "2026-11-25T19:12:52.283Z"
-    },
-    {
-      "id": "2216e6e40ba7",
-      "category": "release",
-      "tldr": "Ubisoft has released a story trailer for Rayman Legends Retold.",
-      "why_it_matters": "Players who enjoy action platformers can get a first look at the story. The rest of the details are still unknown from this summary alone.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Rayman Legends Retold",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/rayman-legends-retold-story-trailer",
-        "published_at": "2026-11-25T17:05:05.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1795183629",
-        "steam_appid": 4084710,
-        "steam_url": "https://store.steampowered.com/app/4084710/"
-      },
-      "created_at": "2026-11-25T19:12:53.514Z"
-    },
-    {
-      "id": "97494126191d",
-      "category": "release",
-      "tldr": "Rockstar's head of development Rob Nelson explains why empathy became a key mechanic in GTA 6.",
-      "why_it_matters": "Players wanting to know how GTA 6's Criminal Profile system works can expect more detail. Still unknown from this piece is how much the system affects gameplay.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/gta-6-empathy-criminal-profile-why-rockstar-added-it-rob-nelson",
-        "published_at": "2026-11-25T16:42:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-25T19:12:57.930Z"
     }
   ]
 }

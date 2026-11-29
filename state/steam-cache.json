@@ -1135,5 +1135,18 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/710254da61a0ab50092d9b8a31155011e7f1fb34/header_alt_assets_27.jpg?t=1795617043",
       "url": "https://store.steampowered.com/app/275850/"
     }
+  },
+  "fatal fury city of the wolves": {
+    "at": "2026-11-29T16:00:33.042Z",
+    "match": {
+      "appid": 2492040,
+      "name": "FATAL FURY: City of the Wolves",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492040/20f8f1e03649d45e095315cc4a99104dda0364ab/header.jpg?t=1792688653",
+      "url": "https://store.steampowered.com/app/2492040/"
+    }
+  },
+  "orca": {
+    "at": "2026-11-29T16:00:34.661Z",
+    "match": null
   }
 }
