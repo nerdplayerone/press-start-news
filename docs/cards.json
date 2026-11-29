@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-11-28T22:00:21.151Z",
+  "generated_at": "2026-11-29T01:32:14.071Z",
   "version": 1,
   "cards": [
+    {
+      "id": "e4d66ddef296",
+      "category": "release",
+      "tldr": "Alien Isolation 2's developers confirm players cannot kill the alien in the game.",
+      "why_it_matters": "Players should expect no way to fight the alien directly, so stealth and evasion remain the only options. Glitch-based despawns are not a legitimate way to remove it.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Alien Isolation 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+        "published_at": "2026-11-29T01:22:19.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665290/21eb5925869fb99fccbc24e682b0db22b9494543/header.jpg?t=1782805186",
+        "steam_appid": 4665290,
+        "steam_url": "https://store.steampowered.com/app/4665290/"
+      },
+      "created_at": "2026-11-29T01:31:57.550Z"
+    },
+    {
+      "id": "510b3396ef62",
+      "category": "release",
+      "tldr": "Subnautica 2 gets its first big update next week, adding a larger leviathan, an amphibious mech suit and more.",
+      "why_it_matters": "Players of Subnautica 2 can expect new content next week, including a revamped mech suit based on the first game's prawn suit. Check the update notes for full details.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Subnautica 2",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+        "published_at": "2026-11-28T22:52:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
+        "steam_appid": 1962700,
+        "steam_url": "https://store.steampowered.com/app/1962700/"
+      },
+      "created_at": "2026-11-29T01:32:02.107Z"
+    },
     {
       "id": "7ef861107236",
       "category": "release",
@@ -18,6 +60,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-28T22:00:13.411Z"
+    },
+    {
+      "id": "05175e40521f",
+      "category": "industry",
+      "tldr": "Rockstar says some GTA 6 players may reject its morality system, which it believes changes what GTA can be.",
+      "why_it_matters": "Players who want a GTA experience without moral consequences should check how much the system affects play. Rockstar says it is designed for those who choose to engage with it.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto VI",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+        "published_at": "2026-11-28T20:46:21.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-29T01:32:05.508Z"
     },
     {
       "id": "646a9194cd5f",
@@ -1134,74 +1193,6 @@
         "steam_url": "https://store.steampowered.com/app/2769570/"
       },
       "created_at": "2026-11-25T16:26:27.986Z"
-    },
-    {
-      "id": "e01f58d34a25",
-      "category": "release",
-      "tldr": "Team Cherry will hold a livestream on 27 November with more details on Silksong's Sea of Sorrow DLC.",
-      "why_it_matters": "The free nautical-themed update is set to add new bosses and areas, so watch the stream if you want details. Most specifics are still unknown until the presentation.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Hollow Knight: Silksong",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update",
-        "published_at": "2026-11-25T15:32:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-        "steam_appid": 1030300,
-        "steam_url": "https://store.steampowered.com/app/1030300/"
-      },
-      "created_at": "2026-11-25T16:26:30.669Z"
-    },
-    {
-      "id": "f2fa439af157",
-      "category": "release",
-      "tldr": "Team Cherry will host a Cherry Time! broadcast on November 27 with announcements and a Silksong expansion.",
-      "why_it_matters": "Hollow Knight: Silksong fans should watch the broadcast, as the free Sea of Sorrow expansion is set to be featured. Details of the announcements are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Hollow Knight: Silksong",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/cherry-time-broadcast-set-for-november-27-featuring-exciting-announcements-and-hollow-knight-silksong-free-expansion-sea-of-sorrow",
-        "published_at": "2026-11-25T15:15:11.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/team-cherry-will-share-an-update-on-silksongs-dlc-on-november-27/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-        "steam_appid": 1030300,
-        "steam_url": "https://store.steampowered.com/app/1030300/"
-      },
-      "created_at": "2026-11-25T16:26:36.009Z"
-    },
-    {
-      "id": "eda4466bac51",
-      "category": "release",
-      "tldr": "Rumour: EA Sports FC 27 will feature John Motson's commentary, recreated with generative AI after his 2023 death.",
-      "why_it_matters": "Players who want authentic commentary may find this appealing, but it is still unknown how the AI voice will sound or how it will be used in the game.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "EA Sports FC 27",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/ea-sports-fc-27-to-resurrect-john-motson-with-help-from-generative-ai-because-apparently-football-games-need-someone-yelling-about-goals-from-beyond-the-grave",
-        "published_at": "2026-11-25T15:12:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1793610006",
-        "steam_appid": 4080220,
-        "steam_url": "https://store.steampowered.com/app/4080220/"
-      },
-      "created_at": "2026-11-25T19:13:03.593Z"
     }
   ]
 }

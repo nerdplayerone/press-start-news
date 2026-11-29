@@ -1099,5 +1099,23 @@
   "of the world": {
     "at": "2026-11-28T22:00:21.146Z",
     "match": null
+  },
+  "alien isolation 2": {
+    "at": "2026-11-29T01:32:11.108Z",
+    "match": {
+      "appid": 4665290,
+      "name": "Alien: Isolation 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665290/21eb5925869fb99fccbc24e682b0db22b9494543/header.jpg?t=1782805186",
+      "url": "https://store.steampowered.com/app/4665290/"
+    }
+  },
+  "subnautica 2": {
+    "at": "2026-11-29T01:32:14.064Z",
+    "match": {
+      "appid": 1962700,
+      "name": "Subnautica 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
+      "url": "https://store.steampowered.com/app/1962700/"
+    }
   }
 }
