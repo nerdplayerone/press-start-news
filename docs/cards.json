@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:32:14.071Z",
+  "generated_at": "2026-11-29T04:16:10.767Z",
   "version": 1,
   "cards": [
     {
@@ -136,6 +136,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-28T13:19:20.431Z"
+    },
+    {
+      "id": "277e78e19888",
+      "category": "release",
+      "tldr": "The Eminence in Shadow: Phantom Echoes, a roguelite action game, is set to launch on May 13, 2027.",
+      "why_it_matters": "A dated roguelite action release gives action fans a clear target to add to their wishlist. Full platform details and pricing are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Eminence in Shadow: Phantom Echoes",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
+        "published_at": "2026-11-28T09:15:56.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900380/a449ff1e67e10568a3161b81d5cb97841d7b8f80/header.jpg?t=1790920138",
+        "steam_appid": 4900380,
+        "steam_url": "https://store.steampowered.com/app/4900380/"
+      },
+      "created_at": "2026-11-29T04:16:07.597Z"
     },
     {
       "id": "59992b622cec",
@@ -1172,27 +1193,6 @@
       ],
       "image": null,
       "created_at": "2026-11-25T19:13:01.653Z"
-    },
-    {
-      "id": "24abf2d3032c",
-      "category": "release",
-      "tldr": "Fable is now set for February 23, 2027, after being pushed back from autumn 2026.",
-      "why_it_matters": "A firm release date means players can plan around it, though the article gives no platform or pricing details yet. Worth wishlisting if you follow Playground's work.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Fable",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/youd-be-nuts-to-take-on-all-of-that-in-the-first-project-and-yet-here-we-are-how-playground-is-finally-making-good-on-an-all-new-fable",
-        "published_at": "2026-11-25T15:48:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/d2ffd7e15a91f3e5485601d3d876988ba3a859d7/header.jpg?t=1788984944",
-        "steam_appid": 2769570,
-        "steam_url": "https://store.steampowered.com/app/2769570/"
-      },
-      "created_at": "2026-11-25T16:26:27.986Z"
     }
   ]
 }
