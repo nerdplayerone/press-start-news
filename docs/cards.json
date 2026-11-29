@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-11-29T10:08:00.088Z",
+  "generated_at": "2026-11-29T13:21:10.796Z",
   "version": 1,
   "cards": [
+    {
+      "id": "e9cb15557799",
+      "category": "industry",
+      "tldr": "A GTA 6 developer says the game needed three versions of every item interaction, slowing development.",
+      "why_it_matters": "It explains part of GTA 6's long development, but no release date or new gameplay details are given. Keep an eye out for official announcements.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+        "published_at": "2026-11-29T10:49:23.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-29T13:21:03.501Z"
+    },
     {
       "id": "e4d66ddef296",
       "category": "release",
@@ -77,6 +94,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-29T01:32:05.508Z"
+    },
+    {
+      "id": "9a13978a62b5",
+      "category": "release",
+      "tldr": "Hello Games confirmed No Man's Sky on PS5 will switch to Sony's new QSSR upscaling technology.",
+      "why_it_matters": "PS5 players can expect a major visual upgrade, though the release timing and exact visual gains are still unknown. Worth watching if you play the game on PlayStation.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "No Man's Sky",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+        "published_at": "2026-11-28T18:02:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/710254da61a0ab50092d9b8a31155011e7f1fb34/header_alt_assets_27.jpg?t=1795617043",
+        "steam_appid": 275850,
+        "steam_url": "https://store.steampowered.com/app/275850/"
+      },
+      "created_at": "2026-11-29T13:21:05.669Z"
     },
     {
       "id": "646a9194cd5f",
@@ -1146,53 +1184,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-25T19:12:57.930Z"
-    },
-    {
-      "id": "4b23c8779327",
-      "category": "release",
-      "tldr": "Paradox's post-apocalyptic grand strategy Afterworld will let players build a tribe from assorted wasteland bands.",
-      "why_it_matters": "Players won't run one unified civilisation, but gather bands by befriending, conquering or absorbing them. Worth watching if you enjoy grand strategy with an unusual twist. Release details remain unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Afterworld",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/paradox-grand-strategy-afterworld-has-a-wasteland-band-mechanic-that-sounds-worryingly-like-a-continent-sized-game-of-the-sims",
-        "published_at": "2026-11-25T16:42:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920230/c64e5771b07cfb2d18f962ff42170bc8ead84453/header.jpg?t=1793200812",
-        "steam_appid": 4920230,
-        "steam_url": "https://store.steampowered.com/app/4920230/"
-      },
-      "created_at": "2026-11-25T19:13:00.254Z"
-    },
-    {
-      "id": "1c9c14fa1e1f",
-      "category": "release",
-      "tldr": "PlayStation Plus Monthly Games for December include Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker.",
-      "why_it_matters": "Subscribers get all three free from 1 December to 4 January, so there's no need to buy them. Worth a look if you want skating, fighting or horror.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
-        "published_at": "2026-11-25T16:30:15.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Gematsu",
-          "url": "https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced"
-        },
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-plus-monthly-games-december-2026"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-11-25T19:13:01.653Z"
     }
   ]
 }
