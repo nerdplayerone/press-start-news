@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-11-30T19:25:39.395Z",
+  "generated_at": "2026-11-30T22:20:34.198Z",
   "version": 1,
   "cards": [
+    {
+      "id": "29b63524e154",
+      "category": "release",
+      "tldr": "Hideo Kojima once considered adding diapers to special editions of his upcoming horror game OD.",
+      "why_it_matters": "Kojima says OD is very scary, but the summary gives no release date, platforms or other details, so it is still unknown when players can try it.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "OD",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
+        "published_at": "2026-11-30T22:07:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-30T22:20:14.856Z"
+    },
+    {
+      "id": "99e19ea8f48b",
+      "category": "industry",
+      "tldr": "Phantom Blade Zero's director says first-month sales beat expectations and new gameplay content is coming.",
+      "why_it_matters": "Action fans who have not bought it yet may want to wait, as more gameplay and stories are promised. Release timing and scope of the new content are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Phantom Blade Zero",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
+        "published_at": "2026-11-30T20:12:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+        "steam_appid": 4115450,
+        "steam_url": "https://store.steampowered.com/app/4115450/"
+      },
+      "created_at": "2026-11-30T22:20:25.453Z"
+    },
+    {
+      "id": "1d48a2b449e9",
+      "category": "release",
+      "tldr": "Gears of War: E-Day's second season adds returning fan-favourite characters, old maps, new modes and a fifth Horde Siege class.",
+      "why_it_matters": "A good time to check out E-Day if you like the series, especially with the nostalgic returns and new Horde content. Some details, like exact dates, are not yet clear.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Gears of War: E-Day",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
+        "published_at": "2026-11-30T19:45:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534",
+        "steam_appid": 3010850,
+        "steam_url": "https://store.steampowered.com/app/3010850/"
+      },
+      "created_at": "2026-11-30T22:20:26.494Z"
+    },
     {
       "id": "d05c36030999",
       "category": "release",
@@ -1130,69 +1189,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-26T22:12:40.291Z"
-    },
-    {
-      "id": "ada7084186df",
-      "category": "industry",
-      "tldr": "EA is dropping seasonal updates for Skate and trimming some live service features.",
-      "why_it_matters": "Skate players should expect more frequent content updates instead of waiting for seasons. Still unknown is which specific features are being removed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Skate",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/ea-removes-live-service-skate-seasons",
-        "published_at": "2026-11-26T20:35:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/79c5a87b61a396cc6e6b69e3a083727f175dea83/header.jpg?t=1788891347",
-        "steam_appid": 3354750,
-        "steam_url": "https://store.steampowered.com/app/3354750/"
-      },
-      "created_at": "2026-11-26T22:12:41.275Z"
-    },
-    {
-      "id": "a57b466f3ec0",
-      "category": "release",
-      "tldr": "HARK THE GHOUL is a Victorian gothic action RPG dungeon crawler with a rat-selling trench-coat character.",
-      "why_it_matters": "It blends free exploration with dungeon crawling in a gothic city, so it suits players who like action RPGs. Release date and platforms are not yet clear from this coverage.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "HARK THE GHOUL",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches",
-        "published_at": "2026-11-26T18:53:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058660/header.jpg?t=1795708876",
-        "steam_appid": 3058660,
-        "steam_url": "https://store.steampowered.com/app/3058660/"
-      },
-      "created_at": "2026-11-26T19:18:40.857Z"
-    },
-    {
-      "id": "287cdc3a4bb1",
-      "category": "release",
-      "tldr": "Space Marine 2 gets a Decimation update adding a new Weekly Clash PvP mode with constricting modifiers.",
-      "why_it_matters": "Players who enjoy Space Marine 2's multiplayer can expect a new weekly PvP mode with rule changes. Details beyond the mode's modifiers are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Space Marine 2",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers",
-        "published_at": "2026-11-26T17:58:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/8ae6d86d7fdb845009a21559eecbed3369fc5140/header_alt_assets_15.jpg?t=1795711428",
-        "steam_appid": 2183900,
-        "steam_url": "https://store.steampowered.com/app/2183900/"
-      },
-      "created_at": "2026-11-26T19:18:50.532Z"
     }
   ]
 }
