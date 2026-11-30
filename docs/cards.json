@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-11-30T10:40:05.774Z",
+  "generated_at": "2026-11-30T13:41:56.283Z",
   "version": 1,
   "cards": [
+    {
+      "id": "30e0e433a08d",
+      "category": "release",
+      "tldr": "Dawn of War 4 has a release time published for players in each region.",
+      "why_it_matters": "Players can now note the exact launch time in their own region. The input gives no other details, so the platforms, price and full scope are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Dawn of War 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/",
+        "published_at": "2026-11-30T13:32:54.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-30T13:41:23.779Z"
+    },
+    {
+      "id": "b76b839aca55",
+      "category": "release",
+      "tldr": "Todd Howard confirms The Elder Scrolls 6: Sentinel is set in Hammerfell and says development is on plan.",
+      "why_it_matters": "Players can now treat Hammerfell as the confirmed setting, but there is still no release window, so this is one to wishlist rather than plan around.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Elder Scrolls 6: Sentinel",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+        "published_at": "2026-11-30T12:53:20.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-11-30T13:41:33.770Z"
+    },
+    {
+      "id": "d73d417aeb1b",
+      "category": "release",
+      "tldr": "Grand Theft Auto 6 has received a major new patch on PlayStation 5 and Xbox Series X/S.",
+      "why_it_matters": "The summary does not list the fixes, so the details are still unknown. Check the full patch notes before deciding whether to install or wait for further updates.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+        "published_at": "2026-11-30T11:17:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-30T13:41:45.786Z"
+    },
+    {
+      "id": "62be7327eb4e",
+      "category": "release",
+      "tldr": "Publisher KRAFTON and developer 5minlab have released seven minutes of gameplay for WPCA: World Phasebound Control Authority.",
+      "why_it_matters": "The footage shows the cooperative supernatural anomaly gameplay in detail. Still unknown from this summary: release date, platforms and price, so wishlist it and watch for a launch announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "WPCA: World Phasebound Control Authority",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay",
+        "published_at": "2026-11-30T09:30:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455810/74aeb4aa8fd0f2beafc6af00ee70975e6e2f7dc6/header.jpg?t=1795749418",
+        "steam_appid": 4455810,
+        "steam_url": "https://store.steampowered.com/app/4455810/"
+      },
+      "created_at": "2026-11-30T13:41:50.399Z"
+    },
     {
       "id": "72e38afd9014",
       "category": "industry",
@@ -1104,82 +1181,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-26T16:22:33.516Z"
-    },
-    {
-      "id": "511ba0b2c862",
-      "category": "release",
-      "tldr": "Playground Games' Fable reboot is set to release early next year after multiple delays.",
-      "why_it_matters": "The reboot has been delayed several times, so the release timing is set but the wider reception is still unknown. Worth keeping on a watchlist if you follow RPGs.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Fable",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/clearly-not-everything-has-gone-well-during-fables-lengthy-creation-says-playground-boss-but-the-original-vision-remains-intact-despite-taking-cues-from-other-rpgs",
-        "published_at": "2026-11-26T12:07:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/d2ffd7e15a91f3e5485601d3d876988ba3a859d7/header.jpg?t=1788984944",
-        "steam_appid": 2769570,
-        "steam_url": "https://store.steampowered.com/app/2769570/"
-      },
-      "created_at": "2026-11-26T13:39:09.962Z"
-    },
-    {
-      "id": "bf070608b97f",
-      "category": "hardware",
-      "tldr": "PlayStation 5 and Xbox Series S/X sales rose in the US ahead of GTA 6's launch, despite higher console prices.",
-      "why_it_matters": "Players weighing a console purchase may find current prices steep, though the surge suggests GTA 6 is a major draw. Price-conscious buyers may want to wait for deals before upgrading.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/playstation-5-xbox-series-s-x-console-hardware-sales-gta-6",
-        "published_at": "2026-11-26T09:40:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-27T13:35:31.424Z"
-    },
-    {
-      "id": "4271e6207dc9",
-      "category": "release",
-      "tldr": "Nintendo has released an overview trailer for the Nintendo Switch 2 Edition of Xenoblade Chronicles 3.",
-      "why_it_matters": "Players wanting a feel for the Switch 2 version can watch the three-minute overview. The summary gives no details on new features or price, so those remain unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Xenoblade Chronicles 3",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/xenoblade-chronicles-3-nintendo-switch-2-edition-overview-trailer",
-        "published_at": "2026-11-26T01:08:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T01:37:45.543Z"
-    },
-    {
-      "id": "b500d070c3a3",
-      "category": "industry",
-      "tldr": "Capcom's dinosaur-fighting hero shooter Exoprimal is shutting down in 2027.",
-      "why_it_matters": "If you missed Exoprimal, there is little reason to start now, as servers close in 2027. Its low player numbers are the reason given for the closure.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Exoprimal",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/capcoms-quirky-dinosaur-fighting-hero-shooter-is-shutting-down-in-2027/",
-        "published_at": "2026-11-25T21:37:51.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1286320/header.jpg?t=1795568630",
-        "steam_appid": 1286320,
-        "steam_url": "https://store.steampowered.com/app/1286320/"
-      },
-      "created_at": "2026-11-25T22:12:50.890Z"
     }
   ]
 }
