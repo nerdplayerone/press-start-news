@@ -1,7 +1,142 @@
 {
-  "generated_at": "2026-11-30T16:22:41.513Z",
+  "generated_at": "2026-11-30T19:25:39.395Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d05c36030999",
+      "category": "release",
+      "tldr": "S-GAME says new gameplay content for Phantom Blade Zero is currently in development.",
+      "why_it_matters": "Action fans wishlisting Phantom Blade Zero can expect more to come, though details of what the content includes are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Phantom Blade Zero",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
+        "published_at": "2026-11-30T19:21:11.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+        "steam_appid": 4115450,
+        "steam_url": "https://store.steampowered.com/app/4115450/"
+      },
+      "created_at": "2026-11-30T19:24:53.598Z"
+    },
+    {
+      "id": "66d9126770be",
+      "category": "industry",
+      "tldr": "BioWare's website now redirects to an EA statement, and fans have archived its 18 years of posts.",
+      "why_it_matters": "Fans can still reach the Mass Effect and Dragon Age blogs and news through the independent archive. The source does not say what BioWare's closure means for future games.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
+        "published_at": "2026-11-30T18:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-30T19:25:01.907Z"
+    },
+    {
+      "id": "b7425aa682b5",
+      "category": "release",
+      "tldr": "Arc Raiders is adding a permanent PvE map condition in December after most surveyed players asked for it.",
+      "why_it_matters": "Players who find the PvPvE fights too harsh can expect a gentler way to play from December. Worth a look if you bounced off the game before.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Arc Raiders",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
+        "published_at": "2026-11-30T17:59:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/41ee6c5c81a5797132879892586465b917acc563/header_alt_assets_9.jpg?t=1794215815",
+        "steam_appid": 1808500,
+        "steam_url": "https://store.steampowered.com/app/1808500/"
+      },
+      "created_at": "2026-11-30T19:25:07.164Z"
+    },
+    {
+      "id": "d371c89b0aac",
+      "category": "release",
+      "tldr": "Rock Paper Shotgun's reviewer says Dawn of War 4 plays as a blobby strategy game on Normal difficulty.",
+      "why_it_matters": "Players who want finesse should note the reviewer found little need for multiple control groups on Normal, so harder settings may matter more. Worth a look for strategy fans.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Warhammer 40,000: Dawn of War 4",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
+        "published_at": "2026-11-30T17:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
+        "steam_appid": 2272360,
+        "steam_url": "https://store.steampowered.com/app/2272360/"
+      },
+      "created_at": "2026-11-30T19:25:08.097Z"
+    },
+    {
+      "id": "6e0d8f559f2c",
+      "category": "release",
+      "tldr": "Arc Raiders is getting PvE content back, and Embark warns early versions may not be perfect.",
+      "why_it_matters": "Players who stepped away over the missing PvE mode may want to revisit the game. Embark says early attempts may miss the mark, so expect rough edges at first.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Arc Raiders",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/",
+        "published_at": "2026-11-30T17:14:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/41ee6c5c81a5797132879892586465b917acc563/header_alt_assets_9.jpg?t=1794215815",
+        "steam_appid": 1808500,
+        "steam_url": "https://store.steampowered.com/app/1808500/"
+      },
+      "created_at": "2026-11-30T19:25:13.217Z"
+    },
+    {
+      "id": "8536a15b5aff",
+      "category": "industry",
+      "tldr": "Yager Development, the German studio behind Spec Ops: The Line, has filed a preliminary insolvency notice.",
+      "why_it_matters": "Players wanting more from the studio's shooter work should watch for news on its future, as the studio's direction and any upcoming projects are now unclear.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+        "published_at": "2026-11-30T16:43:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-30T19:25:22.108Z"
+    },
+    {
+      "id": "3aae63ab2c1b",
+      "category": "release",
+      "tldr": "A demo for Attack on Titan 3 launches on December 1.",
+      "why_it_matters": "Players curious about the action game can try it from December 1. The summary is short, so details beyond the launch date are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Attack on Titan 3",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1",
+        "published_at": "2026-11-30T16:35:26.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-30T19:25:25.404Z"
+    },
     {
       "id": "54ebcd503732",
       "category": "release",
@@ -39,6 +174,23 @@
         "steam_url": "https://store.steampowered.com/app/4260840/"
       },
       "created_at": "2026-11-30T16:22:19.552Z"
+    },
+    {
+      "id": "2179c05ec526",
+      "category": "release",
+      "tldr": "Rockstar has released a large GTA VI update fixing frame rate, bugs, character switching and autosave issues.",
+      "why_it_matters": "If you play GTA VI on Xbox Series X or S, this patch fixes a frame rate glitch that appeared after resuming the game. Worth installing before playing further.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto VI",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
+        "published_at": "2026-11-30T13:40:28.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-11-30T19:25:32.347Z"
     },
     {
       "id": "30e0e433a08d",
@@ -1041,150 +1193,6 @@
         "steam_url": "https://store.steampowered.com/app/2183900/"
       },
       "created_at": "2026-11-26T19:18:50.532Z"
-    },
-    {
-      "id": "dfefcdb8ffdb",
-      "category": "release",
-      "tldr": "The Witcher 3 Remastered has received a new patch with balance changes and technical fixes.",
-      "why_it_matters": "Players of the remaster can expect smoother play and fixes for several bugs. The Songs of the Past expansion is due next year, so more updates may follow.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Witcher 3 Remastered",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/the-witcher-3-remastereds-latest-patch-takes-aim-at-mods-nicking-all-of-geralts-possessions-disappearing-buildings-and-an-outbreak-of-overly-bright-red-npc-leg-areas",
-        "published_at": "2026-11-26T17:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T19:18:55.433Z"
-    },
-    {
-      "id": "c5b4124f8a24",
-      "category": "industry",
-      "tldr": "GTA 6 reportedly sold 32.5 million copies and earned $3.79 billion on its first day.",
-      "why_it_matters": "Analysts say a PC release, which is not yet confirmed, is the main route to bigger sales. Watch for an official PC announcement before expecting it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/this-was-unlike-anything-else-weve-ever-seen-before-but-gta-6s-success-is-limited-by-the-console-install-base-and-its-future-rests-on-pc",
-        "published_at": "2026-11-26T16:53:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T19:18:56.397Z"
-    },
-    {
-      "id": "e0d9b6b9fe63",
-      "category": "release",
-      "tldr": "Analysis suggests GTA 6 can run on Xbox One, handling streaming for the Series S port.",
-      "why_it_matters": "A cross-generation release would widen access for older console owners, but the input gives no release date or confirmed plans, so treat it as unconfirmed for now.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/gta-6-on-xbox-one-is-a-remarkable-feat-according-to-analysis/",
-        "published_at": "2026-11-26T16:34:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T19:19:00.951Z"
-    },
-    {
-      "id": "9601466040fe",
-      "category": "release",
-      "tldr": "GTA 6 reportedly draws some design ideas from Red Dead Redemption 2's honour system.",
-      "why_it_matters": "Suggests GTA 6 may lean into player choice and consequences, a useful thing to note when deciding what to watch for. Details of how the system works are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/aspects-of-gta-6-are-inspired-by-red-dead-redemption-2s-honor-system-because-its-player-agency-was-a-hard-thing-to-ignore-and-walk-away-from/",
-        "published_at": "2026-11-26T16:28:37.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T19:19:02.003Z"
-    },
-    {
-      "id": "ebfc8b7d3b0f",
-      "category": "release",
-      "tldr": "Xbox Free Play Days offers Warhammer 40,000: Mechanicus and Little Rocket Lab to members this weekend.",
-      "why_it_matters": "Game Pass members can try both games free from Thursday to Sunday, so it is a no-cost chance to test Mechanicus before committing to it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Mechanicus",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/11/26/free-play-days-11-26-2026/",
-        "published_at": "2026-11-26T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/673880/header.jpg?t=1747933345",
-        "steam_appid": 673880,
-        "steam_url": "https://store.steampowered.com/app/673880/"
-      },
-      "created_at": "2026-11-27T16:22:07.970Z"
-    },
-    {
-      "id": "963b96fb6b75",
-      "category": "release",
-      "tldr": "HARK THE GHOUL has a set launch date of January 21, 2027, across five platforms including PC.",
-      "why_it_matters": "A dungeon crawler now has a firm date and multiple platforms, so wishlist it if you like dungeon crawlers. Full details beyond the summary are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "HARK THE GHOUL",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/hark-the-ghoul-launches-january-21-2027-for-ps5-xbox-series-switch-2-switch-and-pc",
-        "published_at": "2026-11-26T15:50:27.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058660/header.jpg?t=1795708876",
-        "steam_appid": 3058660,
-        "steam_url": "https://store.steampowered.com/app/3058660/"
-      },
-      "created_at": "2026-11-26T16:21:52.281Z"
-    },
-    {
-      "id": "0a0783cb3faf",
-      "category": "industry",
-      "tldr": "Report: GTA 6 reportedly drew more livestream viewers in its first week than several major games combined.",
-      "why_it_matters": "Strong streaming numbers suggest wide interest in Rockstar's open-world crime game, but the report gives no details on sales or release timing. Keep an eye on official announcements.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-first-week-hours-watched-record",
-        "published_at": "2026-11-26T15:32:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T19:19:04.733Z"
-    },
-    {
-      "id": "719fecde25d5",
-      "category": "release",
-      "tldr": "Rockstar's GTA VI features a fictional Florida that feels more lifelike than any previous setting in the series.",
-      "why_it_matters": "Players who value open worlds should expect dense city life, enterable buildings and wildlife areas beyond Vice City. Worth tracking for any release details.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/entertainment/1042629/gta-6-city-design",
-        "published_at": "2026-11-26T15:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T16:22:03.861Z"
     }
   ]
 }
