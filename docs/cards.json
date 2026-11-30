@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-11-30T01:41:14.788Z",
+  "generated_at": "2026-11-30T04:36:47.218Z",
   "version": 1,
   "cards": [
+    {
+      "id": "72e38afd9014",
+      "category": "industry",
+      "tldr": "Ratatan has sold more than 200,000 copies worldwide, according to its publisher.",
+      "why_it_matters": "A rhythm roguelike action game reaching this milestone shows it has an audience. Action fans wanting a rhythm-based twist may find it worth a look.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Ratatan",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000",
+        "published_at": "2026-11-30T03:43:44.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/c9c9c3ca114d41226c6007e4ebf9c1f3256b4d78/header.jpg?t=1792489489",
+        "steam_appid": 2949320,
+        "steam_url": "https://store.steampowered.com/app/2949320/"
+      },
+      "created_at": "2026-11-30T04:36:40.959Z"
+    },
     {
       "id": "9e6d14149235",
       "category": "release",
@@ -180,7 +201,12 @@
         "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
         "published_at": "2026-11-28T22:52:00.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
+        }
+      ],
       "image": {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
         "steam_appid": 1962700,
@@ -1154,23 +1180,6 @@
         "steam_url": "https://store.steampowered.com/app/1286320/"
       },
       "created_at": "2026-11-25T22:12:50.890Z"
-    },
-    {
-      "id": "a4419a236fc5",
-      "category": "release",
-      "tldr": "CD Projekt Red says The Witcher 4 will launch on Xbox on day one, despite a Sony marketing agreement.",
-      "why_it_matters": "Xbox players can expect The Witcher 4 at launch rather than waiting for a later port, though no launch date or details are given yet.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement/",
-        "published_at": "2026-11-25T20:35:31.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-25T22:12:56.099Z"
     }
   ]
 }
