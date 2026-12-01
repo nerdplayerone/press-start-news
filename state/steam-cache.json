@@ -1244,5 +1244,89 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2856450/b3527a7183bca76826b7a5f3db2b9f9d586c4138/header.jpg?t=1746057103",
       "url": "https://store.steampowered.com/app/2856450/"
     }
+  },
+  "kirby and the world beyond": {
+    "at": "2026-12-01T14:25:37.546Z",
+    "match": null
+  },
+  "helldivers 2": {
+    "at": "2026-12-01T14:25:40.411Z",
+    "match": {
+      "appid": 553850,
+      "name": "HELLDIVERS™ 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
+      "url": "https://store.steampowered.com/app/553850/"
+    }
+  },
+  "demon turf": {
+    "at": "2026-12-01T14:25:41.914Z",
+    "match": null
+  },
+  "voivod the nuclear warrior": {
+    "at": "2026-12-01T14:25:44.885Z",
+    "match": {
+      "appid": 3589910,
+      "name": "Voivod: The Nuclear Warrior",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589910/27aaa59ce5576b4a98de3a84c15c0eac236debed/header.jpg?t=1796131408",
+      "url": "https://store.steampowered.com/app/3589910/"
+    }
+  },
+  "junkers": {
+    "at": "2026-12-01T14:25:47.885Z",
+    "match": {
+      "appid": 5166210,
+      "name": "JUNKERS",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166210/b809b8101bb88a815150e604e09c958d194ab5bd/header.jpg?t=1796124796",
+      "url": "https://store.steampowered.com/app/5166210/"
+    }
+  },
+  "ironwing valiant": {
+    "at": "2026-12-01T14:25:49.381Z",
+    "match": null
+  },
+  "bloodbreaker labyrinth of the witch": {
+    "at": "2026-12-01T14:25:52.387Z",
+    "match": {
+      "appid": 3530380,
+      "name": "Bloodbreaker: Labyrinth of the Witch",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530380/fea41506f702339f68eaf8d60e24535d8a3d6721/header.jpg?t=1796131390",
+      "url": "https://store.steampowered.com/app/3530380/"
+    }
+  },
+  "little cheese works": {
+    "at": "2026-12-01T14:25:55.405Z",
+    "match": {
+      "appid": 2527940,
+      "name": "Little Cheese Works",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527940/header.jpg?t=1796131891",
+      "url": "https://store.steampowered.com/app/2527940/"
+    }
+  },
+  "virtue and a sledgehammer": {
+    "at": "2026-12-01T14:25:58.424Z",
+    "match": {
+      "appid": 3743260,
+      "name": "Virtue and a Sledgehammer",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3743260/93488f22c9da9e61dd2b9092d149695bcc846e71/header.jpg?t=1793197089",
+      "url": "https://store.steampowered.com/app/3743260/"
+    }
+  },
+  "astercord": {
+    "at": "2026-12-01T14:26:01.423Z",
+    "match": {
+      "appid": 3455340,
+      "name": "ASTERCORD",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3455340/b3d65eae52b32043cbdfd38a036ce0c063fea7e2/header.jpg?t=1796119259",
+      "url": "https://store.steampowered.com/app/3455340/"
+    }
+  },
+  "gentleman s violence": {
+    "at": "2026-12-01T14:26:04.412Z",
+    "match": {
+      "appid": 4204610,
+      "name": "Gentleman's Violence",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4204610/960e3be83805e272500eb14c63a1604ae8c9e442/header.jpg?t=1788113531",
+      "url": "https://store.steampowered.com/app/4204610/"
+    }
   }
 }

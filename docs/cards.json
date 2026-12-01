@@ -1,7 +1,226 @@
 {
-  "generated_at": "2026-12-01T11:29:48.169Z",
+  "generated_at": "2026-12-01T14:26:04.420Z",
   "version": 1,
   "cards": [
+    {
+      "id": "a3fe60590433",
+      "category": "release",
+      "tldr": "Kirby and the World Beyond is set to launch for Switch 2 on March 4, 2027.",
+      "why_it_matters": "A platformer release date for Switch 2 is now confirmed, so action fans can add it to their wishlist. Details beyond the launch date are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Kirby and the World Beyond",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027",
+        "published_at": "2026-12-01T14:04:59.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T14:24:43.549Z"
+    },
+    {
+      "id": "6a2a7b7dfe34",
+      "category": "release",
+      "tldr": "Helldivers 2 is adding a new Essential Warbond called Helldrivers, arriving on 8 December.",
+      "why_it_matters": "A compact two-page Warbond of weapons, armour and items to unlock. Worth a look if you play Helldivers 2 regularly, as the smaller unlock path may be quicker to finish.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Helldivers 2",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
+        "published_at": "2026-12-01T14:00:13.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
+        "steam_appid": 553850,
+        "steam_url": "https://store.steampowered.com/app/553850/"
+      },
+      "created_at": "2026-12-01T14:24:48.974Z"
+    },
+    {
+      "id": "b294e1d3e58c",
+      "category": "release",
+      "tldr": "Demon Turf is coming to Switch 2 on December 22 as a Nintendo Switch 2 Edition.",
+      "why_it_matters": "Players who want a fast action platformer on Switch 2 can plan to pick it up on its December 22 release date.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Demon Turf",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22",
+        "published_at": "2026-12-01T14:00:05.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T14:24:50.619Z"
+    },
+    {
+      "id": "abf09f37aa3b",
+      "category": "release",
+      "tldr": "Voivod: The Nuclear Warrior, a side-scrolling action adventure, has a launch date of January 26, 2027.",
+      "why_it_matters": "Action and Metroidvania fans can now mark the date. The summary is cut short, so platforms beyond PlayStation 5 and the wider feature list are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Voivod: The Nuclear Warrior",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/voivod-the-nuclear-warrior-launches-january-26-2027",
+        "published_at": "2026-12-01T13:42:04.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589910/27aaa59ce5576b4a98de3a84c15c0eac236debed/header.jpg?t=1796131408",
+        "steam_appid": 3589910,
+        "steam_url": "https://store.steampowered.com/app/3589910/"
+      },
+      "created_at": "2026-12-01T14:24:58.191Z"
+    },
+    {
+      "id": "4062b28048fc",
+      "category": "release",
+      "tldr": "Co-op demolition and exploration game JUNKERS has been announced for PC by ROGUE GERBIL STUDIO.",
+      "why_it_matters": "A new co-op PC title with demolition and exploration is now on the radar, though further details on features and release timing are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "JUNKERS",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/co-op-demolition-and-exploration-game-junkers-announced-for-pc",
+        "published_at": "2026-12-01T13:35:14.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166210/b809b8101bb88a815150e604e09c958d194ab5bd/header.jpg?t=1796124796",
+        "steam_appid": 5166210,
+        "steam_url": "https://store.steampowered.com/app/5166210/"
+      },
+      "created_at": "2026-12-01T14:25:06.059Z"
+    },
+    {
+      "id": "5446c8810f5c",
+      "category": "release",
+      "tldr": "Ironwing Valiant's public playtest for Record of Astera has been updated with new mechs and arena fights.",
+      "why_it_matters": "Players interested in mecha action RPGs can try the new content now. The summary is brief, so details on platforms and how long the playtest runs are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Ironwing Valiant",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/ironwing-valiant-record-of-astera-public-playtest-updated-with-new-mechs-arena-fights-more",
+        "published_at": "2026-12-01T13:32:08.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T14:25:10.795Z"
+    },
+    {
+      "id": "8ce84ec7df2f",
+      "category": "release",
+      "tldr": "Bloodbreaker: Labyrinth of the Witch has a July 2027 launch date across PS5, Xbox Series, Switch 2, Switch and PC.",
+      "why_it_matters": "A side-scrolling action adventure with metroidvania roots now has a firm release window to wishlist. Full details on gameplay and pricing are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Bloodbreaker: Labyrinth of the Witch",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bloodbreaker-labyrinth-of-the-witch-launches-in-july-2027-for-ps5-xbox-series-switch-2-switch-and-pc",
+        "published_at": "2026-12-01T13:24:15.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530380/fea41506f702339f68eaf8d60e24535d8a3d6721/header.jpg?t=1796131390",
+        "steam_appid": 3530380,
+        "steam_url": "https://store.steampowered.com/app/3530380/"
+      },
+      "created_at": "2026-12-01T14:25:12.333Z"
+    },
+    {
+      "id": "fb0d1a2725eb",
+      "category": "release",
+      "tldr": "Cooperative action game Little Cheese Works is set to launch for PC via Steam in 2027.",
+      "why_it_matters": "Players who enjoy co-op action games can add it to their wishlist now. The exact release date and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Little Cheese Works",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/little-cheese-works-launches-in-2027",
+        "published_at": "2026-12-01T13:22:05.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527940/header.jpg?t=1796131891",
+        "steam_appid": 2527940,
+        "steam_url": "https://store.steampowered.com/app/2527940/"
+      },
+      "created_at": "2026-12-01T14:25:15.984Z"
+    },
+    {
+      "id": "c61feeb95321",
+      "category": "release",
+      "tldr": "Eurogamer reviews Virtue and a Sledgehammer, a game where the player smashes many robots in a forest setting.",
+      "why_it_matters": "A reviewer found the robot-smashing violence the best part, so action fans may find it worth a look. The review's verdict is not clear from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Virtue and a Sledgehammer",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/virtue-and-a-sledgehammer-review",
+        "published_at": "2026-12-01T12:45:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3743260/93488f22c9da9e61dd2b9092d149695bcc846e71/header.jpg?t=1793197089",
+        "steam_appid": 3743260,
+        "steam_url": "https://store.steampowered.com/app/3743260/"
+      },
+      "created_at": "2026-12-01T14:25:32.286Z"
+    },
+    {
+      "id": "f6ff0b19bc7f",
+      "category": "release",
+      "tldr": "FuRyu has announced ASTERCORD, a Soulslike action game coming to PC.",
+      "why_it_matters": "A new Soulslike for PC is worth adding to your wishlist if you enjoy punishing action games. Release date and other details are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "ASTERCORD",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc",
+        "published_at": "2026-12-01T12:43:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3455340/b3d65eae52b32043cbdfd38a036ce0c063fea7e2/header.jpg?t=1796119259",
+        "steam_appid": 3455340,
+        "steam_url": "https://store.steampowered.com/app/3455340/"
+      },
+      "created_at": "2026-12-01T14:25:34.090Z"
+    },
+    {
+      "id": "55a7d64b3cc8",
+      "category": "release",
+      "tldr": "Gun-fu first-person shooter Gentleman's Violence is set to launch on PC via Steam in late 2027.",
+      "why_it_matters": "Shooter fans can wishlist it on Steam now. The summary is cut off, so details on gameplay and the developer are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Gentleman's Violence",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/gun-fu-first-person-shooter-gentlemans-violence-launches-in-late-2027",
+        "published_at": "2026-12-01T12:41:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4204610/960e3be83805e272500eb14c63a1604ae8c9e442/header.jpg?t=1788113531",
+        "steam_appid": 4204610,
+        "steam_url": "https://store.steampowered.com/app/4204610/"
+      },
+      "created_at": "2026-12-01T14:25:35.677Z"
+    },
     {
       "id": "61076b8e9b0e",
       "category": "hardware",
@@ -945,242 +1164,6 @@
         "steam_url": "https://store.steampowered.com/app/230410/"
       },
       "created_at": "2026-11-28T10:07:04.536Z"
-    },
-    {
-      "id": "71ca0ee7448c",
-      "category": "release",
-      "tldr": "Yooka-Laylee and the Impossible Lair: Definitive Edition will not launch on Xbox Series X/S consoles.",
-      "why_it_matters": "Xbox Series X/S owners cannot get this version. The studio cites technical challenges and costs, so Xbox players should look at other platforms if they want to play.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
-        "published_at": "2026-11-27T19:08:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1777472370",
-        "steam_appid": 846870,
-        "steam_url": "https://store.steampowered.com/app/846870/"
-      },
-      "created_at": "2026-11-27T22:12:44.861Z"
-    },
-    {
-      "id": "aca29c33d93c",
-      "category": "release",
-      "tldr": "Hollow Knight: Silksong is getting a free expansion called Sea of Sorrow, due in two weeks.",
-      "why_it_matters": "Players who already own Silksong get new content at no cost, so there is nothing to buy. Worth checking the update once it lands.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Hollow Knight: Silksong",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/silksong-is-getting-a-free-expansion-its-first-content-update-since-launch-in-2-weeks/",
-        "published_at": "2026-11-27T16:31:53.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-        "steam_appid": 1030300,
-        "steam_url": "https://store.steampowered.com/app/1030300/"
-      },
-      "created_at": "2026-11-27T19:15:42.790Z"
-    },
-    {
-      "id": "68f668a81bad",
-      "category": "release",
-      "tldr": "A model painter demo for Warhammer 40,000: Dawn of War 4 is out a week before launch.",
-      "why_it_matters": "Players can try the Basic and Advanced painters for Orks, Necrons, Space Marines and Adeptus Mechanicus before buying. Useful if you care about army customisation in the strategy game.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Dawn of War 4",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield",
-        "published_at": "2026-11-27T16:31:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
-        "steam_appid": 2272360,
-        "steam_url": "https://store.steampowered.com/app/2272360/"
-      },
-      "created_at": "2026-11-27T19:15:43.700Z"
-    },
-    {
-      "id": "4aeb3e776c09",
-      "category": "release",
-      "tldr": "Glagstone, an eerie 1-bit city-builder first made for Playdate, is heading to Steam.",
-      "why_it_matters": "Fans of atmospheric, story-driven management games can add it to their wishlist. No release date or platforms beyond Steam are given yet, so watch for those details.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Glagstone",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics",
-        "published_at": "2026-11-27T15:22:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4198840/ba1bdd69ce933cad96add3a4ad5c12b96ccee285/header.jpg?t=1792420251",
-        "steam_appid": 4198840,
-        "steam_url": "https://store.steampowered.com/app/4198840/"
-      },
-      "created_at": "2026-11-27T16:21:24.646Z"
-    },
-    {
-      "id": "1b79c91f5669",
-      "category": "release",
-      "tldr": "Hollow Knight: Silksong's free expansion Sea of Sorrow launches on December 11, adding new areas and bosses.",
-      "why_it_matters": "Silksong players get new areas and bosses at no cost on December 11. Sources also hint at a fishing minigame, though this is not yet confirmed.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Hollow Knight: Silksong",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11",
-        "published_at": "2026-11-27T15:11:41.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame"
-        },
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month/"
-        },
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-        "steam_appid": 1030300,
-        "steam_url": "https://store.steampowered.com/app/1030300/"
-      },
-      "created_at": "2026-11-27T16:21:26.308Z"
-    },
-    {
-      "id": "c8aa4b504432",
-      "category": "release",
-      "tldr": "Team Cherry Presents and Makoto Koji announced The Botanist and the Translator, a plant mystery adventure for PC.",
-      "why_it_matters": "A PC release from a new Team Cherry publishing label, so watch for a release date and platform details. Summary is brief, so further specifics are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Botanist and the Translator",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-makoto-koji-announce-plant-mystery-adventure-game-the-botanist-and-the-translator-for-pc",
-        "published_at": "2026-11-27T15:10:07.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571450/2886770f53477d13623e31461cc511967e1ebf27/header.jpg?t=1795792163",
-        "steam_appid": 5571450,
-        "steam_url": "https://store.steampowered.com/app/5571450/"
-      },
-      "created_at": "2026-11-27T16:21:27.999Z"
-    },
-    {
-      "id": "97faffc4a458",
-      "category": "release",
-      "tldr": "Report: Radio Rain, a moody platform adventure from Studio Stobie, has been announced for PC.",
-      "why_it_matters": "Fans of Hollow Knight may want to note this new title from Team Cherry Presents, its new publishing label. Release date and further details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Radio Rain",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-studio-stobie-announce-moody-platform-adventure-game-radio-rain-for-pc",
-        "published_at": "2026-11-27T15:08:06.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960150/13c7eb0307b7d3e5ffcd8310e62328f35fbcd4ab/header.jpg?t=1795792131",
-        "steam_appid": 4960150,
-        "steam_url": "https://store.steampowered.com/app/4960150/"
-      },
-      "created_at": "2026-11-27T16:21:29.773Z"
-    },
-    {
-      "id": "20af18524fac",
-      "category": "hardware",
-      "tldr": "Keychron's G6 HE gaming mouse uses magnetic Hall effect switches, offering a cheaper rival to Logitech's Superstrike.",
-      "why_it_matters": "Players wanting adjustable click depth may find this a budget option, but the review flags a significant flaw, so check it before buying. Relevant for mouse shoppers.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions",
-        "published_at": "2026-11-27T14:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-27T16:21:46.819Z"
-    },
-    {
-      "id": "7ec8b61cf2d0",
-      "category": "release",
-      "tldr": "Grand Theft Auto VI's story ends differently from earlier GTA games, without leaving the open world free to explore afterwards.",
-      "why_it_matters": "Players used to finishing GTA and roaming on will find a more closed ending here. Not yet announced whether post-credits play is included in any form.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
-        "published_at": "2026-11-27T13:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-27T13:34:59.723Z"
-    },
-    {
-      "id": "aae19d0e8159",
-      "category": "release",
-      "tldr": "Fatshark has released new public modding tools for Warhammer: Vermintide 2, for custom levels, models and animations.",
-      "why_it_matters": "Vermintide 2 players can expect more user-made content, since the tools match the ones Fatshark uses for official levels and characters. Worth checking out if you enjoy co-op action.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer: Vermintide 2",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-        "published_at": "2026-11-27T12:52:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg?t=1764008361",
-        "steam_appid": 552500,
-        "steam_url": "https://store.steampowered.com/app/552500/"
-      },
-      "created_at": "2026-11-27T13:35:10.621Z"
-    },
-    {
-      "id": "162325a40f4c",
-      "category": "release",
-      "tldr": "The Streamer's Alt Account Labyrinth launches on PC on January 29, 2027, with a Switch version coming later.",
-      "why_it_matters": "A dungeon RPG and visual novel hybrid with a set PC date, so PC players can plan around January 2027. No Switch date is given yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Streamer's Alt Account Labyrinth",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/the-streamers-alt-account-labyrinth-launches-january-29-2027-for-pc-later-for-switch",
-        "published_at": "2026-11-27T12:15:42.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078190/3494aeccdf81b2336c5ce5d592890d7c5afc15c8/header.jpg?t=1795781459",
-        "steam_appid": 4078190,
-        "steam_url": "https://store.steampowered.com/app/4078190/"
-      },
-      "created_at": "2026-11-28T04:15:29.979Z"
     }
   ]
 }
