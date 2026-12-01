@@ -1,7 +1,129 @@
 {
-  "generated_at": "2026-12-01T14:26:04.420Z",
+  "generated_at": "2026-12-01T17:06:55.365Z",
   "version": 1,
   "cards": [
+    {
+      "id": "cc18acaeddd3",
+      "category": "industry",
+      "tldr": "Report: Microsoft is close to selling Arkane Lyon, the Dishonored studio also working on Blade.",
+      "why_it_matters": "Blade's development future is uncertain while the studio changes hands, so players should wait for confirmation of the buyer and any effect on the game before expecting a release.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Blade",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+        "published_at": "2026-12-01T17:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T17:05:52.065Z"
+    },
+    {
+      "id": "67222783d939",
+      "category": "release",
+      "tldr": "Capcom says it is using community feedback to shape the Monster Hunter Wilds expansion, Ascendance.",
+      "why_it_matters": "Players who bounced off the base game over difficulty or performance may want to wait and see whether Ascendance fixes those issues. Specific changes are not detailed yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Monster Hunter Wilds",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
+        "published_at": "2026-12-01T16:22:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1787549555",
+        "steam_appid": 2246340,
+        "steam_url": "https://store.steampowered.com/app/2246340/"
+      },
+      "created_at": "2026-12-01T17:05:53.850Z"
+    },
+    {
+      "id": "54e105a1039a",
+      "category": "release",
+      "tldr": "Elta: Defy All Gods, an action-platformer, is slated for release on February 2, 2027.",
+      "why_it_matters": "A metroidvania-style action game with melee combat and a dragon companion, worth adding to your wishlist if you enjoy action platformers.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Elta: Defy All Gods",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/01/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
+        "published_at": "2026-12-01T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/b6b5c2d1f413b7b1d300d652ca9ff5679d47249f/header_alt_assets_0.jpg?t=1794230229",
+        "steam_appid": 2659410,
+        "steam_url": "https://store.steampowered.com/app/2659410/"
+      },
+      "created_at": "2026-12-01T17:06:01.104Z"
+    },
+    {
+      "id": "4e042c346226",
+      "category": "release",
+      "tldr": "Second Stone, an action RPG, is coming to PlayStation 5, Xbox Series and Switch 2.",
+      "why_it_matters": "Players of action RPGs on these consoles can add it to their watchlist. The full release details beyond the listed platforms are not yet confirmed in this report.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Second Stone",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/second-stone-adds-ps5-xbox-series-and-switch-2-versions",
+        "published_at": "2026-12-01T15:31:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557360/926a126d96cc9d06185873320eb27098c0519bbd/header.jpg?t=1794989265",
+        "steam_appid": 3557360,
+        "steam_url": "https://store.steampowered.com/app/3557360/"
+      },
+      "created_at": "2026-12-01T17:06:06.552Z"
+    },
+    {
+      "id": "c74d60d12515",
+      "category": "release",
+      "tldr": "Second Stone, an exploration-heavy action RPG from Skyward Entertainment, has been announced for PS5.",
+      "why_it_matters": "A PS5 release is now confirmed, so action RPG fans can add it to their wishlist. Release date and price are not covered in this announcement.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Second Stone",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/",
+        "published_at": "2026-12-01T15:15:59.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557360/926a126d96cc9d06185873320eb27098c0519bbd/header.jpg?t=1794989265",
+        "steam_appid": 3557360,
+        "steam_url": "https://store.steampowered.com/app/3557360/"
+      },
+      "created_at": "2026-12-01T17:06:18.553Z"
+    },
+    {
+      "id": "e681783e6aa3",
+      "category": "industry",
+      "tldr": "PC Gamer looks back at the making of Call of Duty: Infinite Warfare, a campaign that was heavily downvoted.",
+      "why_it_matters": "A retrospective on development, not news of a new release. Players wanting a shooter with an unusual story may find it worth revisiting, though no new details are given here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Call of Duty: Infinite Warfare",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/call-of-duty/the-making-of-infinite-warfare-call-of-dutys-most-daring-and-downvoted-campaign-i-think-that-the-folks-at-infinity-ward-probably-thought-i-was-a-little-crazy-when-i-came-in/",
+        "published_at": "2026-12-01T14:48:22.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292730/header.jpg?t=1755558170",
+        "steam_appid": 292730,
+        "steam_url": "https://store.steampowered.com/app/292730/"
+      },
+      "created_at": "2026-12-01T17:06:24.845Z"
+    },
     {
       "id": "a3fe60590433",
       "category": "release",
@@ -18,6 +140,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-01T14:24:43.549Z"
+    },
+    {
+      "id": "fe12dc5d1c8b",
+      "category": "release",
+      "tldr": "Nintendo has confirmed a March release date for Kirby and the World Beyond, a 3D Kirby platformer.",
+      "why_it_matters": "Players should note the March date and watch for details on the special Joy-Con controllers announced alongside it. It is a platformer rather than a shooter, so relevance is moderate.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Kirby and the World Beyond",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+        "published_at": "2026-12-01T14:04:32.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T17:06:32.331Z"
     },
     {
       "id": "6a2a7b7dfe34",
@@ -77,6 +216,23 @@
         "steam_url": "https://store.steampowered.com/app/3589910/"
       },
       "created_at": "2026-12-01T14:24:58.191Z"
+    },
+    {
+      "id": "4fac91474722",
+      "category": "release",
+      "tldr": "Report: GTA 6 reportedly took 40% of all playtime on PS5 and Xbox Series X/S in its launch week.",
+      "why_it_matters": "Shows how completely the game dominated console play at launch, though the playtime figure is unconfirmed. Players interested in it can already buy it, so no wait is needed.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+        "published_at": "2026-12-01T13:37:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T17:06:37.721Z"
     },
     {
       "id": "4062b28048fc",
@@ -268,7 +424,12 @@
         "url": "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-window-with-the-massive-oblivion-remake-mod-set-to-arrive-early-next-year",
         "published_at": "2026-12-01T10:07:30.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/"
+        }
+      ],
       "image": null,
       "created_at": "2026-12-01T11:29:17.822Z"
     },
@@ -999,171 +1160,6 @@
         "steam_url": "https://store.steampowered.com/app/275850/"
       },
       "created_at": "2026-11-29T13:21:05.669Z"
-    },
-    {
-      "id": "646a9194cd5f",
-      "category": "release",
-      "tldr": "The Botanist and the Translator, a hand-drawn plant mystery puzzle game, was shown at Team Cherry's presentation.",
-      "why_it_matters": "A hand-drawn puzzle game set on an alien planet, published by Team Cherry, is worth adding to your wishlist. No release date or platforms are confirmed yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Botanist and the Translator",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-        "published_at": "2026-11-28T16:52:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571450/2886770f53477d13623e31461cc511967e1ebf27/header.jpg?t=1795792163",
-        "steam_appid": 5571450,
-        "steam_url": "https://store.steampowered.com/app/5571450/"
-      },
-      "created_at": "2026-11-28T19:13:14.135Z"
-    },
-    {
-      "id": "529376f77f5a",
-      "category": "release",
-      "tldr": "PC Gamer argues that Last Flag, a team-based capture-the-flag shooter, is one of 2026's most innovative shooters.",
-      "why_it_matters": "Players who enjoy team shooters may want to check Last Flag out, though the article calls it imperfect and gives no detail on its mechanics here.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Last Flag",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/",
-        "published_at": "2026-11-28T15:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2721340/781fa029773e4e21dd851bfcb2088745212db4d6/header.jpg?t=1783701237",
-        "steam_appid": 2721340,
-        "steam_url": "https://store.steampowered.com/app/2721340/"
-      },
-      "created_at": "2026-11-28T16:02:02.977Z"
-    },
-    {
-      "id": "8a0dfe1cb676",
-      "category": "industry",
-      "tldr": "A former id Software developer says the cancelled Doom 4 was actually a fun game.",
-      "why_it_matters": "The problem was reportedly that it did not feel like Doom, so it is a look back rather than news. Nothing here changes what players can buy or play.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Doom 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
-        "published_at": "2026-11-28T10:52:25.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-28T13:19:20.431Z"
-    },
-    {
-      "id": "277e78e19888",
-      "category": "release",
-      "tldr": "The Eminence in Shadow: Phantom Echoes, a roguelite action game, is set to launch on May 13, 2027.",
-      "why_it_matters": "A dated roguelite action release gives action fans a clear target to add to their wishlist. Full platform details and pricing are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Eminence in Shadow: Phantom Echoes",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
-        "published_at": "2026-11-28T09:15:56.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900380/a449ff1e67e10568a3161b81d5cb97841d7b8f80/header.jpg?t=1790920138",
-        "steam_appid": 4900380,
-        "steam_url": "https://store.steampowered.com/app/4900380/"
-      },
-      "created_at": "2026-11-29T04:16:07.597Z"
-    },
-    {
-      "id": "59992b622cec",
-      "category": "release",
-      "tldr": "Yooka-Laylee and the Impossible Lair: Definitive Edition arrives as a free update on December 15th, skipping Xbox.",
-      "why_it_matters": "Owners on PlayStation 5, Switch 2 and PC can get the upgrade for free. Xbox players have no timeline, as the developer cannot commit to more platforms.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Yooka-Laylee and the Impossible Lair",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-        "published_at": "2026-11-27T23:30:32.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1777472370",
-        "steam_appid": 846870,
-        "steam_url": "https://store.steampowered.com/app/846870/"
-      },
-      "created_at": "2026-11-28T01:34:22.937Z"
-    },
-    {
-      "id": "c5cd2db88365",
-      "category": "industry",
-      "tldr": "Skate will end its season pass system, with its fifth season being the last under that model.",
-      "why_it_matters": "Players who buy or follow Skate's seasons should expect a change to regular, smaller content updates instead. Details on pricing and timing are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Skate",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/",
-        "published_at": "2026-11-27T22:13:12.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354750/79c5a87b61a396cc6e6b69e3a083727f175dea83/header.jpg?t=1788891347",
-        "steam_appid": 3354750,
-        "steam_url": "https://store.steampowered.com/app/3354750/"
-      },
-      "created_at": "2026-11-28T01:34:29.240Z"
-    },
-    {
-      "id": "4efffa2eb800",
-      "category": "release",
-      "tldr": "Report: EA Motive's Iron Man game may appear at The Game Awards, based on a website update.",
-      "why_it_matters": "A first official look could arrive soon, but it is not confirmed. Shooter and action fans can keep it on their radar until the event shows what it is.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Marvel's Iron Man",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
-        "published_at": "2026-11-27T20:27:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-27T22:12:33.802Z"
-    },
-    {
-      "id": "330e786c048a",
-      "category": "release",
-      "tldr": "Warframe's December update adds a new Tau solar system, a two-hour quest and explorable areas, arriving 9th December.",
-      "why_it_matters": "Warframe players get a large expansion on 9th December, with a long new quest and new areas to explore. Shooter fans may want to check it out.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warframe",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
-        "published_at": "2026-11-27T20:00:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
-        "steam_appid": 230410,
-        "steam_url": "https://store.steampowered.com/app/230410/"
-      },
-      "created_at": "2026-11-28T10:07:04.536Z"
     }
   ]
 }
