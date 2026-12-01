@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-01T17:06:55.365Z",
+  "generated_at": "2026-12-01T20:23:08.603Z",
   "version": 1,
   "cards": [
+    {
+      "id": "58a7e1774fac",
+      "category": "release",
+      "tldr": "Call of Duty: Modern Warfare 4 and Warzone Season 1 Reloaded have been announced on Xbox Wire.",
+      "why_it_matters": "A new Call of Duty release is confirmed, so shooter fans can watch for launch details. Specifics on platforms, pricing and content are still unknown from this announcement.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Call of Duty: Modern Warfare 4",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/01/call-of-duty-modern-warfare-4-and-call-of-duty-warzone-season-1-reloaded/",
+        "published_at": "2026-12-01T18:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+        "steam_appid": 4435490,
+        "steam_url": "https://store.steampowered.com/app/4435490/"
+      },
+      "created_at": "2026-12-01T20:22:17.119Z"
+    },
+    {
+      "id": "fec03605d92c",
+      "category": "release",
+      "tldr": "Bungie's Marathon has a new Symbiosis update adding spreading fungal growth and changed weather to the Perimeter map.",
+      "why_it_matters": "Players returning to Marathon will find new map hazards and sightline changes to learn, so it is worth a look for fans of the shooter.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/",
+        "published_at": "2026-12-01T18:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-01T20:22:22.463Z"
+    },
+    {
+      "id": "ada62b7127a8",
+      "category": "release",
+      "tldr": "Minecraft Dungeons II: The Humblers Awaken is now out, according to Xbox Wire.",
+      "why_it_matters": "A new Minecraft Dungeons entry launching now is worth a look for action fans. The announcement does not yet detail platforms or price, so check the store page before buying.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Minecraft Dungeons II: The Humblers Awaken",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/01/minecraft-dungeons-ii-the-humblers-awaken-is-out-today/",
+        "published_at": "2026-12-01T17:30:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T20:22:29.556Z"
+    },
+    {
+      "id": "a32bac0bd224",
+      "category": "release",
+      "tldr": "Starbreeze has released a Payday sequel on Fortnite, four months after its first Payday game arrived there.",
+      "why_it_matters": "The sequel looks very similar to the original, so players wanting a new Payday experience should check how much it changes before playing. Details of gameplay differences are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Payday 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
+        "published_at": "2026-12-01T17:27:48.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/c44949287e8ffa2518f01b5033b8431dd0f984e4/header.jpg?t=1795005310",
+        "steam_appid": 218620,
+        "steam_url": "https://store.steampowered.com/app/218620/"
+      },
+      "created_at": "2026-12-01T20:22:33.057Z"
+    },
     {
       "id": "cc18acaeddd3",
       "category": "industry",
@@ -376,6 +456,23 @@
         "steam_url": "https://store.steampowered.com/app/4204610/"
       },
       "created_at": "2026-12-01T14:25:35.677Z"
+    },
+    {
+      "id": "1789ad9ed669",
+      "category": "industry",
+      "tldr": "Report: Star Wars Eclipse staff at Quantic Dream have reportedly been affected by a restructuring that began earlier this year.",
+      "why_it_matters": "Still unknown how far the restructuring reaches or whether it will delay Star Wars Eclipse. Worth watching for official updates before planning around the game.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Star Wars Eclipse",
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+        "published_at": "2026-12-01T12:25:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T20:22:49.182Z"
     },
     {
       "id": "61076b8e9b0e",
@@ -1058,108 +1155,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-29T13:21:03.501Z"
-    },
-    {
-      "id": "e4d66ddef296",
-      "category": "release",
-      "tldr": "Alien Isolation 2's developers confirm players cannot kill the alien in the game.",
-      "why_it_matters": "Players should expect no way to fight the alien directly, so stealth and evasion remain the only options. Glitch-based despawns are not a legitimate way to remove it.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Alien Isolation 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-        "published_at": "2026-11-29T01:22:19.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665290/21eb5925869fb99fccbc24e682b0db22b9494543/header.jpg?t=1782805186",
-        "steam_appid": 4665290,
-        "steam_url": "https://store.steampowered.com/app/4665290/"
-      },
-      "created_at": "2026-11-29T01:31:57.550Z"
-    },
-    {
-      "id": "510b3396ef62",
-      "category": "release",
-      "tldr": "Subnautica 2 gets its first big update next week, adding a larger leviathan, an amphibious mech suit and more.",
-      "why_it_matters": "Players of Subnautica 2 can expect new content next week, including a revamped mech suit based on the first game's prawn suit. Check the update notes for full details.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Subnautica 2",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-        "published_at": "2026-11-28T22:52:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
-        "steam_appid": 1962700,
-        "steam_url": "https://store.steampowered.com/app/1962700/"
-      },
-      "created_at": "2026-11-29T01:32:02.107Z"
-    },
-    {
-      "id": "7ef861107236",
-      "category": "release",
-      "tldr": "Of The World, a dreamy Zelda-style adventure by Undertale artist Temmie Chang, has just released.",
-      "why_it_matters": "A good pick while waiting for the next Deltarune chapter, with Toby Fox involved in the project. Worth a look for adventure fans who want something different.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Of The World",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-        "published_at": "2026-11-28T21:26:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-28T22:00:13.411Z"
-    },
-    {
-      "id": "05175e40521f",
-      "category": "industry",
-      "tldr": "Rockstar says some GTA 6 players may reject its morality system, which it believes changes what GTA can be.",
-      "why_it_matters": "Players who want a GTA experience without moral consequences should check how much the system affects play. Rockstar says it is designed for those who choose to engage with it.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-        "published_at": "2026-11-28T20:46:21.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-29T01:32:05.508Z"
-    },
-    {
-      "id": "9a13978a62b5",
-      "category": "release",
-      "tldr": "Hello Games confirmed No Man's Sky on PS5 will switch to Sony's new QSSR upscaling technology.",
-      "why_it_matters": "PS5 players can expect a major visual upgrade, though the release timing and exact visual gains are still unknown. Worth watching if you play the game on PlayStation.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "No Man's Sky",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-        "published_at": "2026-11-28T18:02:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/710254da61a0ab50092d9b8a31155011e7f1fb34/header_alt_assets_27.jpg?t=1795617043",
-        "steam_appid": 275850,
-        "steam_url": "https://store.steampowered.com/app/275850/"
-      },
-      "created_at": "2026-11-29T13:21:05.669Z"
     }
   ]
 }
