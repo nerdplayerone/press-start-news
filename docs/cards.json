@@ -1,7 +1,92 @@
 {
-  "generated_at": "2026-12-01T08:45:50.777Z",
+  "generated_at": "2026-12-01T11:29:48.169Z",
   "version": 1,
   "cards": [
+    {
+      "id": "61076b8e9b0e",
+      "category": "hardware",
+      "tldr": "Rumour: a leaker suggests Nvidia is preparing next-generation GeForce cards under the RTX Rubin name.",
+      "why_it_matters": "Nothing is confirmed, and no details on specs, prices or release timing are known yet. Players wanting a GPU upgrade may want to hold off until Nvidia announces something official.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
+        "published_at": "2026-12-01T11:11:26.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T11:29:08.812Z"
+    },
+    {
+      "id": "ed7cab8b09dc",
+      "category": "industry",
+      "tldr": "Quantic Dream's ongoing layoffs now reportedly reach the team working on Star Wars Eclipse.",
+      "why_it_matters": "Layoffs on Star Wars Eclipse raise doubts about its development pace, though no release timing has been confirmed, so keep it on your radar rather than expecting it soon.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars Eclipse",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dreams-ongoing-layoffs-following-the-closure-of-spellcasters-chronicles",
+        "published_at": "2026-12-01T10:40:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T11:29:15.959Z"
+    },
+    {
+      "id": "4a60941e4fa6",
+      "category": "release",
+      "tldr": "Skyblivion, the Oblivion remake mod, is now targeting an early 2027 release window after repeated delays.",
+      "why_it_matters": "Fans of Oblivion can start planning for early 2027, with a showcase due beforehand to confirm an exact release date. Keep an eye out for that date.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Skyblivion",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-window-with-the-massive-oblivion-remake-mod-set-to-arrive-early-next-year",
+        "published_at": "2026-12-01T10:07:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T11:29:17.822Z"
+    },
+    {
+      "id": "bdad6a1f3610",
+      "category": "industry",
+      "tldr": "Valve has cancelled the February 2027 Steam Next Fest, citing a large rise in submitted games and content.",
+      "why_it_matters": "Indie demos planned for that festival will not appear there, so players wanting to try upcoming games should look for other demo events or Steam wishlist alerts instead.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+        "published_at": "2026-12-01T09:20:40.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T11:29:25.358Z"
+    },
+    {
+      "id": "c88e1175bd75",
+      "category": "release",
+      "tldr": "Lumora: Mistbreakers, an alchemy-driven roguelite action game, has been announced for PS5 and PC.",
+      "why_it_matters": "A new action roguelite from the studio behind Asterigos: Curse of the Stars is worth adding to your wishlist. Other details are not yet clear from this announcement.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Lumora: Mistbreakers",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/alchemy-driven-roguelite-action-game-lumora-mistbreakers-announced-for-ps5-pc",
+        "published_at": "2026-12-01T09:05:58.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T11:29:27.167Z"
+    },
     {
       "id": "29b63524e154",
       "category": "release",
@@ -271,6 +356,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-30T16:22:09.966Z"
+    },
+    {
+      "id": "c15288bd2965",
+      "category": "release",
+      "tldr": "Dimensionals, a roguelike turn-based RPG, is set for PS5, Xbox Series and Xbox One on December 18.",
+      "why_it_matters": "A Switch version is due in 2027, so Switch players can wishlist it now. Turn-based roguelike fans on console have a firm date to plan around.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Dimensionals",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/11/dimensionals-coming-to-ps5-xbox-series-and-xbox-one-on-december-18-switch-in-2027",
+        "published_at": "2026-11-30T15:50:02.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2856450/b3527a7183bca76826b7a5f3db2b9f9d586c4138/header.jpg?t=1746057103",
+        "steam_appid": 2856450,
+        "steam_url": "https://store.steampowered.com/app/2856450/"
+      },
+      "created_at": "2026-12-01T11:29:38.403Z"
     },
     {
       "id": "fb7a9e9582e3",
@@ -1075,124 +1181,6 @@
         "steam_url": "https://store.steampowered.com/app/4078190/"
       },
       "created_at": "2026-11-28T04:15:29.979Z"
-    },
-    {
-      "id": "b13683e199e8",
-      "category": "release",
-      "tldr": "Cyber Knights: Flashpoint is adding a Drone Pilot class, a pet system and promised assassin cats.",
-      "why_it_matters": "Stealth fans who like tactical planning get a new class and companions to try. Details of release timing and platforms are still unknown, so watch for a date.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Cyber Knights: Flashpoint",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/drone-pilots-have-come-to-cyber-knights-flashpoint-the-stealth-tactics-games-most-complex-class-yet-alongside-a-pet-system-and-the-promise-of-assassin-cats",
-        "published_at": "2026-11-27T12:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1021210/0dd5a4075eb492ad6c90dff80669a0fcdcad64b4/header.jpg?t=1793810259",
-        "steam_appid": 1021210,
-        "steam_url": "https://store.steampowered.com/app/1021210/"
-      },
-      "created_at": "2026-11-27T16:21:57.508Z"
-    },
-    {
-      "id": "7387e628eab7",
-      "category": "industry",
-      "tldr": "Call of Duty: Modern Warfare 4 launch pushed Call of Duty HQ to first place on Newzoo's PC revenue chart.",
-      "why_it_matters": "A strong launch for Modern Warfare 4 shows how well the shooter is selling on PC and console. Shooter fans may want to check its current state before buying.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Call of Duty: Modern Warfare 4",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
-        "published_at": "2026-11-27T09:24:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
-        "steam_appid": 4435490,
-        "steam_url": "https://store.steampowered.com/app/4435490/"
-      },
-      "created_at": "2026-11-27T10:23:39.279Z"
-    },
-    {
-      "id": "dc3da25347bf",
-      "category": "release",
-      "tldr": "A new Witcher 3 Remastered patch fixes lighting, nerfs signs and removes a werewolf bug.",
-      "why_it_matters": "Players already on the Remastered version get smoother lighting and fairer combat, with werewolves no longer as tough as intended. Worth updating before your next session.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Witcher 3: Wild Hunt",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/",
-        "published_at": "2026-11-27T04:27:55.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-27T07:39:44.402Z"
-    },
-    {
-      "id": "006357569dca",
-      "category": "release",
-      "tldr": "Publisher KRAFTON and developer 5minlab released a new trailer and set a closed alpha test for December 16 to 22.",
-      "why_it_matters": "WPCA is a co-op supernatural anomaly containment game, so shooter fans may want to watch for alpha access. Details beyond the trailer and alpha dates are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "WPCA: World Phasebound Control Authority",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-world-trailer-closed-alpha-test-set-for-december-16-to-22",
-        "published_at": "2026-11-27T00:05:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455810/74aeb4aa8fd0f2beafc6af00ee70975e6e2f7dc6/header.jpg?t=1795749418",
-        "steam_appid": 4455810,
-        "steam_url": "https://store.steampowered.com/app/4455810/"
-      },
-      "created_at": "2026-11-27T16:22:04.261Z"
-    },
-    {
-      "id": "2849aa9b4be4",
-      "category": "release",
-      "tldr": "Dungoku is a dark fantasy dungeon crawler that blends sudoku puzzles into its gameplay.",
-      "why_it_matters": "Puzzle and dungeon fans with a retro dark fantasy taste may want to wishlist it. Release date and platforms are not stated in this piece.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Dungoku",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/dark-fantasy-and-sudoku-fuse-together-in-unholy-matrimony-in-dungoku-a-dungeon-crawling-twist-on-the-classic-puzzle-game",
-        "published_at": "2026-11-26T22:50:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554930/d20581292d3464672eb3009e5de007776537ed99/header.jpg?t=1795696901",
-        "steam_appid": 5554930,
-        "steam_url": "https://store.steampowered.com/app/5554930/"
-      },
-      "created_at": "2026-11-27T01:39:38.916Z"
-    },
-    {
-      "id": "f592c85bdfd4",
-      "category": "release",
-      "tldr": "Dawn of War 4's campaign will branch depending on which character players pick and the decisions they make.",
-      "why_it_matters": "Players who enjoy replaying strategy campaigns may want to wishlist it, as each run offers a different take on an overlapping story. Release details are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Dawn of War 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4s-campaigns-differ-based-on-your-choices-which-character-you-choose-and-what-decisions-you-make-with-them-lead-down-different-experiences-of-an-overlapping-story/",
-        "published_at": "2026-11-26T22:30:59.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-27T01:39:39.842Z"
     }
   ]
 }
