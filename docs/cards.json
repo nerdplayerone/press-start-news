@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:20:34.198Z",
+  "generated_at": "2026-12-01T02:12:09.202Z",
   "version": 1,
   "cards": [
     {
@@ -121,6 +121,27 @@
       "created_at": "2026-11-30T19:25:07.164Z"
     },
     {
+      "id": "95fc1cb84a05",
+      "category": "release",
+      "tldr": "Gears of War: E-Day's Season 2, called Legacy, marks the franchise's twentieth anniversary with new content.",
+      "why_it_matters": "Players who enjoy co-op shooters may want to check out the season, though the full contents are not detailed in the available information.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Gears of War: E-Day",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
+        "published_at": "2026-11-30T17:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534",
+        "steam_appid": 3010850,
+        "steam_url": "https://store.steampowered.com/app/3010850/"
+      },
+      "created_at": "2026-12-01T02:12:04.548Z"
+    },
+    {
       "id": "d371c89b0aac",
       "category": "release",
       "tldr": "Rock Paper Shotgun's reviewer says Dawn of War 4 plays as a blobby strategy game on Normal difficulty.",
@@ -163,6 +184,27 @@
       "created_at": "2026-11-30T19:25:13.217Z"
     },
     {
+      "id": "6536ff9fb254",
+      "category": "release",
+      "tldr": "Hela: of Mice & Magic reveals how its open world is designed to be explored as a playground.",
+      "why_it_matters": "The piece focuses on open-world design, so players weighing a wishlist should check it out. Platforms, release date and price are still unknown from this source.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Hela: of Mice & Magic",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/",
+        "published_at": "2026-11-30T17:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796004328",
+        "steam_appid": 3161310,
+        "steam_url": "https://store.steampowered.com/app/3161310/"
+      },
+      "created_at": "2026-12-01T02:12:05.502Z"
+    },
+    {
       "id": "8536a15b5aff",
       "category": "industry",
       "tldr": "Yager Development, the German studio behind Spec Ops: The Line, has filed a preliminary insolvency notice.",
@@ -178,6 +220,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-30T19:25:22.108Z"
+    },
+    {
+      "id": "6dca8bab181b",
+      "category": "hardware",
+      "tldr": "iFixit found the revised European Switch 2 battery now removable with only a standard Philips screwdriver.",
+      "why_it_matters": "Players hoping to replace batteries later will find it far easier than on the original launch model. The change follows new EU rules requiring user-removable batteries from February 2027.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
+        "published_at": "2026-11-30T16:42:41.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-01T02:12:06.444Z"
     },
     {
       "id": "3aae63ab2c1b",
@@ -1134,61 +1193,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-27T01:39:39.842Z"
-    },
-    {
-      "id": "ce6e818be9f2",
-      "category": "industry",
-      "tldr": "Rare co-founder has shared footage of Conker 64, a cancelled game that later became Conker's Bad Fur Day.",
-      "why_it_matters": "Players interested in Rare's history can watch the early footage, but the input gives no release, platform or availability details for the cancelled game.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Conker 64",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/rare-co-founder-reveals-footage-of-cancelled-conker-64/",
-        "published_at": "2026-11-26T22:09:56.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T22:12:32.052Z"
-    },
-    {
-      "id": "037c081018eb",
-      "category": "release",
-      "tldr": "Appulse, a sci-fi pinball roguelite top-down shooter, has launched, with the ball acting as your ship's defence system.",
-      "why_it_matters": "A shooter-leaning roguelite with a pinball twist, now out, so worth a look if you enjoy quirky top-down action. The summary gives no platform or price details.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Appulse",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/your-mothership-is-a-giant-pinball-machine-and-your-ball-is-its-defence-system-in-appulse-a-top-down-roguelite-shooter-thats-out-now",
-        "published_at": "2026-11-26T21:31:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498700/5551d6ea2d075752c744830204eb47a5376817ed/header.jpg?t=1795703351",
-        "steam_appid": 3498700,
-        "steam_url": "https://store.steampowered.com/app/3498700/"
-      },
-      "created_at": "2026-11-26T22:12:38.563Z"
-    },
-    {
-      "id": "ef287005641c",
-      "category": "release",
-      "tldr": "Actress Manni L. Perez says she worked on GTA 6 for almost a decade, playing Lucia.",
-      "why_it_matters": "Confirms the Lucia casting and suggests a long development history, but no release date is given here. Players can keep an eye out for official announcements about the game.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/lucia-actress-manni-l-perez-claims-she-worked-on-gta-6-for-almost-a-decade/",
-        "published_at": "2026-11-26T20:52:29.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-26T22:12:40.291Z"
     }
   ]
 }
