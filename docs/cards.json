@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-02T08:47:40.663Z",
+  "generated_at": "2026-12-02T11:31:30.013Z",
   "version": 1,
   "cards": [
+    {
+      "id": "ccc393837954",
+      "category": "industry",
+      "tldr": "Report: Xbox has reportedly found a buyer for Arkane Studios after a consultation period.",
+      "why_it_matters": "Arkane makes shooters and immersive action games, so the sale could affect future releases. Buyer identity and what happens to projects are still unknown, so no action is needed yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
+        "published_at": "2026-12-02T11:09:40.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T11:30:49.692Z"
+    },
+    {
+      "id": "1809248efaac",
+      "category": "hardware",
+      "tldr": "Rumour: Keychron may release a mouse rivalling Logitech's Superstrike, with analog clicks and adjustable haptic feedback.",
+      "why_it_matters": "A player who wants analog clicks and tunable haptics could wishlist this, though details and release timing are still unknown. Reviews will show whether it beats Logitech's option.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/keychron-might-give-us-a-real-competitor-to-logitechs-superstrike-mouse-this-month-analog-clicks-with-adjustable-haptic-feedback/",
+        "published_at": "2026-12-02T11:09:34.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T11:30:51.377Z"
+    },
+    {
+      "id": "566847da52d9",
+      "category": "industry",
+      "tldr": "Report: Xbox is reportedly close to selling Arkane Lyon, which would save the studio from closure.",
+      "why_it_matters": "The sale could also keep the Blade game alive, but no buyer or Blade release details are confirmed yet. Wishlist or wait, as its future is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Blade",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
+        "published_at": "2026-12-02T10:02:39.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-02T11:31:01.062Z"
+    },
+    {
+      "id": "0d4d9a0bd6af",
+      "category": "release",
+      "tldr": "Call of Duty: Modern Warfare 4 is getting a PvE playlist for its DMZ extraction mode.",
+      "why_it_matters": "Players who avoid other people can now play DMZ without facing rival squads. Worth a look if you want extraction without PvP pressure, though details are still limited.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Call of Duty: Modern Warfare 4",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded",
+        "published_at": "2026-12-02T09:35:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+        "steam_appid": 4435490,
+        "steam_url": "https://store.steampowered.com/app/4435490/"
+      },
+      "created_at": "2026-12-02T11:31:02.657Z"
+    },
     {
       "id": "cf595a66d6cd",
       "category": "release",
@@ -157,23 +234,6 @@
         "steam_url": "https://store.steampowered.com/app/218620/"
       },
       "created_at": "2026-12-01T20:22:33.057Z"
-    },
-    {
-      "id": "cc18acaeddd3",
-      "category": "industry",
-      "tldr": "Report: Microsoft is close to selling Arkane Lyon, the Dishonored studio also working on Blade.",
-      "why_it_matters": "Blade's development future is uncertain while the studio changes hands, so players should wait for confirmation of the buyer and any effect on the game before expecting a release.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Blade",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
-        "published_at": "2026-12-01T17:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T17:05:52.065Z"
     },
     {
       "id": "67222783d939",
@@ -549,6 +609,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-01T20:22:49.182Z"
+    },
+    {
+      "id": "7ffc0e977b3b",
+      "category": "release",
+      "tldr": "Dawn of War 4 has become the series' biggest Steam launch ever, based on early access players.",
+      "why_it_matters": "Strong early demand suggests a real-time strategy fan should consider it, with general release on 3rd December. Shooter-focused players may find it less relevant.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Warhammer 40,000: Dawn of War 4",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
+        "published_at": "2026-12-01T11:56:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
+        "steam_appid": 2272360,
+        "steam_url": "https://store.steampowered.com/app/2272360/"
+      },
+      "created_at": "2026-12-02T11:31:17.172Z"
     },
     {
       "id": "61076b8e9b0e",
@@ -1087,78 +1168,6 @@
         "steam_url": "https://store.steampowered.com/app/2949320/"
       },
       "created_at": "2026-11-30T04:36:40.959Z"
-    },
-    {
-      "id": "9e6d14149235",
-      "category": "release",
-      "tldr": "Todd Howard says Bethesda is building The Elder Scrolls 6 at a good pace and playing it daily.",
-      "why_it_matters": "No release date or platforms are confirmed, so players should not expect it soon. Still unknown: what the game will include beyond general progress.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Elder Scrolls 6",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-        "published_at": "2026-11-30T01:23:19.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T01:40:57.867Z"
-    },
-    {
-      "id": "9c322014d2dd",
-      "category": "industry",
-      "tldr": "Report: Obsidian is reportedly moving off a planned Avowed sequel to work on Fallout instead.",
-      "why_it_matters": "Avowed fans should not expect a sequel soon. Fallout fans may see Obsidian's involvement grow, but no release details are confirmed yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Avowed",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-        "published_at": "2026-11-30T00:23:33.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2457220/header.jpg?t=1771352530",
-        "steam_appid": 2457220,
-        "steam_url": "https://store.steampowered.com/app/2457220/"
-      },
-      "created_at": "2026-11-30T01:41:01.993Z"
-    },
-    {
-      "id": "67ac33be18ca",
-      "category": "release",
-      "tldr": "Rockstar reportedly rewrote GTA 6's vehicle simulation, making flying planes noticeably harder than before.",
-      "why_it_matters": "Players who enjoy flight sections should expect a tougher handling model. Whether it reads as realism or difficulty is still unclear, so judge it once hands-on impressions arrive.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-        "published_at": "2026-11-29T23:16:08.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T01:41:03.736Z"
-    },
-    {
-      "id": "aab65cd16c30",
-      "category": "release",
-      "tldr": "Report: Supermassive Games appears to be working on an unannounced psychological horror adventure, according to a job listing.",
-      "why_it_matters": "Supermassive's horror adventures are a staple of the genre, so fans may want to watch for an official reveal. Details on platforms, release timing and gameplay are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
-        "published_at": "2026-11-29T16:44:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-29T19:14:30.629Z"
     }
   ]
 }
