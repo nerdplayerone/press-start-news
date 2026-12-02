@@ -1,7 +1,88 @@
 {
-  "generated_at": "2026-12-02T17:18:09.261Z",
+  "generated_at": "2026-12-02T20:17:19.454Z",
   "version": 1,
   "cards": [
+    {
+      "id": "e49c25b4d3fd",
+      "category": "release",
+      "tldr": "State of Decay 3 launches into Early Access on XBOX PC Game Preview on March 2, 2027.",
+      "why_it_matters": "A sandbox zombie survival game entering Early Access on PC gives players a chance to try it early. Worth wishlisting if you enjoy base-building survival games.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "State of Decay 3",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
+        "published_at": "2026-12-02T20:00:00.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg?t=1796208335",
+        "steam_appid": 1340720,
+        "steam_url": "https://store.steampowered.com/app/1340720/"
+      },
+      "created_at": "2026-12-02T20:16:15.078Z"
+    },
+    {
+      "id": "29b9f6701086",
+      "category": "release",
+      "tldr": "EA will show the first gameplay trailer for Marvel's Iron Man tomorrow, four years after its initial reveal.",
+      "why_it_matters": "A shooter-leaning action fan can watch for real gameplay, not leaked footage, to judge whether it's worth a wishlist. Release details are not in this story.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Marvel's Iron Man",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
+        "published_at": "2026-12-02T19:09:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T20:16:18.870Z"
+    },
+    {
+      "id": "50eeea28dc25",
+      "category": "release",
+      "tldr": "Thief: The Dark Project Remastered is out, with a new campaign called Tarnished Mirror.",
+      "why_it_matters": "Stealth fans and anyone who missed the original Thief may want to look into it. Platforms, price and release date are still unknown from this coverage.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Thief: The Dark Project Remastered",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
+        "published_at": "2026-12-02T17:27:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1794581617",
+        "steam_appid": 4200960,
+        "steam_url": "https://store.steampowered.com/app/4200960/"
+      },
+      "created_at": "2026-12-02T20:16:47.842Z"
+    },
+    {
+      "id": "26d82aa3a83d",
+      "category": "industry",
+      "tldr": "Take-Two has had 11 unofficial GTA 6 PC porting projects removed from GitHub through copyright takedown requests.",
+      "why_it_matters": "Players hoping for an early PC version should ignore unofficial builds, which target leaked console code. Nothing official about a Windows release is confirmed in this story.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries",
+        "published_at": "2026-12-02T17:21:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T20:16:51.277Z"
+    },
     {
       "id": "ad1fd81c9253",
       "category": "release",
@@ -113,25 +194,59 @@
       "created_at": "2026-12-02T17:17:24.237Z"
     },
     {
-      "id": "eeaeee19e1ed",
-      "category": "release",
-      "tldr": "State of Decay 3 will launch in Early Access on PC on March 2, 2027.",
-      "why_it_matters": "PC players who enjoy survival and zombie open-world games can wishlist it now. Early Access means the game will still change, so wait for reviews before buying.",
+      "id": "23c894d5ba1c",
+      "category": "hardware",
+      "tldr": "Valve's Steam Frame VR headset has received an OS update with 48 improvements.",
+      "why_it_matters": "Owners of the Steam Frame will get a range of refinements, but the summary gives no specifics, so the practical benefit for your games is still unknown.",
       "relevance": 3,
       "confidence": "low",
-      "game_name": "State of Decay 3",
+      "game_name": null,
       "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027",
-        "published_at": "2026-12-02T15:12:39.000Z"
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/vr-hardware/new-steam-frame-os-update-packs-in-48-improvements-as-valves-vr-headset-just-keep-getting-better-and-better/",
+        "published_at": "2026-12-02T15:37:09.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T20:16:56.219Z"
+    },
+    {
+      "id": "caed093141b2",
+      "category": "hardware",
+      "tldr": "Razer's Huntsman V3 HE TKL magnetic keyboard, with 8KHz polling, has been reviewed by PC Gamer.",
+      "why_it_matters": "The reviewer calls it as fast as keyboards get but says it feels somewhat hollow, so check the full review before buying. Ideal for players who prioritise input speed.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-keyboards/razer-huntsman-v3-he-magnetic-8-khz-tenkeyless-review/",
+        "published_at": "2026-12-02T15:26:31.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T20:16:59.537Z"
+    },
+    {
+      "id": "cb97bb8f0a05",
+      "category": "release",
+      "tldr": "A reviewer says Monster Hunter Wilds on Switch 2 now feels far better after 30 hours of play.",
+      "why_it_matters": "Switch 2 owners who passed on Wilds at launch may want to revisit it, since the game has grown substantially. Performance is a mostly stable 30fps in quality mode.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Monster Hunter Wilds",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions",
+        "published_at": "2026-12-02T15:04:00.000Z"
       },
       "also_on": [],
       "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg?t=1796208335",
-        "steam_appid": 1340720,
-        "steam_url": "https://store.steampowered.com/app/1340720/"
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1787549555",
+        "steam_appid": 2246340,
+        "steam_url": "https://store.steampowered.com/app/2246340/"
       },
-      "created_at": "2026-12-02T17:17:43.502Z"
+      "created_at": "2026-12-02T20:17:01.354Z"
     },
     {
       "id": "474f88ea1409",
@@ -363,6 +478,10 @@
         {
           "outlet": "The Verge",
           "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad"
+        },
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
         }
       ],
       "image": null,
@@ -1030,124 +1149,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-01T11:29:27.167Z"
-    },
-    {
-      "id": "29b63524e154",
-      "category": "release",
-      "tldr": "Hideo Kojima once considered adding diapers to special editions of his upcoming horror game OD.",
-      "why_it_matters": "Kojima says OD is very scary, but the summary gives no release date, platforms or other details, so it is still unknown when players can try it.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "OD",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
-        "published_at": "2026-11-30T22:07:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T22:20:14.856Z"
-    },
-    {
-      "id": "99e19ea8f48b",
-      "category": "industry",
-      "tldr": "Phantom Blade Zero's director says first-month sales beat expectations and new gameplay content is coming.",
-      "why_it_matters": "Action fans who have not bought it yet may want to wait, as more gameplay and stories are promised. Release timing and scope of the new content are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Phantom Blade Zero",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
-        "published_at": "2026-11-30T20:12:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
-        "steam_appid": 4115450,
-        "steam_url": "https://store.steampowered.com/app/4115450/"
-      },
-      "created_at": "2026-11-30T22:20:25.453Z"
-    },
-    {
-      "id": "1d48a2b449e9",
-      "category": "release",
-      "tldr": "Gears of War: E-Day's second season adds returning fan-favourite characters, old maps, new modes and a fifth Horde Siege class.",
-      "why_it_matters": "A good time to check out E-Day if you like the series, especially with the nostalgic returns and new Horde content. Some details, like exact dates, are not yet clear.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Gears of War: E-Day",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
-        "published_at": "2026-11-30T19:45:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534",
-        "steam_appid": 3010850,
-        "steam_url": "https://store.steampowered.com/app/3010850/"
-      },
-      "created_at": "2026-11-30T22:20:26.494Z"
-    },
-    {
-      "id": "d05c36030999",
-      "category": "release",
-      "tldr": "S-GAME says new gameplay content for Phantom Blade Zero is currently in development.",
-      "why_it_matters": "Action fans wishlisting Phantom Blade Zero can expect more to come, though details of what the content includes are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Phantom Blade Zero",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
-        "published_at": "2026-11-30T19:21:11.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
-        "steam_appid": 4115450,
-        "steam_url": "https://store.steampowered.com/app/4115450/"
-      },
-      "created_at": "2026-11-30T19:24:53.598Z"
-    },
-    {
-      "id": "66d9126770be",
-      "category": "industry",
-      "tldr": "BioWare's website now redirects to an EA statement, and fans have archived its 18 years of posts.",
-      "why_it_matters": "Fans can still reach the Mass Effect and Dragon Age blogs and news through the independent archive. The source does not say what BioWare's closure means for future games.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
-        "published_at": "2026-11-30T18:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T19:25:01.907Z"
-    },
-    {
-      "id": "b7425aa682b5",
-      "category": "release",
-      "tldr": "Arc Raiders is adding a permanent PvE map condition in December after most surveyed players asked for it.",
-      "why_it_matters": "Players who find the PvPvE fights too harsh can expect a gentler way to play from December. Worth a look if you bounced off the game before.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Arc Raiders",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
-        "published_at": "2026-11-30T17:59:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/41ee6c5c81a5797132879892586465b917acc563/header_alt_assets_9.jpg?t=1794215815",
-        "steam_appid": 1808500,
-        "steam_url": "https://store.steampowered.com/app/1808500/"
-      },
-      "created_at": "2026-11-30T19:25:07.164Z"
     }
   ]
 }
