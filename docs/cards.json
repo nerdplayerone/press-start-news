@@ -1,7 +1,135 @@
 {
-  "generated_at": "2026-12-02T11:31:30.013Z",
+  "generated_at": "2026-12-02T14:34:45.534Z",
   "version": 1,
   "cards": [
+    {
+      "id": "1422477af155",
+      "category": "hardware",
+      "tldr": "Upcoming OLED gaming monitors are expected to be cheaper and brighter than current models.",
+      "why_it_matters": "Shoppers planning a monitor upgrade may want to wait for 2027 models, though exact prices and specs are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/",
+        "published_at": "2026-12-02T14:31:55.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T14:33:42.487Z"
+    },
+    {
+      "id": "d0ca606b6df5",
+      "category": "industry",
+      "tldr": "Itch.io is launching its own festival for new games and demos after Valve cancelled Steam Next Fest.",
+      "why_it_matters": "Indie players wanting to try upcoming games and demos get an alternative showcase to Steam Next Fest. Sign-ups are open now, but the dates and participating games are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
+        "published_at": "2026-12-02T14:30:40.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-02T14:33:44.488Z"
+    },
+    {
+      "id": "3cff1508e3da",
+      "category": "release",
+      "tldr": "Queen's Domain, an action-RPG from Freshly Baked Games, is described as a secret-filled world with deep combat.",
+      "why_it_matters": "Players who enjoy action-RPGs may want to wishlist it. Release details are not in this piece, so timing and platforms remain unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Queen's Domain",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+        "published_at": "2026-12-02T13:00:05.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1795036041",
+        "steam_appid": 1799840,
+        "steam_url": "https://store.steampowered.com/app/1799840/"
+      },
+      "created_at": "2026-12-02T14:34:02.604Z"
+    },
+    {
+      "id": "9b3f1e08a95f",
+      "category": "industry",
+      "tldr": "Paid DLC expansions for Starfield, Doom Eternal and other Bethesda games join Xbox Game Pass.",
+      "why_it_matters": "Game Pass subscribers can now access these paid expansions without buying them separately. Shooter fans with Doom Eternal can check which expansions are included before subscribing or buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+        "published_at": "2026-12-02T12:22:16.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T14:34:06.070Z"
+    },
+    {
+      "id": "6dab08d48f98",
+      "category": "release",
+      "tldr": "Screamer 2026 is a revamp of the arcade racer, and reviewers found it unexpectedly captivating.",
+      "why_it_matters": "A good pick for players who want a fun, arcade-style racing game with a fresh take on an older series. Worth a look if you enjoy quick, accessible racers.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Screamer 2026",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-an-unexpectedly-captivating-arcade-racer",
+        "published_at": "2026-12-02T12:00:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T14:34:11.359Z"
+    },
+    {
+      "id": "f2ba7587d948",
+      "category": "release",
+      "tldr": "Players have spotted a Thanksgiving-themed radio ad in GTA 6, hinting at holiday-themed content.",
+      "why_it_matters": "Not yet confirmed whether this is a deliberate event or a leftover from a patch. Worth watching for an official statement from Rockstar before expecting holiday content.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+        "published_at": "2026-12-02T11:38:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T14:34:18.373Z"
+    },
+    {
+      "id": "c50c188b69f4",
+      "category": "industry",
+      "tldr": "Report: Xbox is reportedly close to selling Dishonored studio Arkane Lyon after a months-long consultation period.",
+      "why_it_matters": "Still unknown who the buyer is or what it means for Arkane's future projects. Worth watching for an announcement, especially for fans of Dishonored and Deathloop.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade",
+        "published_at": "2026-12-02T11:35:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T14:34:20.962Z"
+    },
     {
       "id": "ccc393837954",
       "category": "industry",
@@ -35,6 +163,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-02T11:30:51.377Z"
+    },
+    {
+      "id": "aec849008a95",
+      "category": "release",
+      "tldr": "Console Archives Heavy Barrel launches on PlayStation 5 and Switch 2 on December 3.",
+      "why_it_matters": "A retro shooter release on two current consoles, so fans of classic run-and-gun games may want to check it out. Details beyond the launch date and platforms are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Heavy Barrel",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3",
+        "published_at": "2026-12-02T10:05:52.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T14:34:35.254Z"
     },
     {
       "id": "566847da52d9",
@@ -1011,163 +1156,6 @@
         "steam_url": "https://store.steampowered.com/app/2856450/"
       },
       "created_at": "2026-12-01T11:29:38.403Z"
-    },
-    {
-      "id": "fb7a9e9582e3",
-      "category": "release",
-      "tldr": "RGG Studio's executive director defends Stranger Than Heaven's unusual brawling controls, which map individual limbs to shoulder buttons.",
-      "why_it_matters": "If you dislike unconventional fighting schemes, expect a learning curve. Players who enjoy novel control ideas may want to watch for hands-on impressions before deciding.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Stranger Than Heaven",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
-        "published_at": "2026-11-30T14:53:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
-        "steam_appid": 4260840,
-        "steam_url": "https://store.steampowered.com/app/4260840/"
-      },
-      "created_at": "2026-11-30T16:22:19.552Z"
-    },
-    {
-      "id": "2179c05ec526",
-      "category": "release",
-      "tldr": "Rockstar has released a large GTA VI update fixing frame rate, bugs, character switching and autosave issues.",
-      "why_it_matters": "If you play GTA VI on Xbox Series X or S, this patch fixes a frame rate glitch that appeared after resuming the game. Worth installing before playing further.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
-        "published_at": "2026-11-30T13:40:28.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T19:25:32.347Z"
-    },
-    {
-      "id": "30e0e433a08d",
-      "category": "release",
-      "tldr": "Dawn of War 4 has a release time published for players in each region.",
-      "why_it_matters": "Players can now note the exact launch time in their own region. The input gives no other details, so the platforms, price and full scope are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Dawn of War 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/",
-        "published_at": "2026-11-30T13:32:54.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T13:41:23.779Z"
-    },
-    {
-      "id": "b76b839aca55",
-      "category": "release",
-      "tldr": "Todd Howard confirms The Elder Scrolls 6: Sentinel is set in Hammerfell and says development is on plan.",
-      "why_it_matters": "Players can now treat Hammerfell as the confirmed setting, but there is still no release window, so this is one to wishlist rather than plan around.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Elder Scrolls 6: Sentinel",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
-        "published_at": "2026-11-30T12:53:20.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-11-30T13:41:33.770Z"
-    },
-    {
-      "id": "d73d417aeb1b",
-      "category": "release",
-      "tldr": "Grand Theft Auto 6 has received a major new patch on PlayStation 5 and Xbox Series X/S.",
-      "why_it_matters": "The summary does not list the fixes, so the details are still unknown. Check the full patch notes before deciding whether to install or wait for further updates.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
-        "published_at": "2026-11-30T11:17:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T13:41:45.786Z"
-    },
-    {
-      "id": "62be7327eb4e",
-      "category": "release",
-      "tldr": "Publisher KRAFTON and developer 5minlab have released seven minutes of gameplay for WPCA: World Phasebound Control Authority.",
-      "why_it_matters": "The footage shows the cooperative supernatural anomaly gameplay in detail. Still unknown from this summary: release date, platforms and price, so wishlist it and watch for a launch announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "WPCA: World Phasebound Control Authority",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay",
-        "published_at": "2026-11-30T09:30:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4455810/74aeb4aa8fd0f2beafc6af00ee70975e6e2f7dc6/header.jpg?t=1795749418",
-        "steam_appid": 4455810,
-        "steam_url": "https://store.steampowered.com/app/4455810/"
-      },
-      "created_at": "2026-11-30T13:41:50.399Z"
-    },
-    {
-      "id": "c6351f114fc4",
-      "category": "release",
-      "tldr": "Little Re-collector, a side-scrolling treasure hunting action game, launches on PC via Steam on December 24.",
-      "why_it_matters": "A PC action game with a set launch date, so wishlist it now if side-scrollers appeal. A Switch version is planned for later, with no date yet announced.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Little Re-collector",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/little-re-collector-launches-december-24-for-pc-later-for-switch",
-        "published_at": "2026-11-30T09:15:28.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3888480/e9bc49c5e2c98748f2cb53bc620396841fdba59e/header.jpg?t=1789366775",
-        "steam_appid": 3888480,
-        "steam_url": "https://store.steampowered.com/app/3888480/"
-      },
-      "created_at": "2026-11-30T16:22:35.806Z"
-    },
-    {
-      "id": "72e38afd9014",
-      "category": "industry",
-      "tldr": "Ratatan has sold more than 200,000 copies worldwide, according to its publisher.",
-      "why_it_matters": "A rhythm roguelike action game reaching this milestone shows it has an audience. Action fans wanting a rhythm-based twist may find it worth a look.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Ratatan",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000",
-        "published_at": "2026-11-30T03:43:44.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/c9c9c3ca114d41226c6007e4ebf9c1f3256b4d78/header.jpg?t=1792489489",
-        "steam_appid": 2949320,
-        "steam_url": "https://store.steampowered.com/app/2949320/"
-      },
-      "created_at": "2026-11-30T04:36:40.959Z"
     }
   ]
 }
