@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-02T02:33:48.702Z",
+  "generated_at": "2026-12-02T05:26:26.533Z",
   "version": 1,
   "cards": [
+    {
+      "id": "cf595a66d6cd",
+      "category": "release",
+      "tldr": "Inti Creates has announced Gal Gun Triple Collection, a bundle of its Gal Gun games for Nintendo Switch.",
+      "why_it_matters": "Switch owners who enjoy quirky action games can now wishlist it. Launch details beyond the Switch platform and an April date are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Gal Gun Triple Collection",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/gal-gun-triple-collection-announced-for-switch",
+        "published_at": "2026-12-02T03:52:19.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T05:26:16.821Z"
+    },
+    {
+      "id": "fbc022c041ea",
+      "category": "release",
+      "tldr": "Several PC games, including Silksong, Subnautica 2 and Path of Exile 2, are getting updates and expansions in December.",
+      "why_it_matters": "If you already own these games, there is new content to return to this month. Details such as exact contents and dates are not covered in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
+        "published_at": "2026-12-02T03:23:38.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T05:26:18.651Z"
+    },
+    {
+      "id": "21ef70611f48",
+      "category": "release",
+      "tldr": "Bullet hell platformer Dream of Limbo has a launch window set for March 2027 on PC via Steam.",
+      "why_it_matters": "A PC player who likes action games can add it to a wishlist now. Details on price and further features are still unknown from this report.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Dream of Limbo",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bullet-hell-platformer-dream-of-limbo-launches-in-march-2027",
+        "published_at": "2026-12-02T01:15:53.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658230/083ba0eaae7e978c8820a4d5b6af226e73a93097/header.jpg?t=1796183339",
+        "steam_appid": 2658230,
+        "steam_url": "https://store.steampowered.com/app/2658230/"
+      },
+      "created_at": "2026-12-02T05:26:20.221Z"
+    },
     {
       "id": "8c5b04578f64",
       "category": "industry",
@@ -1104,61 +1159,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-11-29T19:14:30.629Z"
-    },
-    {
-      "id": "b0c5911c6fa6",
-      "category": "release",
-      "tldr": "Reina, a character from Tekken, is launching as downloadable content for Fatal Fury: City of the Wolves on December 17.",
-      "why_it_matters": "Fighting fans can plan to pick up Reina's DLC from December 17, and Season 4 has also been announced. Other details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Fatal Fury: City of the Wolves",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced",
-        "published_at": "2026-11-29T15:48:37.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492040/20f8f1e03649d45e095315cc4a99104dda0364ab/header.jpg?t=1792688653",
-        "steam_appid": 2492040,
-        "steam_url": "https://store.steampowered.com/app/2492040/"
-      },
-      "created_at": "2026-11-29T16:00:21.033Z"
-    },
-    {
-      "id": "69ad128dfe03",
-      "category": "industry",
-      "tldr": "Report: Leaked footage reportedly shows Orca, a cancelled open-world Star Wars game from EA.",
-      "why_it_matters": "The game was cancelled, so there is nothing to buy or wait for. Players can ignore it unless the footage is confirmed.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Orca",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
-        "published_at": "2026-11-29T15:32:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-29T16:00:22.316Z"
-    },
-    {
-      "id": "e1bfa3f6981c",
-      "category": "industry",
-      "tldr": "John Romero praises id Software's current Doom work and says he would like to see Quake revisited.",
-      "why_it_matters": "Romero's comments suggest interest in a Quake return, but no announcement is made here, so nothing to wishlist or act on yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
-        "published_at": "2026-11-29T13:43:47.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-29T16:00:27.004Z"
     }
   ]
 }
