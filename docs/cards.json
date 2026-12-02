@@ -1,7 +1,172 @@
 {
-  "generated_at": "2026-12-02T14:34:45.534Z",
+  "generated_at": "2026-12-02T17:18:09.261Z",
   "version": 1,
   "cards": [
+    {
+      "id": "ad1fd81c9253",
+      "category": "release",
+      "tldr": "Call of Duty: Modern Warfare 4 adds a PvE option to DMZ, with fewer incentives than the PvP mode.",
+      "why_it_matters": "If you prefer shooting enemies to fighting other players, the PvE option is worth trying, but expect fewer rewards than PvP. Details beyond this are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Call of Duty: Modern Warfare 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
+        "published_at": "2026-12-02T16:38:23.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+        "steam_appid": 4435490,
+        "steam_url": "https://store.steampowered.com/app/4435490/"
+      },
+      "created_at": "2026-12-02T17:17:05.861Z"
+    },
+    {
+      "id": "f26ade4af862",
+      "category": "hardware",
+      "tldr": "SteelSeries Sensei Pro is reviewed by PC Gamer, with the reviewer saying the brand is back.",
+      "why_it_matters": "A review of a mouse-related product for PC players, so it may help if you are shopping for gaming peripherals. The summary gives no further specifics on performance or price.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
+        "published_at": "2026-12-02T16:20:55.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T17:17:11.590Z"
+    },
+    {
+      "id": "9f7d545619de",
+      "category": "release",
+      "tldr": "Marvel's Iron Man has been officially announced for PS5, Xbox Series and PC.",
+      "why_it_matters": "Electronic Arts and Motive have confirmed the game, so it is now on the radar for action fans. Wishlist it, though release timing and full details are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Marvel's Iron Man",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+        "published_at": "2026-12-02T16:10:12.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T17:17:13.389Z"
+    },
+    {
+      "id": "35461983e4dd",
+      "category": "release",
+      "tldr": "EA Sports UFC 6 gets a Pride FC Expansion on PS5 on December 11, adding 20 Pride fighters.",
+      "why_it_matters": "A roped ring replaces the Octagon, Pride's own rules apply, and a new Grand Prix tournament mode arrives. Fight fans with PS5 can wishlist it for launch day.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "EA Sports UFC 6",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
+        "published_at": "2026-12-02T16:00:23.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T17:17:17.069Z"
+    },
+    {
+      "id": "a7ba6f88bd19",
+      "category": "release",
+      "tldr": "Horses, a farmyard horror game once banned from Steam and Epic, gets an Anniversary Edition with behind-the-scenes material.",
+      "why_it_matters": "Horses is available again through GOG as an Anniversary Edition. Players interested in unusual horror can consider it, though no price or full contents are confirmed here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Horses",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
+        "published_at": "2026-12-02T15:58:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T17:17:22.430Z"
+    },
+    {
+      "id": "9f107fff37ad",
+      "category": "release",
+      "tldr": "State of Decay 3 has been given an early access release date, according to PC Gamer.",
+      "why_it_matters": "Early access makes it playable sooner, so zombie survival fans can plan to try it once the date arrives. The summary gives no platform or price details yet.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "State of Decay 3",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+        "published_at": "2026-12-02T15:55:56.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg?t=1796208335",
+        "steam_appid": 1340720,
+        "steam_url": "https://store.steampowered.com/app/1340720/"
+      },
+      "created_at": "2026-12-02T17:17:24.237Z"
+    },
+    {
+      "id": "eeaeee19e1ed",
+      "category": "release",
+      "tldr": "State of Decay 3 will launch in Early Access on PC on March 2, 2027.",
+      "why_it_matters": "PC players who enjoy survival and zombie open-world games can wishlist it now. Early Access means the game will still change, so wait for reviews before buying.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "State of Decay 3",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027",
+        "published_at": "2026-12-02T15:12:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg?t=1796208335",
+        "steam_appid": 1340720,
+        "steam_url": "https://store.steampowered.com/app/1340720/"
+      },
+      "created_at": "2026-12-02T17:17:43.502Z"
+    },
+    {
+      "id": "474f88ea1409",
+      "category": "industry",
+      "tldr": "Former Id Software staff who were laid off have formed Hidden Horses, an employee-owned studio, and are turning to crowdfunding.",
+      "why_it_matters": "Players who follow id-style shooters may want to watch Hidden Horses for its first game, though no title, platforms or release details are given yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned",
+        "published_at": "2026-12-02T15:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T17:17:52.296Z"
+    },
+    {
+      "id": "e395ffac2b9e",
+      "category": "release",
+      "tldr": "Smilegate will publish an untitled AAA open-world satirical action adventure from Absurd Ventures, Dan Houser's studio.",
+      "why_it_matters": "A new open-world action game from a known team is worth noting, but no title, platforms or release window is given yet. Wishlist-watch only until details arrive.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game",
+        "published_at": "2026-12-02T14:35:14.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-02T17:17:57.635Z"
+    },
     {
       "id": "1422477af155",
       "category": "hardware",
@@ -983,179 +1148,6 @@
         "steam_url": "https://store.steampowered.com/app/1808500/"
       },
       "created_at": "2026-11-30T19:25:07.164Z"
-    },
-    {
-      "id": "95fc1cb84a05",
-      "category": "release",
-      "tldr": "Gears of War: E-Day's Season 2, called Legacy, marks the franchise's twentieth anniversary with new content.",
-      "why_it_matters": "Players who enjoy co-op shooters may want to check out the season, though the full contents are not detailed in the available information.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Gears of War: E-Day",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
-        "published_at": "2026-11-30T17:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1794241534",
-        "steam_appid": 3010850,
-        "steam_url": "https://store.steampowered.com/app/3010850/"
-      },
-      "created_at": "2026-12-01T02:12:04.548Z"
-    },
-    {
-      "id": "d371c89b0aac",
-      "category": "release",
-      "tldr": "Rock Paper Shotgun's reviewer says Dawn of War 4 plays as a blobby strategy game on Normal difficulty.",
-      "why_it_matters": "Players who want finesse should note the reviewer found little need for multiple control groups on Normal, so harder settings may matter more. Worth a look for strategy fans.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Dawn of War 4",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
-        "published_at": "2026-11-30T17:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
-        "steam_appid": 2272360,
-        "steam_url": "https://store.steampowered.com/app/2272360/"
-      },
-      "created_at": "2026-11-30T19:25:08.097Z"
-    },
-    {
-      "id": "6e0d8f559f2c",
-      "category": "release",
-      "tldr": "Arc Raiders is getting PvE content back, and Embark warns early versions may not be perfect.",
-      "why_it_matters": "Players who stepped away over the missing PvE mode may want to revisit the game. Embark says early attempts may miss the mark, so expect rough edges at first.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Arc Raiders",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/",
-        "published_at": "2026-11-30T17:14:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/41ee6c5c81a5797132879892586465b917acc563/header_alt_assets_9.jpg?t=1794215815",
-        "steam_appid": 1808500,
-        "steam_url": "https://store.steampowered.com/app/1808500/"
-      },
-      "created_at": "2026-11-30T19:25:13.217Z"
-    },
-    {
-      "id": "6536ff9fb254",
-      "category": "release",
-      "tldr": "Hela: of Mice & Magic reveals how its open world is designed to be explored as a playground.",
-      "why_it_matters": "The piece focuses on open-world design, so players weighing a wishlist should check it out. Platforms, release date and price are still unknown from this source.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Hela: of Mice & Magic",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/",
-        "published_at": "2026-11-30T17:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796004328",
-        "steam_appid": 3161310,
-        "steam_url": "https://store.steampowered.com/app/3161310/"
-      },
-      "created_at": "2026-12-01T02:12:05.502Z"
-    },
-    {
-      "id": "8536a15b5aff",
-      "category": "industry",
-      "tldr": "Yager Development, the German studio behind Spec Ops: The Line, has filed a preliminary insolvency notice.",
-      "why_it_matters": "Players wanting more from the studio's shooter work should watch for news on its future, as the studio's direction and any upcoming projects are now unclear.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
-        "published_at": "2026-11-30T16:43:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T19:25:22.108Z"
-    },
-    {
-      "id": "6dca8bab181b",
-      "category": "hardware",
-      "tldr": "iFixit found the revised European Switch 2 battery now removable with only a standard Philips screwdriver.",
-      "why_it_matters": "Players hoping to replace batteries later will find it far easier than on the original launch model. The change follows new EU rules requiring user-removable batteries from February 2027.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
-        "published_at": "2026-11-30T16:42:41.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T02:12:06.444Z"
-    },
-    {
-      "id": "3aae63ab2c1b",
-      "category": "release",
-      "tldr": "A demo for Attack on Titan 3 launches on December 1.",
-      "why_it_matters": "Players curious about the action game can try it from December 1. The summary is short, so details beyond the launch date are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Attack on Titan 3",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1",
-        "published_at": "2026-11-30T16:35:26.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T19:25:25.404Z"
-    },
-    {
-      "id": "54ebcd503732",
-      "category": "release",
-      "tldr": "Devolver Digital will host a Devolver Direct showcase titled Volvy's Game Factory on December 3.",
-      "why_it_matters": "Devolver often shows off indie and action games, so watch the showcase for new shooters or action titles to wishlist. Specific games are not named in this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3",
-        "published_at": "2026-11-30T16:11:15.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-11-30T16:22:09.966Z"
-    },
-    {
-      "id": "c15288bd2965",
-      "category": "release",
-      "tldr": "Dimensionals, a roguelike turn-based RPG, is set for PS5, Xbox Series and Xbox One on December 18.",
-      "why_it_matters": "A Switch version is due in 2027, so Switch players can wishlist it now. Turn-based roguelike fans on console have a firm date to plan around.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Dimensionals",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/11/dimensionals-coming-to-ps5-xbox-series-and-xbox-one-on-december-18-switch-in-2027",
-        "published_at": "2026-11-30T15:50:02.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2856450/b3527a7183bca76826b7a5f3db2b9f9d586c4138/header.jpg?t=1746057103",
-        "steam_appid": 2856450,
-        "steam_url": "https://store.steampowered.com/app/2856450/"
-      },
-      "created_at": "2026-12-01T11:29:38.403Z"
     }
   ]
 }
