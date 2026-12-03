@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:03:02.499Z",
+  "generated_at": "2026-12-03T02:47:01.357Z",
   "version": 1,
   "cards": [
     {
@@ -486,6 +486,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-02T11:30:51.377Z"
+    },
+    {
+      "id": "bde789e15b59",
+      "category": "release",
+      "tldr": "Panzer Dragoon II Zwei: Remake, a rail shooter remake, is set to launch on January 21, 2027.",
+      "why_it_matters": "It arrives on PS5, Xbox Series, Switch 2 and PC, so shooter fans on those platforms have a dated release to add to their wishlist.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Panzer Dragoon II Zwei: Remake",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-02T11:05:21.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T02:46:57.651Z"
     },
     {
       "id": "aec849008a95",
@@ -1136,28 +1153,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-01T11:29:15.959Z"
-    },
-    {
-      "id": "4a60941e4fa6",
-      "category": "release",
-      "tldr": "Skyblivion, the Oblivion remake mod, is now targeting an early 2027 release window after repeated delays.",
-      "why_it_matters": "Fans of Oblivion can start planning for early 2027, with a showcase due beforehand to confirm an exact release date. Keep an eye out for that date.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Skyblivion",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-window-with-the-massive-oblivion-remake-mod-set-to-arrive-early-next-year",
-        "published_at": "2026-12-01T10:07:30.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-01T11:29:17.822Z"
     }
   ]
 }
