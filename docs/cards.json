@@ -1,7 +1,182 @@
 {
-  "generated_at": "2026-12-03T14:39:10.864Z",
+  "generated_at": "2026-12-03T17:21:53.264Z",
   "version": 1,
   "cards": [
+    {
+      "id": "bb287fbc0878",
+      "category": "industry",
+      "tldr": "Activision has acquired Methodical Games, a Raleigh studio that will develop the next Halo game.",
+      "why_it_matters": "The next Halo game is now in development at a newly acquired studio, but platforms, release timing and gameplay details are still unknown. Worth watching for a reveal.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Halo",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/activision-acquires-methodical-games-to-develop-next-halo-game",
+        "published_at": "2026-12-03T17:20:46.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/"
+        },
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-03T17:21:04.505Z"
+    },
+    {
+      "id": "a6c7e10ba929",
+      "category": "release",
+      "tldr": "CD Projekt Red appears to confirm a new Witcher 4 showing at next week's The Game Awards.",
+      "why_it_matters": "Players wanting Witcher 4 news should keep an eye on the ceremony next week. No release date or platforms are confirmed yet, so there is nothing to pre-order or buy.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
+        "published_at": "2026-12-03T17:13:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T17:21:06.278Z"
+    },
+    {
+      "id": "32c5b1454a4b",
+      "category": "release",
+      "tldr": "Europa is coming to PS5 and Xbox Series, according to a Gematsu announcement.",
+      "why_it_matters": "Console players get a new adventure release to add to their wishlist, though details beyond the platforms are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Europa",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
+        "published_at": "2026-12-03T17:05:57.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T17:21:07.713Z"
+    },
+    {
+      "id": "564e48387b20",
+      "category": "release",
+      "tldr": "EA has officially revealed Marvel's Iron Man, a single-player action-adventure game developed by Motive.",
+      "why_it_matters": "A new major action-adventure is now confirmed, so worth adding to your watchlist. Platforms, release date and price are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Marvel's Iron Man",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
+        "published_at": "2026-12-03T16:12:26.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T17:21:16.785Z"
+    },
+    {
+      "id": "337534ad422a",
+      "category": "release",
+      "tldr": "Marvel's Iron Man has been revealed with a trailer and is set to launch in 2027.",
+      "why_it_matters": "A single-player action-adventure with upgradable suit and flying combat, so it is worth watching. A gameplay showcase is planned for 20 January, which will show more.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Marvel's Iron Man",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer",
+        "published_at": "2026-12-03T16:07:48.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-03T17:21:19.475Z"
+    },
+    {
+      "id": "8a8ace405ebc",
+      "category": "release",
+      "tldr": "EA has shown its first proper three-minute look at Marvel's Iron Man, developed by Motive.",
+      "why_it_matters": "Players who want a flight and combat action game should keep an eye on it. Release date, platforms and price are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Marvel's Iron Man",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
+        "published_at": "2026-12-03T16:01:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T17:21:21.147Z"
+    },
+    {
+      "id": "bee32c99a193",
+      "category": "release",
+      "tldr": "Horses, a horror game once refused by Steam and the Epic store, now has an anniversary edition on GOG.",
+      "why_it_matters": "The new edition adds a native macOS build, gameplay improvements and behind-the-scenes extras. Players interested in horror can now buy it on GOG.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Horses",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store",
+        "published_at": "2026-12-03T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T17:21:25.001Z"
+    },
+    {
+      "id": "a49ce0159c25",
+      "category": "industry",
+      "tldr": "MindsEye's Blacklisted DLC mission appears to have been quietly removed as the studio's sabotage claims face legal action.",
+      "why_it_matters": "Players wanting the Blacklisted mission may find it gone for good, so anyone interested should check its availability now. The wider legal dispute is still unknown in its outcome.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "MindsEye",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
+        "published_at": "2026-12-03T15:31:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265250/1317291eb50fb52ae5bf630ec4234a54797577c5/header.jpg?t=1786541757",
+        "steam_appid": 3265250,
+        "steam_url": "https://store.steampowered.com/app/3265250/"
+      },
+      "created_at": "2026-12-03T17:21:28.956Z"
+    },
+    {
+      "id": "e02838fd796f",
+      "category": "release",
+      "tldr": "ARC Raiders joins Xbox Game Pass today on Xbox Series X|S and PC.",
+      "why_it_matters": "Game Pass subscribers can now play this third-person extraction shooter without buying it. Worth trying if you enjoy extraction gameplay and want to test it for free.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "ARC Raiders",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
+        "published_at": "2026-12-03T15:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/41ee6c5c81a5797132879892586465b917acc563/header_alt_assets_9.jpg?t=1794215815",
+        "steam_appid": 1808500,
+        "steam_url": "https://store.steampowered.com/app/1808500/"
+      },
+      "created_at": "2026-12-03T17:21:37.116Z"
+    },
     {
       "id": "3cb52e95a199",
       "category": "industry",
@@ -56,6 +231,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-03T14:38:29.225Z"
+    },
+    {
+      "id": "8e6210ade240",
+      "category": "hardware",
+      "tldr": "Backbone has released a free Windows app that streams PC games to phones, Apple TV and Roku.",
+      "why_it_matters": "PC players gain a free way to play their library on phones or TVs without needing a Backbone controller. Worth a look if you already stream games at home.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on",
+        "published_at": "2026-12-03T14:30:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T17:21:42.172Z"
     },
     {
       "id": "10d6440ba1f2",
@@ -939,204 +1131,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-03T08:55:26.757Z"
-    },
-    {
-      "id": "ada62b7127a8",
-      "category": "release",
-      "tldr": "Minecraft Dungeons II: The Humblers Awaken is now out, according to Xbox Wire.",
-      "why_it_matters": "A new Minecraft Dungeons entry launching now is worth a look for action fans. The announcement does not yet detail platforms or price, so check the store page before buying.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Minecraft Dungeons II: The Humblers Awaken",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/01/minecraft-dungeons-ii-the-humblers-awaken-is-out-today/",
-        "published_at": "2026-12-01T17:30:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T20:22:29.556Z"
-    },
-    {
-      "id": "a32bac0bd224",
-      "category": "release",
-      "tldr": "Starbreeze has released a Payday sequel on Fortnite, four months after its first Payday game arrived there.",
-      "why_it_matters": "The sequel looks very similar to the original, so players wanting a new Payday experience should check how much it changes before playing. Details of gameplay differences are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Payday 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
-        "published_at": "2026-12-01T17:27:48.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/c44949287e8ffa2518f01b5033b8431dd0f984e4/header.jpg?t=1795005310",
-        "steam_appid": 218620,
-        "steam_url": "https://store.steampowered.com/app/218620/"
-      },
-      "created_at": "2026-12-01T20:22:33.057Z"
-    },
-    {
-      "id": "67222783d939",
-      "category": "release",
-      "tldr": "Capcom says it is using community feedback to shape the Monster Hunter Wilds expansion, Ascendance.",
-      "why_it_matters": "Players who bounced off the base game over difficulty or performance may want to wait and see whether Ascendance fixes those issues. Specific changes are not detailed yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Monster Hunter Wilds",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
-        "published_at": "2026-12-01T16:22:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1787549555",
-        "steam_appid": 2246340,
-        "steam_url": "https://store.steampowered.com/app/2246340/"
-      },
-      "created_at": "2026-12-01T17:05:53.850Z"
-    },
-    {
-      "id": "54e105a1039a",
-      "category": "release",
-      "tldr": "Elta: Defy All Gods, an action-platformer, is slated for release on February 2, 2027.",
-      "why_it_matters": "A metroidvania-style action game with melee combat and a dragon companion, worth adding to your wishlist if you enjoy action platformers.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Elta: Defy All Gods",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/01/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
-        "published_at": "2026-12-01T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/b6b5c2d1f413b7b1d300d652ca9ff5679d47249f/header_alt_assets_0.jpg?t=1794230229",
-        "steam_appid": 2659410,
-        "steam_url": "https://store.steampowered.com/app/2659410/"
-      },
-      "created_at": "2026-12-01T17:06:01.104Z"
-    },
-    {
-      "id": "4e042c346226",
-      "category": "release",
-      "tldr": "Second Stone, an action RPG, is coming to PlayStation 5, Xbox Series and Switch 2.",
-      "why_it_matters": "Players of action RPGs on these consoles can add it to their watchlist. The full release details beyond the listed platforms are not yet confirmed in this report.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Second Stone",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/second-stone-adds-ps5-xbox-series-and-switch-2-versions",
-        "published_at": "2026-12-01T15:31:39.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557360/926a126d96cc9d06185873320eb27098c0519bbd/header.jpg?t=1794989265",
-        "steam_appid": 3557360,
-        "steam_url": "https://store.steampowered.com/app/3557360/"
-      },
-      "created_at": "2026-12-01T17:06:06.552Z"
-    },
-    {
-      "id": "c74d60d12515",
-      "category": "release",
-      "tldr": "Second Stone, an exploration-heavy action RPG from Skyward Entertainment, has been announced for PS5.",
-      "why_it_matters": "A PS5 release is now confirmed, so action RPG fans can add it to their wishlist. Release date and price are not covered in this announcement.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Second Stone",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/",
-        "published_at": "2026-12-01T15:15:59.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557360/926a126d96cc9d06185873320eb27098c0519bbd/header.jpg?t=1794989265",
-        "steam_appid": 3557360,
-        "steam_url": "https://store.steampowered.com/app/3557360/"
-      },
-      "created_at": "2026-12-01T17:06:18.553Z"
-    },
-    {
-      "id": "e681783e6aa3",
-      "category": "industry",
-      "tldr": "PC Gamer looks back at the making of Call of Duty: Infinite Warfare, a campaign that was heavily downvoted.",
-      "why_it_matters": "A retrospective on development, not news of a new release. Players wanting a shooter with an unusual story may find it worth revisiting, though no new details are given here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Call of Duty: Infinite Warfare",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/call-of-duty/the-making-of-infinite-warfare-call-of-dutys-most-daring-and-downvoted-campaign-i-think-that-the-folks-at-infinity-ward-probably-thought-i-was-a-little-crazy-when-i-came-in/",
-        "published_at": "2026-12-01T14:48:22.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292730/header.jpg?t=1755558170",
-        "steam_appid": 292730,
-        "steam_url": "https://store.steampowered.com/app/292730/"
-      },
-      "created_at": "2026-12-01T17:06:24.845Z"
-    },
-    {
-      "id": "a3fe60590433",
-      "category": "release",
-      "tldr": "Kirby and the World Beyond is set to launch for Switch 2 on March 4, 2027.",
-      "why_it_matters": "A platformer release date for Switch 2 is now confirmed, so action fans can add it to their wishlist. Details beyond the launch date are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Kirby and the World Beyond",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027",
-        "published_at": "2026-12-01T14:04:59.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T14:24:43.549Z"
-    },
-    {
-      "id": "fe12dc5d1c8b",
-      "category": "release",
-      "tldr": "Nintendo has confirmed a March release date for Kirby and the World Beyond, a 3D Kirby platformer.",
-      "why_it_matters": "Players should note the March date and watch for details on the special Joy-Con controllers announced alongside it. It is a platformer rather than a shooter, so relevance is moderate.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Kirby and the World Beyond",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
-        "published_at": "2026-12-01T14:04:32.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T17:06:32.331Z"
-    },
-    {
-      "id": "6a2a7b7dfe34",
-      "category": "release",
-      "tldr": "Helldivers 2 is adding a new Essential Warbond called Helldrivers, arriving on 8 December.",
-      "why_it_matters": "A compact two-page Warbond of weapons, armour and items to unlock. Worth a look if you play Helldivers 2 regularly, as the smaller unlock path may be quicker to finish.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Helldivers 2",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
-        "published_at": "2026-12-01T14:00:13.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
-        "steam_appid": 553850,
-        "steam_url": "https://store.steampowered.com/app/553850/"
-      },
-      "created_at": "2026-12-01T14:24:48.974Z"
     }
   ]
 }
