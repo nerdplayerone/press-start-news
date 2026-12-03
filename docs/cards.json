@@ -1,7 +1,134 @@
 {
-  "generated_at": "2026-12-03T11:41:04.703Z",
+  "generated_at": "2026-12-03T14:39:10.864Z",
   "version": 1,
   "cards": [
+    {
+      "id": "3cb52e95a199",
+      "category": "industry",
+      "tldr": "Resident Evil Requiem's producer says its story DLC is progressing smoothly, as the game wins a PlayStation award.",
+      "why_it_matters": "Requiem earned a Grand Award from Sony for third-party PS5 sales, so story DLC is on the way. Still unknown: its content, release date and price.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Resident Evil Requiem",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/",
+        "published_at": "2026-12-03T14:33:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+        "steam_appid": 3764200,
+        "steam_url": "https://store.steampowered.com/app/3764200/"
+      },
+      "created_at": "2026-12-03T14:38:23.436Z"
+    },
+    {
+      "id": "a896518ef223",
+      "category": "hardware",
+      "tldr": "PlayStation Link wireless technology is expanding to more gaming accessories.",
+      "why_it_matters": "Players wanting low-latency, lossless wireless audio may soon get more compatible accessories. Specific products and release details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/",
+        "published_at": "2026-12-03T14:31:04.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T14:38:25.484Z"
+    },
+    {
+      "id": "82f1a5532d24",
+      "category": "hardware",
+      "tldr": "Backbone has released the Neo PlayStation Edition, a mobile controller with a DualShock-style symmetrical thumbstick layout.",
+      "why_it_matters": "Players who wanted a PlayStation-style layout on a clamp-on phone controller now have a new option at $99.99, sold through Backbone's store and retailers.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming",
+        "published_at": "2026-12-03T14:30:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T14:38:29.225Z"
+    },
+    {
+      "id": "10d6440ba1f2",
+      "category": "release",
+      "tldr": "Sea of Solitude: The Director's Cut is coming to PS5, Xbox Series and PC in spring 2027.",
+      "why_it_matters": "A confirmed release window for a narrative adventure game. Worth adding to your wishlist if you enjoy story-driven action-adventure titles on PC or console.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Sea of Solitude: The Director's Cut",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sea-of-solitude-the-directors-cut-coming-to-ps5-xbox-series-and-pc-in-spring-2027",
+        "published_at": "2026-12-03T13:58:34.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T14:38:39.873Z"
+    },
+    {
+      "id": "e69750372f03",
+      "category": "hardware",
+      "tldr": "Sony has released another PS5 firmware update, its fourth in six weeks, aimed at jailbreak exploits.",
+      "why_it_matters": "Players wanting to stay on their current firmware may face pressure to update, and jailbreak-based mods may stop working. Still unknown: what the update changes beyond blocking jailbreaks.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+        "published_at": "2026-12-03T12:27:58.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T14:38:51.735Z"
+    },
+    {
+      "id": "fca96ca10c5a",
+      "category": "release",
+      "tldr": "Nioh 3 is being praised as one of 2026's sharpest Soulslike games.",
+      "why_it_matters": "A strong Soulslike for action fans to consider adding to their list. Release details are not covered in this piece, so timing is still unclear.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Nioh 3",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/part-spirited-samurai-part-nimble-ninja-nioh-3-is-one-of-2026s-sharpest-soulslikes",
+        "published_at": "2026-12-03T12:00:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg?t=1772090941",
+        "steam_appid": 3681010,
+        "steam_url": "https://store.steampowered.com/app/3681010/"
+      },
+      "created_at": "2026-12-03T14:38:53.164Z"
+    },
+    {
+      "id": "da95648385df",
+      "category": "release",
+      "tldr": "Rockstar says GTA 6 satire has shifted to new subjects, as the studio looks for fresh targets.",
+      "why_it_matters": "Players wanting a sense of GTA 6's tone can read this as a hint that its satire will feel different. Details on release and content are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+        "published_at": "2026-12-03T11:57:51.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T14:38:57.202Z"
+    },
     {
       "id": "7e30c3322f67",
       "category": "hardware",
@@ -1010,141 +1137,6 @@
         "steam_url": "https://store.steampowered.com/app/553850/"
       },
       "created_at": "2026-12-01T14:24:48.974Z"
-    },
-    {
-      "id": "b294e1d3e58c",
-      "category": "release",
-      "tldr": "Demon Turf is coming to Switch 2 on December 22 as a Nintendo Switch 2 Edition.",
-      "why_it_matters": "Players who want a fast action platformer on Switch 2 can plan to pick it up on its December 22 release date.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Demon Turf",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22",
-        "published_at": "2026-12-01T14:00:05.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T14:24:50.619Z"
-    },
-    {
-      "id": "abf09f37aa3b",
-      "category": "release",
-      "tldr": "Voivod: The Nuclear Warrior, a side-scrolling action adventure, has a launch date of January 26, 2027.",
-      "why_it_matters": "Action and Metroidvania fans can now mark the date. The summary is cut short, so platforms beyond PlayStation 5 and the wider feature list are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Voivod: The Nuclear Warrior",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/voivod-the-nuclear-warrior-launches-january-26-2027",
-        "published_at": "2026-12-01T13:42:04.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589910/27aaa59ce5576b4a98de3a84c15c0eac236debed/header.jpg?t=1796131408",
-        "steam_appid": 3589910,
-        "steam_url": "https://store.steampowered.com/app/3589910/"
-      },
-      "created_at": "2026-12-01T14:24:58.191Z"
-    },
-    {
-      "id": "4fac91474722",
-      "category": "release",
-      "tldr": "Report: GTA 6 reportedly took 40% of all playtime on PS5 and Xbox Series X/S in its launch week.",
-      "why_it_matters": "Shows how completely the game dominated console play at launch, though the playtime figure is unconfirmed. Players interested in it can already buy it, so no wait is needed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
-        "published_at": "2026-12-01T13:37:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T17:06:37.721Z"
-    },
-    {
-      "id": "4062b28048fc",
-      "category": "release",
-      "tldr": "Co-op demolition and exploration game JUNKERS has been announced for PC by ROGUE GERBIL STUDIO.",
-      "why_it_matters": "A new co-op PC title with demolition and exploration is now on the radar, though further details on features and release timing are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "JUNKERS",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/co-op-demolition-and-exploration-game-junkers-announced-for-pc",
-        "published_at": "2026-12-01T13:35:14.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166210/b809b8101bb88a815150e604e09c958d194ab5bd/header.jpg?t=1796124796",
-        "steam_appid": 5166210,
-        "steam_url": "https://store.steampowered.com/app/5166210/"
-      },
-      "created_at": "2026-12-01T14:25:06.059Z"
-    },
-    {
-      "id": "5446c8810f5c",
-      "category": "release",
-      "tldr": "Ironwing Valiant's public playtest for Record of Astera has been updated with new mechs and arena fights.",
-      "why_it_matters": "Players interested in mecha action RPGs can try the new content now. The summary is brief, so details on platforms and how long the playtest runs are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Ironwing Valiant",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/ironwing-valiant-record-of-astera-public-playtest-updated-with-new-mechs-arena-fights-more",
-        "published_at": "2026-12-01T13:32:08.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T14:25:10.795Z"
-    },
-    {
-      "id": "8ce84ec7df2f",
-      "category": "release",
-      "tldr": "Bloodbreaker: Labyrinth of the Witch has a July 2027 launch date across PS5, Xbox Series, Switch 2, Switch and PC.",
-      "why_it_matters": "A side-scrolling action adventure with metroidvania roots now has a firm release window to wishlist. Full details on gameplay and pricing are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Bloodbreaker: Labyrinth of the Witch",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/bloodbreaker-labyrinth-of-the-witch-launches-in-july-2027-for-ps5-xbox-series-switch-2-switch-and-pc",
-        "published_at": "2026-12-01T13:24:15.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530380/fea41506f702339f68eaf8d60e24535d8a3d6721/header.jpg?t=1796131390",
-        "steam_appid": 3530380,
-        "steam_url": "https://store.steampowered.com/app/3530380/"
-      },
-      "created_at": "2026-12-01T14:25:12.333Z"
-    },
-    {
-      "id": "fb0d1a2725eb",
-      "category": "release",
-      "tldr": "Cooperative action game Little Cheese Works is set to launch for PC via Steam in 2027.",
-      "why_it_matters": "Players who enjoy co-op action games can add it to their wishlist now. The exact release date and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Little Cheese Works",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/little-cheese-works-launches-in-2027",
-        "published_at": "2026-12-01T13:22:05.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527940/header.jpg?t=1796131891",
-        "steam_appid": 2527940,
-        "steam_url": "https://store.steampowered.com/app/2527940/"
-      },
-      "created_at": "2026-12-01T14:25:15.984Z"
     }
   ]
 }
