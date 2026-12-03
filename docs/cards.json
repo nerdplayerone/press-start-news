@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-03T08:55:31.380Z",
+  "generated_at": "2026-12-03T11:41:04.703Z",
   "version": 1,
   "cards": [
+    {
+      "id": "7e30c3322f67",
+      "category": "hardware",
+      "tldr": "Sony has released another PS5 system software update, version 26.08-14.40.00, focused on security and stability.",
+      "why_it_matters": "Players should install it when convenient, as it is available now at 1.267 GB. Patch notes mention only general security fixes, so the specific changes are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
+        "published_at": "2026-12-03T11:14:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T11:40:29.424Z"
+    },
+    {
+      "id": "0f32e7a391ee",
+      "category": "hardware",
+      "tldr": "The RTX 5070 has reached the top spot as the most popular graphics card, for the second time.",
+      "why_it_matters": "Players weighing a graphics card upgrade may find this useful context, though the summary gives no performance or price details to act on.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
+        "published_at": "2026-12-03T11:02:43.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T11:40:34.344Z"
+    },
+    {
+      "id": "30697827aac4",
+      "category": "release",
+      "tldr": "Arc of Icarus is a sci-fi colony builder where players guide a tribe across a rotating ringworld.",
+      "why_it_matters": "Players who enjoy migration-focused strategy games may want to watch this one. No release date or platforms are given in this coverage, so it is still unknown when it arrives.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Arc of Icarus",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
+        "published_at": "2026-12-03T11:01:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579540/15b212aff14708e86a22673e9d06c9345e3dd6a5/header.jpg?t=1796207806",
+        "steam_appid": 4579540,
+        "steam_url": "https://store.steampowered.com/app/4579540/"
+      },
+      "created_at": "2026-12-03T11:40:36.802Z"
+    },
+    {
+      "id": "2ed76e8281fa",
+      "category": "release",
+      "tldr": "Rockstar originally planned three protagonists for GTA 6, like GTA 5, before settling on a different approach.",
+      "why_it_matters": "Players wanting to know how GTA 6 is structured can note the protagonist setup changed during development. Details of the final cast and story are still unknown from this report.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+        "published_at": "2026-12-03T09:32:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T11:40:48.773Z"
+    },
     {
       "id": "31f61c1a766c",
       "category": "release",
@@ -74,6 +146,10 @@
         {
           "outlet": "Gematsu",
           "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
         }
       ],
       "image": {
@@ -1069,86 +1145,6 @@
         "steam_url": "https://store.steampowered.com/app/2527940/"
       },
       "created_at": "2026-12-01T14:25:15.984Z"
-    },
-    {
-      "id": "c61feeb95321",
-      "category": "release",
-      "tldr": "Eurogamer reviews Virtue and a Sledgehammer, a game where the player smashes many robots in a forest setting.",
-      "why_it_matters": "A reviewer found the robot-smashing violence the best part, so action fans may find it worth a look. The review's verdict is not clear from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Virtue and a Sledgehammer",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/virtue-and-a-sledgehammer-review",
-        "published_at": "2026-12-01T12:45:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3743260/93488f22c9da9e61dd2b9092d149695bcc846e71/header.jpg?t=1793197089",
-        "steam_appid": 3743260,
-        "steam_url": "https://store.steampowered.com/app/3743260/"
-      },
-      "created_at": "2026-12-01T14:25:32.286Z"
-    },
-    {
-      "id": "f6ff0b19bc7f",
-      "category": "release",
-      "tldr": "FuRyu has announced ASTERCORD, a Soulslike action game coming to PC.",
-      "why_it_matters": "A new Soulslike for PC is worth adding to your wishlist if you enjoy punishing action games. Release date and other details are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "ASTERCORD",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc",
-        "published_at": "2026-12-01T12:43:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3455340/b3d65eae52b32043cbdfd38a036ce0c063fea7e2/header.jpg?t=1796119259",
-        "steam_appid": 3455340,
-        "steam_url": "https://store.steampowered.com/app/3455340/"
-      },
-      "created_at": "2026-12-01T14:25:34.090Z"
-    },
-    {
-      "id": "55a7d64b3cc8",
-      "category": "release",
-      "tldr": "Gun-fu first-person shooter Gentleman's Violence is set to launch on PC via Steam in late 2027.",
-      "why_it_matters": "Shooter fans can wishlist it on Steam now. The summary is cut off, so details on gameplay and the developer are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Gentleman's Violence",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/gun-fu-first-person-shooter-gentlemans-violence-launches-in-late-2027",
-        "published_at": "2026-12-01T12:41:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4204610/960e3be83805e272500eb14c63a1604ae8c9e442/header.jpg?t=1788113531",
-        "steam_appid": 4204610,
-        "steam_url": "https://store.steampowered.com/app/4204610/"
-      },
-      "created_at": "2026-12-01T14:25:35.677Z"
-    },
-    {
-      "id": "1789ad9ed669",
-      "category": "industry",
-      "tldr": "Report: Star Wars Eclipse staff at Quantic Dream have reportedly been affected by a restructuring that began earlier this year.",
-      "why_it_matters": "Still unknown how far the restructuring reaches or whether it will delay Star Wars Eclipse. Worth watching for official updates before planning around the game.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Star Wars Eclipse",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
-        "published_at": "2026-12-01T12:25:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T20:22:49.182Z"
     }
   ]
 }
