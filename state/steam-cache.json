@@ -1466,5 +1466,63 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265250/1317291eb50fb52ae5bf630ec4234a54797577c5/header.jpg?t=1786541757",
       "url": "https://store.steampowered.com/app/3265250/"
     }
+  },
+  "far far west": {
+    "at": "2026-12-03T20:16:32.351Z",
+    "match": {
+      "appid": 3124540,
+      "name": "Far Far West",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/3d16cdbe9779e103635fe500acebc1cca9239773/header_alt_assets_6.jpg?t=1796317245",
+      "url": "https://store.steampowered.com/app/3124540/"
+    }
+  },
+  "lost boys of mottistone": {
+    "at": "2026-12-03T20:16:35.364Z",
+    "match": {
+      "appid": 4265090,
+      "name": "Lost Boys of Mottistone",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4265090/8cceba72e9752a3319204175db6d535f936f1b9f/header.jpg?t=1796326286",
+      "url": "https://store.steampowered.com/app/4265090/"
+    }
+  },
+  "wild wild eden": {
+    "at": "2026-12-03T20:16:38.329Z",
+    "match": {
+      "appid": 2478130,
+      "name": "Wild Wild Eden",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478130/a8c532d442301208ff92c9522902d86d36045586/header.jpg?t=1796299095",
+      "url": "https://store.steampowered.com/app/2478130/"
+    }
+  },
+  "awd industries ele 6": {
+    "at": "2026-12-03T20:16:41.437Z",
+    "match": {
+      "appid": 3713440,
+      "name": "AWD INDUSTRIES: ELE-6",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713440/c0485c5daa944a8d90f6cbbe413bdfac68bd52f4/header.jpg?t=1796325232",
+      "url": "https://store.steampowered.com/app/3713440/"
+    }
+  },
+  "expanse osiris reborn": {
+    "at": "2026-12-03T20:16:44.363Z",
+    "match": {
+      "appid": 3727390,
+      "name": "The Expanse: Osiris Reborn",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3727390/29369846b5ba94b2b1620eb8dd5aa8488f058d90/header.jpg?t=1794402925",
+      "url": "https://store.steampowered.com/app/3727390/"
+    }
+  },
+  "grave seasons": {
+    "at": "2026-12-03T20:16:47.396Z",
+    "match": {
+      "appid": 3255110,
+      "name": "Grave Seasons",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255110/4147ac320e25fa3728e80dc0a14608d28a93d49a/header.jpg?t=1795753473",
+      "url": "https://store.steampowered.com/app/3255110/"
+    }
+  },
+  "iron man": {
+    "at": "2026-12-03T20:16:48.872Z",
+    "match": null
   }
 }

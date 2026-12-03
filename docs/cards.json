@@ -1,7 +1,243 @@
 {
-  "generated_at": "2026-12-03T17:21:53.264Z",
+  "generated_at": "2026-12-03T20:16:48.880Z",
   "version": 1,
   "cards": [
+    {
+      "id": "7c0d1b722dd7",
+      "category": "hardware",
+      "tldr": "Sony is taking preorders for refurbished PS5 slim consoles, digital at $499 and disc at $549.",
+      "why_it_matters": "Both models cost $100 less than new and carry a 12-month Sony warranty, though they may have minor cosmetic flaws and no vertical stands. Set to ship December 18th.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+        "published_at": "2026-12-03T20:13:23.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T20:15:39.180Z"
+    },
+    {
+      "id": "e8f10d0f9cbe",
+      "category": "release",
+      "tldr": "Yakuza prequel Stranger Than Heaven lets players fight enemies and remix their grunts into songs.",
+      "why_it_matters": "A story spanning five decades with a music remix feature. Fans of brawling action should watch for more details, as the summary alone does not confirm release timing or platforms.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Stranger Than Heaven",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/make-sweet-music-and-punch-bad-guys-into-submission-across-five-decades-in-yakuza-prequel-stranger-than-heaven/",
+        "published_at": "2026-12-03T20:12:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
+        "steam_appid": 4260840,
+        "steam_url": "https://store.steampowered.com/app/4260840/"
+      },
+      "created_at": "2026-12-03T20:15:42.441Z"
+    },
+    {
+      "id": "ad01e9b5c6a2",
+      "category": "release",
+      "tldr": "Warhammer 40,000: Dawn of War 4 has received a day one patch with unit painting, ultrawide support and bug fixes.",
+      "why_it_matters": "If you play RTS games on PC, this patch adds ultrawide monitor support and fixes some bugs, so it is worth checking the notes before you start playing.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Warhammer 40,000: Dawn of War 4",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs",
+        "published_at": "2026-12-03T20:09:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
+        "steam_appid": 2272360,
+        "steam_url": "https://store.steampowered.com/app/2272360/"
+      },
+      "created_at": "2026-12-03T20:15:44.083Z"
+    },
+    {
+      "id": "a83cc02125e4",
+      "category": "release",
+      "tldr": "Far Far West's Christmas update adds exploding presents, killer Christmas trees and a fishing system.",
+      "why_it_matters": "A seasonal update for the frantic co-op shooter, so fans can jump back in for festive content. Details on how long it runs are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Far Far West",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/frantic-co-op-fps-far-far-wests-new-christmas-update-adds-exploding-presents-killer-christmas-trees-and-of-course-a-fishing-system/",
+        "published_at": "2026-12-03T20:08:23.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/3d16cdbe9779e103635fe500acebc1cca9239773/header_alt_assets_6.jpg?t=1796317245",
+        "steam_appid": 3124540,
+        "steam_url": "https://store.steampowered.com/app/3124540/"
+      },
+      "created_at": "2026-12-03T20:15:45.921Z"
+    },
+    {
+      "id": "d63cf92c528a",
+      "category": "release",
+      "tldr": "Lost Boys of Mottistone is a detective game set at a sinister WW2-era British boarding school.",
+      "why_it_matters": "Fans of Return of the Obra Dinn-style deduction may want to wishlist it. Release details are still unknown from this coverage, so the wait is open-ended.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Lost Boys of Mottistone",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/puzzle/lost-boys-of-mottistone-brings-obra-dinn-esque-detective-work-to-a-sinister-ww2-era-british-boarding-school/",
+        "published_at": "2026-12-03T20:07:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4265090/8cceba72e9752a3319204175db6d535f936f1b9f/header.jpg?t=1796326286",
+        "steam_appid": 4265090,
+        "steam_url": "https://store.steampowered.com/app/4265090/"
+      },
+      "created_at": "2026-12-03T20:15:47.245Z"
+    },
+    {
+      "id": "fadf3c2dac38",
+      "category": "release",
+      "tldr": "Shueisha Games and Magnus Games Studio released a new trailer for Wild Wild Eden at PC Gaming Show 2026.",
+      "why_it_matters": "The trailer previews an open-world game, but its release date and platforms are still unknown. Keep it on your watchlist and check for a launch announcement before committing.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Wild Wild Eden",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/wild-wild-eden-pc-gaming-show-2026-most-wanted-trailer",
+        "published_at": "2026-12-03T20:05:47.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478130/a8c532d442301208ff92c9522902d86d36045586/header.jpg?t=1796299095",
+        "steam_appid": 2478130,
+        "steam_url": "https://store.steampowered.com/app/2478130/"
+      },
+      "created_at": "2026-12-03T20:15:50.361Z"
+    },
+    {
+      "id": "2c9531c511b4",
+      "category": "release",
+      "tldr": "AWD Industries: Ele-6 is a co-operative driving shooter set across an apocalyptic wasteland, with players building and protecting convoys.",
+      "why_it_matters": "A shooter with co-op vehicle combat and convoy play suits fans of action shooters. Release details and platforms are still unknown, so wishlisting is the only practical step for now.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "AWD Industries: Ele-6",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/the-mad-max-vibes-are-off-the-charts-in-awd-industries-ele-6-a-co-operative-driving-shooter-where-your-vehicle-is-your-base-and-you-can-control-devastating-tornados/",
+        "published_at": "2026-12-03T20:04:15.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713440/c0485c5daa944a8d90f6cbbe413bdfac68bd52f4/header.jpg?t=1796325232",
+        "steam_appid": 3713440,
+        "steam_url": "https://store.steampowered.com/app/3713440/"
+      },
+      "created_at": "2026-12-03T20:15:51.938Z"
+    },
+    {
+      "id": "d91459a7c1cd",
+      "category": "release",
+      "tldr": "A new trailer shows the combat of The Expanse: Osiris Reborn, an RPG due in spring next year.",
+      "why_it_matters": "The trailer suggests fast, explosive combat, so RPG fans wanting action may want to add it to their wishlist. Exact platforms and details beyond the spring window are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Expanse: Osiris Reborn",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/the-expanse-osiris-reborns-latest-trailer-offers-a-very-convincing-look-at-its-snappy-explosive-combat/",
+        "published_at": "2026-12-03T20:03:43.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3727390/29369846b5ba94b2b1620eb8dd5aa8488f058d90/header.jpg?t=1794402925",
+        "steam_appid": 3727390,
+        "steam_url": "https://store.steampowered.com/app/3727390/"
+      },
+      "created_at": "2026-12-03T20:15:53.346Z"
+    },
+    {
+      "id": "fa90c97a3f9d",
+      "category": "release",
+      "tldr": "Grave Seasons, a farming life sim with a murder mystery twist, is set to launch in March.",
+      "why_it_matters": "Fans of Stardew Valley-style farming games may want to wishlist it. Platforms and price were not stated, so check later for those details.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grave Seasons",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/life-sim/grave-seasons-is-stardew-valley-with-a-killer-twist-and-its-out-in-march/",
+        "published_at": "2026-12-03T19:49:54.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3255110/4147ac320e25fa3728e80dc0a14608d28a93d49a/header.jpg?t=1795753473",
+        "steam_appid": 3255110,
+        "steam_url": "https://store.steampowered.com/app/3255110/"
+      },
+      "created_at": "2026-12-03T20:15:58.744Z"
+    },
+    {
+      "id": "7bc53a02bd7c",
+      "category": "release",
+      "tldr": "EA has shown its first gameplay of Iron Man, a game due in 2027.",
+      "why_it_matters": "Players wanting an action game with a flying hero can note the 2027 launch. The gameplay so far has not impressed the reviewer, so wait for further footage before wishlisting.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Iron Man",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
+        "published_at": "2026-12-03T18:01:54.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T20:16:08.885Z"
+    },
+    {
+      "id": "cbe75292dd9f",
+      "category": "industry",
+      "tldr": "Activision has revealed a new studio that will lead the next era of Halo.",
+      "why_it_matters": "Halo fans should watch for further details on the next game's direction and platforms, which are not yet known from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Halo",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+        "published_at": "2026-12-03T17:30:32.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T20:16:17.416Z"
+    },
+    {
+      "id": "da19c0d2d106",
+      "category": "release",
+      "tldr": "Motive Studio's Iron Man game has a reveal trailer with gameplay and a 2027 release date.",
+      "why_it_matters": "Fans of action and flying games can now wishlist it and watch for the 2027 launch. The summary does not give platforms or price yet.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Iron Man",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
+        "published_at": "2026-12-03T17:30:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T20:16:18.689Z"
+    },
     {
       "id": "bb287fbc0878",
       "category": "industry",
@@ -23,6 +259,10 @@
         {
           "outlet": "The Verge",
           "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox"
+        },
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
         }
       ],
       "image": null,
@@ -898,239 +1138,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-02T11:30:49.692Z"
-    },
-    {
-      "id": "1809248efaac",
-      "category": "hardware",
-      "tldr": "Rumour: Keychron may release a mouse rivalling Logitech's Superstrike, with analog clicks and adjustable haptic feedback.",
-      "why_it_matters": "A player who wants analog clicks and tunable haptics could wishlist this, though details and release timing are still unknown. Reviews will show whether it beats Logitech's option.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-mice/keychron-might-give-us-a-real-competitor-to-logitechs-superstrike-mouse-this-month-analog-clicks-with-adjustable-haptic-feedback/",
-        "published_at": "2026-12-02T11:09:34.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T11:30:51.377Z"
-    },
-    {
-      "id": "bde789e15b59",
-      "category": "release",
-      "tldr": "Panzer Dragoon II Zwei: Remake, a rail shooter remake, is set to launch on January 21, 2027.",
-      "why_it_matters": "It arrives on PS5, Xbox Series, Switch 2 and PC, so shooter fans on those platforms have a dated release to add to their wishlist.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Panzer Dragoon II Zwei: Remake",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-02T11:05:21.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T02:46:57.651Z"
-    },
-    {
-      "id": "aec849008a95",
-      "category": "release",
-      "tldr": "Console Archives Heavy Barrel launches on PlayStation 5 and Switch 2 on December 3.",
-      "why_it_matters": "A retro shooter release on two current consoles, so fans of classic run-and-gun games may want to check it out. Details beyond the launch date and platforms are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Heavy Barrel",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3",
-        "published_at": "2026-12-02T10:05:52.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T14:34:35.254Z"
-    },
-    {
-      "id": "566847da52d9",
-      "category": "industry",
-      "tldr": "Report: Xbox is reportedly close to selling Arkane Lyon, which would save the studio from closure.",
-      "why_it_matters": "The sale could also keep the Blade game alive, but no buyer or Blade release details are confirmed yet. Wishlist or wait, as its future is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Blade",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
-        "published_at": "2026-12-02T10:02:39.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad"
-        },
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-02T11:31:01.062Z"
-    },
-    {
-      "id": "0d4d9a0bd6af",
-      "category": "release",
-      "tldr": "Call of Duty: Modern Warfare 4 is getting a PvE playlist for its DMZ extraction mode.",
-      "why_it_matters": "Players who avoid other people can now play DMZ without facing rival squads. Worth a look if you want extraction without PvP pressure, though details are still limited.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Call of Duty: Modern Warfare 4",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded",
-        "published_at": "2026-12-02T09:35:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
-        "steam_appid": 4435490,
-        "steam_url": "https://store.steampowered.com/app/4435490/"
-      },
-      "created_at": "2026-12-02T11:31:02.657Z"
-    },
-    {
-      "id": "cf595a66d6cd",
-      "category": "release",
-      "tldr": "Inti Creates has announced Gal Gun Triple Collection, a bundle of its Gal Gun games for Nintendo Switch.",
-      "why_it_matters": "Switch owners who enjoy quirky action games can now wishlist it. Launch details beyond the Switch platform and an April date are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Gal Gun Triple Collection",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/gal-gun-triple-collection-announced-for-switch",
-        "published_at": "2026-12-02T03:52:19.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T05:26:16.821Z"
-    },
-    {
-      "id": "fbc022c041ea",
-      "category": "release",
-      "tldr": "Several PC games, including Silksong, Subnautica 2 and Path of Exile 2, are getting updates and expansions in December.",
-      "why_it_matters": "If you already own these games, there is new content to return to this month. Details such as exact contents and dates are not covered in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
-        "published_at": "2026-12-02T03:23:38.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T05:26:18.651Z"
-    },
-    {
-      "id": "21ef70611f48",
-      "category": "release",
-      "tldr": "Bullet hell platformer Dream of Limbo has a launch window set for March 2027 on PC via Steam.",
-      "why_it_matters": "A PC player who likes action games can add it to a wishlist now. Details on price and further features are still unknown from this report.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Dream of Limbo",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/bullet-hell-platformer-dream-of-limbo-launches-in-march-2027",
-        "published_at": "2026-12-02T01:15:53.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658230/083ba0eaae7e978c8820a4d5b6af226e73a93097/header.jpg?t=1796183339",
-        "steam_appid": 2658230,
-        "steam_url": "https://store.steampowered.com/app/2658230/"
-      },
-      "created_at": "2026-12-02T05:26:20.221Z"
-    },
-    {
-      "id": "8c5b04578f64",
-      "category": "industry",
-      "tldr": "Arrowhead is testing a cheaper, \"Essential\" Warbond type in Helldivers 2.",
-      "why_it_matters": "Players who buy battle passes may find this option cheaper than a standard Warbond, though it is not essential to progress. Worth checking the price once it goes live.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Helldivers 2",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/arrowhead-are-trying-out-a-new-type-of-essential-warbond-in-helldivers-2-that-isnt-as-essential-as-its-name-suggests-but-it-is-cheaper-than-normal-at-least",
-        "published_at": "2026-12-01T21:25:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
-        "steam_appid": 553850,
-        "steam_url": "https://store.steampowered.com/app/553850/"
-      },
-      "created_at": "2026-12-01T22:56:20.498Z"
-    },
-    {
-      "id": "58a7e1774fac",
-      "category": "release",
-      "tldr": "Call of Duty: Modern Warfare 4 and Warzone Season 1 Reloaded have been announced on Xbox Wire.",
-      "why_it_matters": "A new Call of Duty release is confirmed, so shooter fans can watch for launch details. Specifics on platforms, pricing and content are still unknown from this announcement.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Call of Duty: Modern Warfare 4",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/01/call-of-duty-modern-warfare-4-and-call-of-duty-warzone-season-1-reloaded/",
-        "published_at": "2026-12-01T18:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
-        "steam_appid": 4435490,
-        "steam_url": "https://store.steampowered.com/app/4435490/"
-      },
-      "created_at": "2026-12-01T20:22:17.119Z"
-    },
-    {
-      "id": "fec03605d92c",
-      "category": "release",
-      "tldr": "Bungie's Marathon has a new Symbiosis update adding spreading fungal growth and changed weather to the Perimeter map.",
-      "why_it_matters": "Players returning to Marathon will find new map hazards and sightline changes to learn, so it is worth a look for fans of the shooter.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/",
-        "published_at": "2026-12-01T18:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-01T20:22:22.463Z"
-    },
-    {
-      "id": "883203b445b7",
-      "category": "industry",
-      "tldr": "Valve has cancelled its upcoming Steam Next Fest showcase, which had been scheduled for February.",
-      "why_it_matters": "Players who use Next Fest to discover demos will not get the February event, so watch Steam for alternative ways to try upcoming games.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
-        "published_at": "2026-12-01T17:53:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T08:55:26.757Z"
     }
   ]
 }
