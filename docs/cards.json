@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:34:36.963Z",
+  "generated_at": "2026-12-03T08:55:31.380Z",
   "version": 1,
   "cards": [
     {
@@ -721,6 +721,23 @@
       "created_at": "2026-12-01T20:22:22.463Z"
     },
     {
+      "id": "883203b445b7",
+      "category": "industry",
+      "tldr": "Valve has cancelled its upcoming Steam Next Fest showcase, which had been scheduled for February.",
+      "why_it_matters": "Players who use Next Fest to discover demos will not get the February event, so watch Steam for alternative ways to try upcoming games.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+        "published_at": "2026-12-01T17:53:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T08:55:26.757Z"
+    },
+    {
       "id": "ada62b7127a8",
       "category": "release",
       "tldr": "Minecraft Dungeons II: The Humblers Awaken is now out, according to Xbox Wire.",
@@ -1132,27 +1149,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-01T20:22:49.182Z"
-    },
-    {
-      "id": "7ffc0e977b3b",
-      "category": "release",
-      "tldr": "Dawn of War 4 has become the series' biggest Steam launch ever, based on early access players.",
-      "why_it_matters": "Strong early demand suggests a real-time strategy fan should consider it, with general release on 3rd December. Shooter-focused players may find it less relevant.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Dawn of War 4",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
-        "published_at": "2026-12-01T11:56:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
-        "steam_appid": 2272360,
-        "steam_url": "https://store.steampowered.com/app/2272360/"
-      },
-      "created_at": "2026-12-02T11:31:17.172Z"
     }
   ]
 }
