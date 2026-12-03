@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-03T02:47:01.357Z",
+  "generated_at": "2026-12-03T05:34:36.963Z",
   "version": 1,
   "cards": [
+    {
+      "id": "31f61c1a766c",
+      "category": "release",
+      "tldr": "Report: shoot 'em up Zaleste has been delayed to 2027 in Japan, according to Gematsu.",
+      "why_it_matters": "If you were waiting for Zaleste, expect a longer wait, as the Japanese release has slipped into 2027. The new dates for other regions are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Zaleste",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/zaleste-delayed-to-2027-in-japan",
+        "published_at": "2026-12-03T03:12:11.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T05:34:26.272Z"
+    },
+    {
+      "id": "7d77beb0e8aa",
+      "category": "release",
+      "tldr": "Kuro Games, developer of Wuthering Waves, has announced a new multiplayer action game called Burn Nor Blaze.",
+      "why_it_matters": "It is Kuro's first internally developed multiplayer title, so players who enjoy action games can watch for more details. Platforms, release timing and gameplay are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Burn Nor Blaze",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze",
+        "published_at": "2026-12-03T02:53:41.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T05:34:28.363Z"
+    },
     {
       "id": "eb9e29b9a357",
       "category": "release",
@@ -1119,40 +1153,6 @@
         "steam_url": "https://store.steampowered.com/app/2272360/"
       },
       "created_at": "2026-12-02T11:31:17.172Z"
-    },
-    {
-      "id": "61076b8e9b0e",
-      "category": "hardware",
-      "tldr": "Rumour: a leaker suggests Nvidia is preparing next-generation GeForce cards under the RTX Rubin name.",
-      "why_it_matters": "Nothing is confirmed, and no details on specs, prices or release timing are known yet. Players wanting a GPU upgrade may want to hold off until Nvidia announces something official.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/next-gen-geforce-cards-flicker-into-view-leaker-suggests-plans-are-afoot-for-rtx-rubin/",
-        "published_at": "2026-12-01T11:11:26.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T11:29:08.812Z"
-    },
-    {
-      "id": "ed7cab8b09dc",
-      "category": "industry",
-      "tldr": "Quantic Dream's ongoing layoffs now reportedly reach the team working on Star Wars Eclipse.",
-      "why_it_matters": "Layoffs on Star Wars Eclipse raise doubts about its development pace, though no release timing has been confirmed, so keep it on your radar rather than expecting it soon.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars Eclipse",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dreams-ongoing-layoffs-following-the-closure-of-spellcasters-chronicles",
-        "published_at": "2026-12-01T10:40:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-01T11:29:15.959Z"
     }
   ]
 }
