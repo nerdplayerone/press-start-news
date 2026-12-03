@@ -1,7 +1,214 @@
 {
-  "generated_at": "2026-12-03T20:16:48.880Z",
+  "generated_at": "2026-12-03T22:56:42.176Z",
   "version": 1,
   "cards": [
+    {
+      "id": "42505e68b5b9",
+      "category": "release",
+      "tldr": "Devolver Digital will publish INARI: The Seven Daughters, a steampunk kunai action platformer from 1HP STUDIO.",
+      "why_it_matters": "Action platformer fans should note the publisher and developer, though the release window is cut off in the available text, so timing is still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "INARI: The Seven Daughters",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/steampunk-kunai-action-platformer-inari-the-seven-daughters-to-be-published-by-devolver-digital",
+        "published_at": "2026-12-03T22:33:34.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910680/12a648597ce0949dde1435c5011c307ae7acb6f6/header.jpg?t=1796337215",
+        "steam_appid": 3910680,
+        "steam_url": "https://store.steampowered.com/app/3910680/"
+      },
+      "created_at": "2026-12-03T22:55:44.434Z"
+    },
+    {
+      "id": "5d86b83f6f4e",
+      "category": "release",
+      "tldr": "Devolver Digital will publish Huedini, a rhythmic colour-matching roguelite from developer JuiceGoose Games.",
+      "why_it_matters": "A confirmed publisher for an indie roguelite, though the platforms and launch date are cut off in the source, so wishlist it and watch for those details.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Huedini",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/rhythmic-color-matching-roguelite-game-huedini-to-be-published-by-devolver-digital",
+        "published_at": "2026-12-03T22:30:26.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746120/abc068f83ab1a2c9666bd5fd367b684444b0deeb/header.jpg?t=1796336919",
+        "steam_appid": 2746120,
+        "steam_url": "https://store.steampowered.com/app/2746120/"
+      },
+      "created_at": "2026-12-03T22:55:47.304Z"
+    },
+    {
+      "id": "ea0f336f3831",
+      "category": "release",
+      "tldr": "Devolver Digital will publish Basalt: The Cursed Vein, a cozy Soulslike developed by Apomo.",
+      "why_it_matters": "A Studio Ghibli-inspired monster-hunting Soulslike from a known publisher, worth adding to a wishlist. Release date and platforms are not yet confirmed in this story.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Basalt: The Cursed Vein",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/studio-ghibli-inspired-monster-hunting-cozy-soulslike-game-apomo-district-to-be-published-by-devolver-digital",
+        "published_at": "2026-12-03T22:23:55.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3930130/205539db5ecebece41dee09cc3c04e27072cb5fa/header.jpg?t=1796336408",
+        "steam_appid": 3930130,
+        "steam_url": "https://store.steampowered.com/app/3930130/"
+      },
+      "created_at": "2026-12-03T22:55:49.736Z"
+    },
+    {
+      "id": "9eb4d3ddef14",
+      "category": "industry",
+      "tldr": "Larian's design lead says elemental interactions are returning to Divinity's combat.",
+      "why_it_matters": "Players who enjoyed the elemental systems of Original Sin may want to watch for more detail. Specifics on how the system works in the next Divinity are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Divinity",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
+        "published_at": "2026-12-03T22:11:17.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T22:55:55.676Z"
+    },
+    {
+      "id": "d8ba84a35baa",
+      "category": "release",
+      "tldr": "Divinity's story will draw on dark fantasy and take big influence from folk horror films.",
+      "why_it_matters": "Fans of atmospheric, eerie storytelling should keep an eye on it. Release date, platforms and gameplay details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Divinity",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/",
+        "published_at": "2026-12-03T22:08:44.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-03T22:55:58.728Z"
+    },
+    {
+      "id": "3b4c97041c1b",
+      "category": "release",
+      "tldr": "Roadwarden developer Moral Anxiety has announced Roadless, a spiritual sequel to the retro RPG.",
+      "why_it_matters": "Roadless is a sequel in spirit rather than a direct follow-up. Release details are not yet announced, so players who enjoyed Roadwarden can wishlist it and watch for a date.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Roadless",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
+        "published_at": "2026-12-03T22:00:00.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041170/6a11b1226669ba03e7be812d01021a17be28c8be/header.jpg?t=1796333449",
+        "steam_appid": 5041170,
+        "steam_url": "https://store.steampowered.com/app/5041170/"
+      },
+      "created_at": "2026-12-03T22:56:07.067Z"
+    },
+    {
+      "id": "0ee182b31c74",
+      "category": "release",
+      "tldr": "The Talos Principle 3, the final entry in the puzzle series, has a confirmed March 2027 release date.",
+      "why_it_matters": "Fans of the series can now mark March 2027 on their calendars and plan around the final instalment of the puzzle narrative.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Talos Principle 3",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date",
+        "published_at": "2026-12-03T22:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703630/1585834a5d472da0123a0e2d016b526d558714af/header.jpg?t=1796332144",
+        "steam_appid": 3703630,
+        "steam_url": "https://store.steampowered.com/app/3703630/"
+      },
+      "created_at": "2026-12-03T22:56:08.661Z"
+    },
+    {
+      "id": "5150fa811730",
+      "category": "release",
+      "tldr": "Breathless, a first-person narrative horror thriller, has been announced for PS5, Xbox Series and PC.",
+      "why_it_matters": "Horror fans on PlayStation, Xbox or PC can add it to their wishlist. Release timing is not covered in this announcement, so check back for a date.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Breathless",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/first-person-narrative-horror-thriller-breathless-announced-for-ps5-xbox-series-and-pc",
+        "published_at": "2026-12-03T21:59:57.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685410/90f71b4297564de17eb2e7479a0a3f29dd9ba3fb/header.jpg?t=1796329344",
+        "steam_appid": 5685410,
+        "steam_url": "https://store.steampowered.com/app/5685410/"
+      },
+      "created_at": "2026-12-03T22:56:11.473Z"
+    },
+    {
+      "id": "37e07e55a756",
+      "category": "release",
+      "tldr": "Breathless is a new horror game set in a sunken wreck filled with surreal visions.",
+      "why_it_matters": "A horror title with an unusual underwater setting, though the input gives no release date or platforms, so the details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Breathless",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/horror/survive-a-sunken-wreck-full-of-surreal-visions-in-unique-new-horror-game-breathless/",
+        "published_at": "2026-12-03T21:57:46.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685410/90f71b4297564de17eb2e7479a0a3f29dd9ba3fb/header.jpg?t=1796329344",
+        "steam_appid": 5685410,
+        "steam_url": "https://store.steampowered.com/app/5685410/"
+      },
+      "created_at": "2026-12-03T22:56:13.750Z"
+    },
+    {
+      "id": "29c4cd8ca5fc",
+      "category": "release",
+      "tldr": "Maximum Thunderness, a side-scrolling roguelike co-op action game, has a launch date of January 12, 2027 on PC via Steam.",
+      "why_it_matters": "A dated PC release for a co-op action roguelike gives action fans a clear target to add to their wishlist. Check the full launch details before committing.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Maximum Thunderness",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027",
+        "published_at": "2026-12-03T21:51:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037170/f884a27039dd9ccb08a6762d01df772054e84069/header.jpg?t=1796335038",
+        "steam_appid": 1037170,
+        "steam_url": "https://store.steampowered.com/app/1037170/"
+      },
+      "created_at": "2026-12-03T22:56:17.899Z"
+    },
     {
       "id": "7c0d1b722dd7",
       "category": "hardware",
@@ -959,185 +1166,6 @@
         "steam_url": "https://store.steampowered.com/app/2246340/"
       },
       "created_at": "2026-12-02T20:17:01.354Z"
-    },
-    {
-      "id": "474f88ea1409",
-      "category": "industry",
-      "tldr": "Former Id Software staff who were laid off have formed Hidden Horses, an employee-owned studio, and are turning to crowdfunding.",
-      "why_it_matters": "Players who follow id-style shooters may want to watch Hidden Horses for its first game, though no title, platforms or release details are given yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned",
-        "published_at": "2026-12-02T15:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T17:17:52.296Z"
-    },
-    {
-      "id": "e395ffac2b9e",
-      "category": "release",
-      "tldr": "Smilegate will publish an untitled AAA open-world satirical action adventure from Absurd Ventures, Dan Houser's studio.",
-      "why_it_matters": "A new open-world action game from a known team is worth noting, but no title, platforms or release window is given yet. Wishlist-watch only until details arrive.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game",
-        "published_at": "2026-12-02T14:35:14.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T17:17:57.635Z"
-    },
-    {
-      "id": "1422477af155",
-      "category": "hardware",
-      "tldr": "Upcoming OLED gaming monitors are expected to be cheaper and brighter than current models.",
-      "why_it_matters": "Shoppers planning a monitor upgrade may want to wait for 2027 models, though exact prices and specs are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/",
-        "published_at": "2026-12-02T14:31:55.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T14:33:42.487Z"
-    },
-    {
-      "id": "d0ca606b6df5",
-      "category": "industry",
-      "tldr": "Itch.io is launching its own festival for new games and demos after Valve cancelled Steam Next Fest.",
-      "why_it_matters": "Indie players wanting to try upcoming games and demos get an alternative showcase to Steam Next Fest. Sign-ups are open now, but the dates and participating games are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
-        "published_at": "2026-12-02T14:30:40.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-02T14:33:44.488Z"
-    },
-    {
-      "id": "3cff1508e3da",
-      "category": "release",
-      "tldr": "Queen's Domain, an action-RPG from Freshly Baked Games, is described as a secret-filled world with deep combat.",
-      "why_it_matters": "Players who enjoy action-RPGs may want to wishlist it. Release details are not in this piece, so timing and platforms remain unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Queen's Domain",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
-        "published_at": "2026-12-02T13:00:05.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1795036041",
-        "steam_appid": 1799840,
-        "steam_url": "https://store.steampowered.com/app/1799840/"
-      },
-      "created_at": "2026-12-02T14:34:02.604Z"
-    },
-    {
-      "id": "9b3f1e08a95f",
-      "category": "industry",
-      "tldr": "Paid DLC expansions for Starfield, Doom Eternal and other Bethesda games join Xbox Game Pass.",
-      "why_it_matters": "Game Pass subscribers can now access these paid expansions without buying them separately. Shooter fans with Doom Eternal can check which expansions are included before subscribing or buying.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
-        "published_at": "2026-12-02T12:22:16.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T14:34:06.070Z"
-    },
-    {
-      "id": "6dab08d48f98",
-      "category": "release",
-      "tldr": "Screamer 2026 is a revamp of the arcade racer, and reviewers found it unexpectedly captivating.",
-      "why_it_matters": "A good pick for players who want a fun, arcade-style racing game with a fresh take on an older series. Worth a look if you enjoy quick, accessible racers.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Screamer 2026",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-an-unexpectedly-captivating-arcade-racer",
-        "published_at": "2026-12-02T12:00:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T14:34:11.359Z"
-    },
-    {
-      "id": "f2ba7587d948",
-      "category": "release",
-      "tldr": "Players have spotted a Thanksgiving-themed radio ad in GTA 6, hinting at holiday-themed content.",
-      "why_it_matters": "Not yet confirmed whether this is a deliberate event or a leftover from a patch. Worth watching for an official statement from Rockstar before expecting holiday content.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-        "published_at": "2026-12-02T11:38:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T14:34:18.373Z"
-    },
-    {
-      "id": "c50c188b69f4",
-      "category": "industry",
-      "tldr": "Report: Xbox is reportedly close to selling Dishonored studio Arkane Lyon after a months-long consultation period.",
-      "why_it_matters": "Still unknown who the buyer is or what it means for Arkane's future projects. Worth watching for an announcement, especially for fans of Dishonored and Deathloop.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade",
-        "published_at": "2026-12-02T11:35:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T14:34:20.962Z"
-    },
-    {
-      "id": "ccc393837954",
-      "category": "industry",
-      "tldr": "Report: Xbox has reportedly found a buyer for Arkane Studios after a consultation period.",
-      "why_it_matters": "Arkane makes shooters and immersive action games, so the sale could affect future releases. Buyer identity and what happens to projects are still unknown, so no action is needed yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
-        "published_at": "2026-12-02T11:09:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T11:30:49.692Z"
     }
   ]
 }

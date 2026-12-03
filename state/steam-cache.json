@@ -1524,5 +1524,72 @@
   "iron man": {
     "at": "2026-12-03T20:16:48.872Z",
     "match": null
+  },
+  "inari the seven daughters": {
+    "at": "2026-12-03T22:56:22.650Z",
+    "match": {
+      "appid": 3910680,
+      "name": "INARI: The Seven Daughters",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910680/12a648597ce0949dde1435c5011c307ae7acb6f6/header.jpg?t=1796337215",
+      "url": "https://store.steampowered.com/app/3910680/"
+    }
+  },
+  "huedini": {
+    "at": "2026-12-03T22:56:25.563Z",
+    "match": {
+      "appid": 2746120,
+      "name": "Huedini",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746120/abc068f83ab1a2c9666bd5fd367b684444b0deeb/header.jpg?t=1796336919",
+      "url": "https://store.steampowered.com/app/2746120/"
+    }
+  },
+  "basalt the cursed vein": {
+    "at": "2026-12-03T22:56:28.693Z",
+    "match": {
+      "appid": 3930130,
+      "name": "Basalt: The Cursed Vein",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3930130/205539db5ecebece41dee09cc3c04e27072cb5fa/header.jpg?t=1796336408",
+      "url": "https://store.steampowered.com/app/3930130/"
+    }
+  },
+  "divinity": {
+    "at": "2026-12-03T22:56:30.141Z",
+    "match": null
+  },
+  "roadless": {
+    "at": "2026-12-03T22:56:33.126Z",
+    "match": {
+      "appid": 5041170,
+      "name": "Roadless",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041170/6a11b1226669ba03e7be812d01021a17be28c8be/header.jpg?t=1796333449",
+      "url": "https://store.steampowered.com/app/5041170/"
+    }
+  },
+  "talos principle 3": {
+    "at": "2026-12-03T22:56:36.148Z",
+    "match": {
+      "appid": 3703630,
+      "name": "The Talos Principle 3",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703630/1585834a5d472da0123a0e2d016b526d558714af/header.jpg?t=1796332144",
+      "url": "https://store.steampowered.com/app/3703630/"
+    }
+  },
+  "breathless": {
+    "at": "2026-12-03T22:56:39.064Z",
+    "match": {
+      "appid": 5685410,
+      "name": "Breathless",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685410/90f71b4297564de17eb2e7479a0a3f29dd9ba3fb/header.jpg?t=1796329344",
+      "url": "https://store.steampowered.com/app/5685410/"
+    }
+  },
+  "maximum thunderness": {
+    "at": "2026-12-03T22:56:42.169Z",
+    "match": {
+      "appid": 1037170,
+      "name": "Maximum Thunderness",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037170/f884a27039dd9ccb08a6762d01df772054e84069/header.jpg?t=1796335038",
+      "url": "https://store.steampowered.com/app/1037170/"
+    }
   }
 }
