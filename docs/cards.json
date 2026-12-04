@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-04T04:36:56.130Z",
+  "generated_at": "2026-12-04T07:45:12.283Z",
   "version": 1,
   "cards": [
+    {
+      "id": "2229ee3c0ca7",
+      "category": "release",
+      "tldr": "Doom Breaker, a roguelike action game, has been announced for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "A new action roguelike is coming to several platforms, so it is worth adding to your wishlist. Release date and price are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Doom Breaker",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-04T06:42:06.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602520/header.jpg?t=1734563671",
+        "steam_appid": 1602520,
+        "steam_url": "https://store.steampowered.com/app/1602520/"
+      },
+      "created_at": "2026-12-04T07:44:51.707Z"
+    },
+    {
+      "id": "cf9a3b374645",
+      "category": "release",
+      "tldr": "AdHoc Studio has announced Dispatch Season 2, a sequel to its superhero workplace comedy adventure.",
+      "why_it_matters": "Fans of the first Dispatch can add the sequel to their watchlist. The summary gives no platform or release date yet, so those details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Dispatch Season 2",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+        "published_at": "2026-12-04T05:48:25.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T07:44:53.257Z"
+    },
     {
       "id": "fb65689ac97d",
       "category": "release",
@@ -653,6 +691,27 @@
       "created_at": "2026-12-04T04:35:59.562Z"
     },
     {
+      "id": "2e308febbb6b",
+      "category": "release",
+      "tldr": "Erosion, a Wild West open-world time-looping roguelike action game, has a release date of April 2, 2027.",
+      "why_it_matters": "Action fans get a dated launch for PlayStation 5 and Xbox Series, with more platforms in the full announcement. Worth adding to a wishlist if the time-loop roguelike premise appeals.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Erosion",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/erosion-launches-april-2-2027",
+        "published_at": "2026-12-03T21:18:24.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211720/0015c8cda29ef3a45def0a8a5613b242e7097732/header.jpg?t=1796332640",
+        "steam_appid": 3211720,
+        "steam_url": "https://store.steampowered.com/app/3211720/"
+      },
+      "created_at": "2026-12-04T07:44:57.175Z"
+    },
+    {
       "id": "032c8c2997c1",
       "category": "release",
       "tldr": "A new Lazarus DLC for Cronos: The New Dawn is now available, adding gadgets and a tougher monster.",
@@ -825,6 +884,27 @@
         "steam_url": "https://store.steampowered.com/app/2416450/"
       },
       "created_at": "2026-12-04T04:36:21.940Z"
+    },
+    {
+      "id": "bf2202c255ad",
+      "category": "release",
+      "tldr": "Tales of War is a 100-player medieval siege game with terrain-deforming siege engines, compared to Chivalry 2.",
+      "why_it_matters": "Fans of large-scale multiplayer action should note the 50 vs 50 format and destructible terrain. Platforms and release timing are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Tales of War",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/this-100-player-medieval-siege-simulator-that-looks-like-minecraft-but-plays-like-chivalry-2/",
+        "published_at": "2026-12-03T20:57:07.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1270050/24e6921ad624b67cb4e434f240fab063c1e4212c/header.jpg?t=1796335250",
+        "steam_appid": 1270050,
+        "steam_url": "https://store.steampowered.com/app/1270050/"
+      },
+      "created_at": "2026-12-04T07:45:02.175Z"
     },
     {
       "id": "7c0d1b722dd7",
@@ -1164,82 +1244,6 @@
       ],
       "image": null,
       "created_at": "2026-12-03T17:21:19.475Z"
-    },
-    {
-      "id": "8a8ace405ebc",
-      "category": "release",
-      "tldr": "EA has shown its first proper three-minute look at Marvel's Iron Man, developed by Motive.",
-      "why_it_matters": "Players who want a flight and combat action game should keep an eye on it. Release date, platforms and price are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Marvel's Iron Man",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
-        "published_at": "2026-12-03T16:01:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T17:21:21.147Z"
-    },
-    {
-      "id": "bee32c99a193",
-      "category": "release",
-      "tldr": "Horses, a horror game once refused by Steam and the Epic store, now has an anniversary edition on GOG.",
-      "why_it_matters": "The new edition adds a native macOS build, gameplay improvements and behind-the-scenes extras. Players interested in horror can now buy it on GOG.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Horses",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store",
-        "published_at": "2026-12-03T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T17:21:25.001Z"
-    },
-    {
-      "id": "a49ce0159c25",
-      "category": "industry",
-      "tldr": "MindsEye's Blacklisted DLC mission appears to have been quietly removed as the studio's sabotage claims face legal action.",
-      "why_it_matters": "Players wanting the Blacklisted mission may find it gone for good, so anyone interested should check its availability now. The wider legal dispute is still unknown in its outcome.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "MindsEye",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
-        "published_at": "2026-12-03T15:31:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3265250/1317291eb50fb52ae5bf630ec4234a54797577c5/header.jpg?t=1786541757",
-        "steam_appid": 3265250,
-        "steam_url": "https://store.steampowered.com/app/3265250/"
-      },
-      "created_at": "2026-12-03T17:21:28.956Z"
-    },
-    {
-      "id": "e02838fd796f",
-      "category": "release",
-      "tldr": "ARC Raiders joins Xbox Game Pass today on Xbox Series X|S and PC.",
-      "why_it_matters": "Game Pass subscribers can now play this third-person extraction shooter without buying it. Worth trying if you enjoy extraction gameplay and want to test it for free.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "ARC Raiders",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/",
-        "published_at": "2026-12-03T15:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/41ee6c5c81a5797132879892586465b917acc563/header_alt_assets_9.jpg?t=1794215815",
-        "steam_appid": 1808500,
-        "steam_url": "https://store.steampowered.com/app/1808500/"
-      },
-      "created_at": "2026-12-03T17:21:37.116Z"
     }
   ]
 }
