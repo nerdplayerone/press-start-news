@@ -1855,5 +1855,31 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239160/header.jpg?t=1780670514",
       "url": "https://store.steampowered.com/app/239160/"
     }
+  },
+  "marvel s wolverine": {
+    "at": "2026-12-04T16:21:52.033Z",
+    "match": null
+  },
+  "where winds meet": {
+    "at": "2026-12-04T16:21:54.965Z",
+    "match": {
+      "appid": 3564740,
+      "name": "Where Winds Meet",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485",
+      "url": "https://store.steampowered.com/app/3564740/"
+    }
+  },
+  "saros": {
+    "at": "2026-12-04T16:21:56.464Z",
+    "match": null
+  },
+  "light no fire": {
+    "at": "2026-12-04T16:21:59.502Z",
+    "match": {
+      "appid": 2719590,
+      "name": "Light No Fire",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719590/header.jpg?t=1761303632",
+      "url": "https://store.steampowered.com/app/2719590/"
+    }
   }
 }

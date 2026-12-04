@@ -1,7 +1,164 @@
 {
-  "generated_at": "2026-12-04T13:39:27.930Z",
+  "generated_at": "2026-12-04T16:21:59.509Z",
   "version": 1,
   "cards": [
+    {
+      "id": "61f437df3837",
+      "category": "hardware",
+      "tldr": "AMD says it is developing neural rendering to match Nvidia, and has backported FSR to older titles.",
+      "why_it_matters": "Players with AMD GPUs may soon get DLSS-style features without relying on third-party mods. Timing and games supported are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+        "published_at": "2026-12-04T16:10:04.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T16:21:02.124Z"
+    },
+    {
+      "id": "269af86b97f0",
+      "category": "release",
+      "tldr": "Marvel's Wolverine has received a free December update adding a new suit, expanded combat options and Permadeath mode.",
+      "why_it_matters": "Players who already own the game get new content for free, including a Permadeath mode for a harder run. Worth checking out if you enjoy the game.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Marvel's Wolverine",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+        "published_at": "2026-12-04T16:00:45.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-04T16:21:03.622Z"
+    },
+    {
+      "id": "552ffb07363b",
+      "category": "release",
+      "tldr": "Where Winds Meet's largest expansion, Jiangnan, launches for free on December 25 with a new region.",
+      "why_it_matters": "Players who enjoy action games or open-world exploration can try the free expansion from December 25. Details beyond the launch date and region are not covered here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Where Winds Meet",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
+        "published_at": "2026-12-04T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485",
+        "steam_appid": 3564740,
+        "steam_url": "https://store.steampowered.com/app/3564740/"
+      },
+      "created_at": "2026-12-04T16:21:04.812Z"
+    },
+    {
+      "id": "3b90eb33df16",
+      "category": "release",
+      "tldr": "PlayStation Blog profiles how actor Rahul Kohli and Housemarque developed Arjun Devraj, Saros's lead character, over almost three years.",
+      "why_it_matters": "Useful background if you plan to play Saros, as the lead's motives shift during the story. Nothing in the piece changes what you need to know about the game itself.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Saros",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
+        "published_at": "2026-12-04T15:00:17.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T16:21:17.333Z"
+    },
+    {
+      "id": "1543fee53b4a",
+      "category": "release",
+      "tldr": "AdHoc has confirmed a second season of Dispatch, which will show consequences of players' choices from season one.",
+      "why_it_matters": "Players who made harsh choices in Dispatch should expect those decisions to return. No release date or platform is confirmed yet, so there is nothing to pre-order.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Dispatch",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
+        "published_at": "2026-12-04T14:55:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
+        "steam_appid": 2592160,
+        "steam_url": "https://store.steampowered.com/app/2592160/"
+      },
+      "created_at": "2026-12-04T16:21:21.822Z"
+    },
+    {
+      "id": "1c779bb99133",
+      "category": "release",
+      "tldr": "Nightdive's sound work on Thief: The Dark Project Remastered reportedly helped them avoid a copyright dispute with Silent Hill.",
+      "why_it_matters": "The remaster has already launched, so players can judge it now. The story suggests Nightdive kept Thief's positional sound design intact, a key part of its stealth.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Thief: The Dark Project Remastered",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+        "published_at": "2026-12-04T14:21:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1794581617",
+        "steam_appid": 4200960,
+        "steam_url": "https://store.steampowered.com/app/4200960/"
+      },
+      "created_at": "2026-12-04T16:21:29.505Z"
+    },
+    {
+      "id": "71c774435db2",
+      "category": "industry",
+      "tldr": "Activision has acquired Methodical Games, which will lead development on the next Halo title.",
+      "why_it_matters": "Halo fans have a new Halo project to watch for, though no release details or platforms are known yet. The purchase price was not disclosed.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Halo",
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+        "published_at": "2026-12-04T14:15:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T16:21:30.763Z"
+    },
+    {
+      "id": "8c34489ec08f",
+      "category": "release",
+      "tldr": "Elta: Defy All Gods, an action-platformer, is slated for release on February 2, 2027.",
+      "why_it_matters": "Fans of action platformers and Metroidvania-style exploration can add it to their wishlist, with a dragon companion central to the combat.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Elta: Defy All Gods",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
+        "published_at": "2026-12-04T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/b6b5c2d1f413b7b1d300d652ca9ff5679d47249f/header_alt_assets_0.jpg?t=1794230229",
+        "steam_appid": 2659410,
+        "steam_url": "https://store.steampowered.com/app/2659410/"
+      },
+      "created_at": "2026-12-04T16:21:37.434Z"
+    },
     {
       "id": "b8e396ef4dc4",
       "category": "release",
@@ -22,6 +179,27 @@
         "steam_url": "https://store.steampowered.com/app/1384160/"
       },
       "created_at": "2026-12-04T13:38:48.638Z"
+    },
+    {
+      "id": "4bf8633ac7e1",
+      "category": "release",
+      "tldr": "Hello Games boss Sean Murray says planet simulator Light No Fire is still in development, with no new footage yet.",
+      "why_it_matters": "Nothing new is being shown for now, so there is nothing to act on yet. Wishlist it if you want to follow it, but expect no release details soon.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Light No Fire",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+        "published_at": "2026-12-04T12:58:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719590/header.jpg?t=1761303632",
+        "steam_appid": 2719590,
+        "steam_url": "https://store.steampowered.com/app/2719590/"
+      },
+      "created_at": "2026-12-04T16:21:38.512Z"
     },
     {
       "id": "bc6df3eb322a",
@@ -1065,191 +1243,6 @@
         "steam_url": "https://store.steampowered.com/app/2416450/"
       },
       "created_at": "2026-12-04T04:36:21.940Z"
-    },
-    {
-      "id": "bf2202c255ad",
-      "category": "release",
-      "tldr": "Tales of War is a 100-player medieval siege game with terrain-deforming siege engines, compared to Chivalry 2.",
-      "why_it_matters": "Fans of large-scale multiplayer action should note the 50 vs 50 format and destructible terrain. Platforms and release timing are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Tales of War",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/this-100-player-medieval-siege-simulator-that-looks-like-minecraft-but-plays-like-chivalry-2/",
-        "published_at": "2026-12-03T20:57:07.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1270050/24e6921ad624b67cb4e434f240fab063c1e4212c/header.jpg?t=1796335250",
-        "steam_appid": 1270050,
-        "steam_url": "https://store.steampowered.com/app/1270050/"
-      },
-      "created_at": "2026-12-04T07:45:02.175Z"
-    },
-    {
-      "id": "7c0d1b722dd7",
-      "category": "hardware",
-      "tldr": "Sony is taking preorders for refurbished PS5 slim consoles, digital at $499 and disc at $549.",
-      "why_it_matters": "Both models cost $100 less than new and carry a 12-month Sony warranty, though they may have minor cosmetic flaws and no vertical stands. Set to ship December 18th.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-        "published_at": "2026-12-03T20:13:23.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T20:15:39.180Z"
-    },
-    {
-      "id": "e8f10d0f9cbe",
-      "category": "release",
-      "tldr": "Yakuza prequel Stranger Than Heaven lets players fight enemies and remix their grunts into songs.",
-      "why_it_matters": "A story spanning five decades with a music remix feature. Fans of brawling action should watch for more details, as the summary alone does not confirm release timing or platforms.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Stranger Than Heaven",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/make-sweet-music-and-punch-bad-guys-into-submission-across-five-decades-in-yakuza-prequel-stranger-than-heaven/",
-        "published_at": "2026-12-03T20:12:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
-        "steam_appid": 4260840,
-        "steam_url": "https://store.steampowered.com/app/4260840/"
-      },
-      "created_at": "2026-12-03T20:15:42.441Z"
-    },
-    {
-      "id": "ad01e9b5c6a2",
-      "category": "release",
-      "tldr": "Warhammer 40,000: Dawn of War 4 has received a day one patch with unit painting, ultrawide support and bug fixes.",
-      "why_it_matters": "If you play RTS games on PC, this patch adds ultrawide monitor support and fixes some bugs, so it is worth checking the notes before you start playing.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Dawn of War 4",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs",
-        "published_at": "2026-12-03T20:09:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
-        "steam_appid": 2272360,
-        "steam_url": "https://store.steampowered.com/app/2272360/"
-      },
-      "created_at": "2026-12-03T20:15:44.083Z"
-    },
-    {
-      "id": "a83cc02125e4",
-      "category": "release",
-      "tldr": "Far Far West's Christmas update adds exploding presents, killer Christmas trees and a fishing system.",
-      "why_it_matters": "A seasonal update for the frantic co-op shooter, so fans can jump back in for festive content. Details on how long it runs are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Far Far West",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/frantic-co-op-fps-far-far-wests-new-christmas-update-adds-exploding-presents-killer-christmas-trees-and-of-course-a-fishing-system/",
-        "published_at": "2026-12-03T20:08:23.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/3d16cdbe9779e103635fe500acebc1cca9239773/header_alt_assets_6.jpg?t=1796317245",
-        "steam_appid": 3124540,
-        "steam_url": "https://store.steampowered.com/app/3124540/"
-      },
-      "created_at": "2026-12-03T20:15:45.921Z"
-    },
-    {
-      "id": "d63cf92c528a",
-      "category": "release",
-      "tldr": "Lost Boys of Mottistone is a detective game set at a sinister WW2-era British boarding school.",
-      "why_it_matters": "Fans of Return of the Obra Dinn-style deduction may want to wishlist it. Release details are still unknown from this coverage, so the wait is open-ended.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Lost Boys of Mottistone",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/puzzle/lost-boys-of-mottistone-brings-obra-dinn-esque-detective-work-to-a-sinister-ww2-era-british-boarding-school/",
-        "published_at": "2026-12-03T20:07:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4265090/8cceba72e9752a3319204175db6d535f936f1b9f/header.jpg?t=1796326286",
-        "steam_appid": 4265090,
-        "steam_url": "https://store.steampowered.com/app/4265090/"
-      },
-      "created_at": "2026-12-03T20:15:47.245Z"
-    },
-    {
-      "id": "fadf3c2dac38",
-      "category": "release",
-      "tldr": "Shueisha Games and Magnus Games Studio released a new trailer for Wild Wild Eden at PC Gaming Show 2026.",
-      "why_it_matters": "The trailer previews an open-world game, but its release date and platforms are still unknown. Keep it on your watchlist and check for a launch announcement before committing.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Wild Wild Eden",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/wild-wild-eden-pc-gaming-show-2026-most-wanted-trailer",
-        "published_at": "2026-12-03T20:05:47.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2478130/a8c532d442301208ff92c9522902d86d36045586/header.jpg?t=1796299095",
-        "steam_appid": 2478130,
-        "steam_url": "https://store.steampowered.com/app/2478130/"
-      },
-      "created_at": "2026-12-03T20:15:50.361Z"
-    },
-    {
-      "id": "2c9531c511b4",
-      "category": "release",
-      "tldr": "AWD Industries: Ele-6 is a co-operative driving shooter set across an apocalyptic wasteland, with players building and protecting convoys.",
-      "why_it_matters": "A shooter with co-op vehicle combat and convoy play suits fans of action shooters. Release details and platforms are still unknown, so wishlisting is the only practical step for now.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "AWD Industries: Ele-6",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/the-mad-max-vibes-are-off-the-charts-in-awd-industries-ele-6-a-co-operative-driving-shooter-where-your-vehicle-is-your-base-and-you-can-control-devastating-tornados/",
-        "published_at": "2026-12-03T20:04:15.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713440/c0485c5daa944a8d90f6cbbe413bdfac68bd52f4/header.jpg?t=1796325232",
-        "steam_appid": 3713440,
-        "steam_url": "https://store.steampowered.com/app/3713440/"
-      },
-      "created_at": "2026-12-03T20:15:51.938Z"
-    },
-    {
-      "id": "d91459a7c1cd",
-      "category": "release",
-      "tldr": "A new trailer shows the combat of The Expanse: Osiris Reborn, an RPG due in spring next year.",
-      "why_it_matters": "The trailer suggests fast, explosive combat, so RPG fans wanting action may want to add it to their wishlist. Exact platforms and details beyond the spring window are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Expanse: Osiris Reborn",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/the-expanse-osiris-reborns-latest-trailer-offers-a-very-convincing-look-at-its-snappy-explosive-combat/",
-        "published_at": "2026-12-03T20:03:43.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3727390/29369846b5ba94b2b1620eb8dd5aa8488f058d90/header.jpg?t=1794402925",
-        "steam_appid": 3727390,
-        "steam_url": "https://store.steampowered.com/app/3727390/"
-      },
-      "created_at": "2026-12-03T20:15:53.346Z"
     }
   ]
 }
