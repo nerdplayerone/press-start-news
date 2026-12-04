@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:27:18.617Z",
+  "generated_at": "2026-12-04T22:08:15.598Z",
   "version": 1,
   "cards": [
     {
@@ -268,6 +268,27 @@
         "steam_url": "https://store.steampowered.com/app/2592160/"
       },
       "created_at": "2026-12-04T16:21:21.822Z"
+    },
+    {
+      "id": "3d6b44471fb4",
+      "category": "release",
+      "tldr": "Sanitarium Enhanced launches December 15 on PS5, Xbox Series, PS4 and PC, with Switch following shortly after.",
+      "why_it_matters": "A modernised version of the 1998 cult horror adventure is coming to current consoles and PC. Players wanting a classic point-and-click horror title can add it to their list now.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Sanitarium Enhanced",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch",
+        "published_at": "2026-12-04T14:40:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/f54c350bbd38a844d695aba4784cd91c319a4bb8/header.jpg?t=1796417720",
+        "steam_appid": 4980620,
+        "steam_url": "https://store.steampowered.com/app/4980620/"
+      },
+      "created_at": "2026-12-04T22:08:12.839Z"
     },
     {
       "id": "1c779bb99133",
@@ -1201,27 +1222,6 @@
         "steam_url": "https://store.steampowered.com/app/4200960/"
       },
       "created_at": "2026-12-04T04:35:58.516Z"
-    },
-    {
-      "id": "2e6ab95b34fa",
-      "category": "release",
-      "tldr": "Hazard Suits, a co-op FPS blending Left 4 Dead and REPO, is heading to Steam early access in April.",
-      "why_it_matters": "Fans of chaotic co-op shooters can wishlist it now. Early access means content and balance will likely change before full release, so expect a rough but fast-paced experience.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Hazard Suits",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/left-4-dead-meets-repo-in-hazard-suits-a-chaotic-co-op-fps-where-you-blast-hordes-of-robot-zombies-across-procedurally-generated-maps/",
-        "published_at": "2026-12-03T21:19:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4498790/148a47f68c010add8836e4e63545e762d5e3becc/header_alt_assets_0.jpg?t=1796334300",
-        "steam_appid": 4498790,
-        "steam_url": "https://store.steampowered.com/app/4498790/"
-      },
-      "created_at": "2026-12-04T04:35:59.562Z"
     }
   ]
 }

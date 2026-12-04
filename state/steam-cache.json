@@ -1899,5 +1899,14 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449110/fe273e39cbaf4997d1c8e53879800f07dba0ee03/header.jpg?t=1794935549",
       "url": "https://store.steampowered.com/app/1449110/"
     }
+  },
+  "sanitarium enhanced": {
+    "at": "2026-12-04T22:08:15.592Z",
+    "match": {
+      "appid": 4980620,
+      "name": "Sanitarium Enhanced",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/f54c350bbd38a844d695aba4784cd91c319a4bb8/header.jpg?t=1796417720",
+      "url": "https://store.steampowered.com/app/4980620/"
+    }
   }
 }
