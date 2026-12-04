@@ -1,7 +1,159 @@
 {
-  "generated_at": "2026-12-04T16:21:59.509Z",
+  "generated_at": "2026-12-04T19:27:18.617Z",
   "version": 1,
   "cards": [
+    {
+      "id": "c8ef86c860cb",
+      "category": "release",
+      "tldr": "Darktide's design director says adding a Meltagun was daunting, and it is now his favourite weapon the team has made.",
+      "why_it_matters": "Players of the Warhammer 40,000 shooter may want to try the Meltagun once it is available. Details on its release and balance are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Warhammer 40,000: Darktide",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+        "published_at": "2026-12-04T19:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/f07ebcb73a34112ac61c54608b1f1ded7e45eb8a/header.jpg?t=1794566003",
+        "steam_appid": 1361210,
+        "steam_url": "https://store.steampowered.com/app/1361210/"
+      },
+      "created_at": "2026-12-04T19:26:38.578Z"
+    },
+    {
+      "id": "1ba5454ad47f",
+      "category": "release",
+      "tldr": "Darktide's new Sisters of Battle class can use a Neural Whip to push teammates into fighting harder.",
+      "why_it_matters": "A shooter player who enjoys co-op Warhammer action may want to try this new class. The summary gives no detail on how strong the effect is.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Warhammer 40,000: Darktide",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+        "published_at": "2026-12-04T19:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/f07ebcb73a34112ac61c54608b1f1ded7e45eb8a/header.jpg?t=1794566003",
+        "steam_appid": 1361210,
+        "steam_url": "https://store.steampowered.com/app/1361210/"
+      },
+      "created_at": "2026-12-04T19:26:39.908Z"
+    },
+    {
+      "id": "7598aee4c75e",
+      "category": "release",
+      "tldr": "North Shore, a skating exploration game, was revealed at the Devolver Direct 2026 showcase.",
+      "why_it_matters": "It mixes skating with gothic horror set in 19th century Canadian winters, so fans of atmospheric exploration can add it to their wishlist. Release date and platforms are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "North Shore",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+        "published_at": "2026-12-04T18:34:37.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810210/d8619350b8b469496e839bd8f5801a5b95b7ab7f/header.jpg?t=1796337334",
+        "steam_appid": 3810210,
+        "steam_url": "https://store.steampowered.com/app/3810210/"
+      },
+      "created_at": "2026-12-04T19:26:41.117Z"
+    },
+    {
+      "id": "4b551b17345c",
+      "category": "release",
+      "tldr": "Insomniac has released an update for Marvel's Wolverine that expands combat, adds permadeath and a boss rush trial.",
+      "why_it_matters": "If you own the game, the update adds new modes and combat changes worth checking out. Details on exact changes and platforms are still unknown from this report.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Marvel's Wolverine",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+        "published_at": "2026-12-04T17:58:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T19:26:43.513Z"
+    },
+    {
+      "id": "45b554726461",
+      "category": "hardware",
+      "tldr": "TriggerKey is a mechanical keyboard product that adds adjustable actuation to speed up key presses.",
+      "why_it_matters": "Players who want faster inputs may find it worth a look, but the input gives no detail on price, availability or how well it works.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+        "published_at": "2026-12-04T17:29:48.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T19:26:46.227Z"
+    },
+    {
+      "id": "247108acb57e",
+      "category": "release",
+      "tldr": "A game about terraforming Mars styled after Windows 98 has been covered by PC Gamer.",
+      "why_it_matters": "It is a retro-styled strategy title with a nostalgic interface; the input gives no release date, platform or price, so availability is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+        "published_at": "2026-12-04T17:22:08.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T19:26:50.355Z"
+    },
+    {
+      "id": "6a824bb3da2b",
+      "category": "hardware",
+      "tldr": "Xbox has published a holiday gift guide covering controllers, headsets, storage and charging accessories.",
+      "why_it_matters": "Useful if you are buying for a gamer: it highlights Design Lab custom controllers and limited editions tied to Gears of War: E-Day and Forza Horizon 6.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/",
+        "published_at": "2026-12-04T17:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T19:26:57.043Z"
+    },
+    {
+      "id": "106d3609f147",
+      "category": "release",
+      "tldr": "Prison Architect 2 has a new release window of spring 2027 and a third developer.",
+      "why_it_matters": "Players who wanted this management sequel can now pencil in spring 2027, though the long delays and developer changes leave its quality still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Prison Architect 2",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+        "published_at": "2026-12-04T16:26:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/c886f7fcb2f6133c618015c2c7ae3bc3ac5f7ee6/header.jpg?t=1796384745",
+        "steam_appid": 1257610,
+        "steam_url": "https://store.steampowered.com/app/1257610/"
+      },
+      "created_at": "2026-12-04T19:27:02.264Z"
+    },
     {
       "id": "61f437df3837",
       "category": "hardware",
@@ -61,6 +213,23 @@
         "steam_url": "https://store.steampowered.com/app/3564740/"
       },
       "created_at": "2026-12-04T16:21:04.812Z"
+    },
+    {
+      "id": "6d6d1bc1a2a9",
+      "category": "industry",
+      "tldr": "PlayerUnknown Productions, the studio led by PUBG creator Brendan Greene, has filed for bankruptcy.",
+      "why_it_matters": "Players of Greene's upcoming projects should expect delays or cancellations, so wishlist cautiously until the studio's future and game plans are clearer.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+        "published_at": "2026-12-04T15:48:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T19:27:04.501Z"
     },
     {
       "id": "3b90eb33df16",
@@ -315,7 +484,12 @@
         "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
         "published_at": "2026-12-04T09:45:13.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment"
+        }
+      ],
       "image": {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/f7be2ef9af37b2f7480b053845d5a6a9f7c20d10/header.jpg?t=1796328943",
         "steam_appid": 5023310,
@@ -1048,201 +1222,6 @@
         "steam_url": "https://store.steampowered.com/app/4498790/"
       },
       "created_at": "2026-12-04T04:35:59.562Z"
-    },
-    {
-      "id": "2e308febbb6b",
-      "category": "release",
-      "tldr": "Erosion, a Wild West open-world time-looping roguelike action game, has a release date of April 2, 2027.",
-      "why_it_matters": "Action fans get a dated launch for PlayStation 5 and Xbox Series, with more platforms in the full announcement. Worth adding to a wishlist if the time-loop roguelike premise appeals.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Erosion",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/erosion-launches-april-2-2027",
-        "published_at": "2026-12-03T21:18:24.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3211720/0015c8cda29ef3a45def0a8a5613b242e7097732/header.jpg?t=1796332640",
-        "steam_appid": 3211720,
-        "steam_url": "https://store.steampowered.com/app/3211720/"
-      },
-      "created_at": "2026-12-04T07:44:57.175Z"
-    },
-    {
-      "id": "032c8c2997c1",
-      "category": "release",
-      "tldr": "A new Lazarus DLC for Cronos: The New Dawn is now available, adding gadgets and a tougher monster.",
-      "why_it_matters": "Players who enjoyed Cronos: The New Dawn can now get the expansion. Details on price and platforms are not in this story.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Cronos: The New Dawn",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/horror/try-powerful-new-gadgets-and-take-on-the-deadliest-monster-yet-in-the-new-lazarus-dlc-for-cronos-the-new-dawn/",
-        "published_at": "2026-12-03T21:18:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header_alt_assets_6.jpg?t=1796315186",
-        "steam_appid": 2101960,
-        "steam_url": "https://store.steampowered.com/app/2101960/"
-      },
-      "created_at": "2026-12-04T04:36:03.227Z"
-    },
-    {
-      "id": "33316b46a5ce",
-      "category": "release",
-      "tldr": "Shadowstone, a co-op tactics roguelite, is set to launch in Early Access on January 21, 2027.",
-      "why_it_matters": "Players who enjoy turn-based co-op roguelites can add it to their wishlist. The summary is cut off, so platforms and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Shadowstone",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/shadowstone-launches-in-early-access-on-january-21-2027",
-        "published_at": "2026-12-03T21:15:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180840/5d5f917d3f20e1615197b2b3bcddf0522ae63f5d/header.jpg?t=1796331686",
-        "steam_appid": 4180840,
-        "steam_url": "https://store.steampowered.com/app/4180840/"
-      },
-      "created_at": "2026-12-04T04:36:05.274Z"
-    },
-    {
-      "id": "1634403b6374",
-      "category": "release",
-      "tldr": "Guild Wars is getting its first expansion in nearly 20 years, with a new story, region and roguelike-inspired mode.",
-      "why_it_matters": "Players returning to the original Guild Wars would get new content after a long gap. Still unknown are the release date and platforms.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Guild Wars",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/mmo/the-original-guild-wars-is-getting-its-first-expansion-in-nearly-20-years-including-a-new-story-a-new-region-and-a-roguelike-inspired-game-mode/",
-        "published_at": "2026-12-03T21:15:25.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T04:36:06.385Z"
-    },
-    {
-      "id": "052e8907d0b6",
-      "category": "release",
-      "tldr": "Shadowstone, a tactical roguelite, is being described as more like chess than a card game.",
-      "why_it_matters": "Players who like strategy roguelites may want to follow it, though the input gives no release date or platforms, so the details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Shadowstone",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/roguelike/tactical-roguelite-shadowstone-is-more-like-chess-rather-than-a-card-game/",
-        "published_at": "2026-12-03T21:10:22.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180840/5d5f917d3f20e1615197b2b3bcddf0522ae63f5d/header.jpg?t=1796331686",
-        "steam_appid": 4180840,
-        "steam_url": "https://store.steampowered.com/app/4180840/"
-      },
-      "created_at": "2026-12-04T04:36:07.416Z"
-    },
-    {
-      "id": "21bb8a02e4a5",
-      "category": "release",
-      "tldr": "The Talos Principle 3 is set to release next March, closing out Croteam's puzzle series.",
-      "why_it_matters": "Puzzle fans have a release window to plan around. The summary promises more physics-based puzzles and story, but platforms and price are not covered here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Talos Principle 3",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/puzzle/the-talos-principle-3-will-release-next-march-bringing-croteams-sublime-puzzling-series-to-an-ambitious-physics-defying-close/",
-        "published_at": "2026-12-03T21:09:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703630/1585834a5d472da0123a0e2d016b526d558714af/header.jpg?t=1796332144",
-        "steam_appid": 3703630,
-        "steam_url": "https://store.steampowered.com/app/3703630/"
-      },
-      "created_at": "2026-12-04T04:36:11.272Z"
-    },
-    {
-      "id": "7b13bed3e993",
-      "category": "release",
-      "tldr": "Tenjutsu has a new trailer showing slick, kinetic combat, with katana-focused action.",
-      "why_it_matters": "A roguelike with Dead Cells roots and katana combat is worth wishlisting for action fans. Release details beyond the 2027 mention are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Tenjutsu",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/roguelike/with-slick-kinetic-combat-and-dead-cells-dna-tenjutsu-looks-like-one-of-the-coolest-games-of-2027-in-this-new-trailer/",
-        "published_at": "2026-12-03T21:07:54.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363940/9b9a07f1465cf4a57801cd54a9449815a07e997e/header.jpg?t=1795105365",
-        "steam_appid": 1363940,
-        "steam_url": "https://store.steampowered.com/app/1363940/"
-      },
-      "created_at": "2026-12-04T04:36:12.434Z"
-    },
-    {
-      "id": "99bbcf241bda",
-      "category": "release",
-      "tldr": "God Save Birmingham, a physics-driven zombie survival simulator, will enter Early Access in March 2027.",
-      "why_it_matters": "A survival sim set in medieval Birmingham could suit players who like physics-driven action. Wishlist it if you enjoy experimental zombie games; details on platforms and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "God Save Birmingham",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/god-save-birmingham-launches-in-early-access-in-march-2027",
-        "published_at": "2026-12-03T21:03:08.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/use-crafting-ingenuity-and-slapstick-to-defend-medieval-england-from-a-zombie-horde-in-god-save-birmingham/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/6eb9797b4340483464a0442c711bbd2269fe1125/header.jpg?t=1796340682",
-        "steam_appid": 3073940,
-        "steam_url": "https://store.steampowered.com/app/3073940/"
-      },
-      "created_at": "2026-12-04T04:36:18.519Z"
-    },
-    {
-      "id": "0a9f332a6115",
-      "category": "release",
-      "tldr": "Mouse: P.I. For Hire is getting a new DLC campaign where players fight the Great War as three rodent heroes.",
-      "why_it_matters": "The Invincible Trio adds three distinct playable characters and plenty of cartoon violence, so action fans may want to check it out.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Mouse: P.I. For Hire",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/fight-the-great-war-as-three-rodent-action-heroes-in-mouse-pi-for-hires-new-dlc-campaign/",
-        "published_at": "2026-12-03T21:00:44.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1796331753",
-        "steam_appid": 2416450,
-        "steam_url": "https://store.steampowered.com/app/2416450/"
-      },
-      "created_at": "2026-12-04T04:36:21.940Z"
     }
   ]
 }
