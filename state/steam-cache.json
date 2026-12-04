@@ -1819,5 +1819,23 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1270050/24e6921ad624b67cb4e434f240fab063c1e4212c/header.jpg?t=1796335250",
       "url": "https://store.steampowered.com/app/1270050/"
     }
+  },
+  "dispatch": {
+    "at": "2026-12-04T10:23:47.911Z",
+    "match": {
+      "appid": 2592160,
+      "name": "Dispatch",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
+      "url": "https://store.steampowered.com/app/2592160/"
+    }
+  },
+  "alien trilogy": {
+    "at": "2026-12-04T10:23:50.916Z",
+    "match": {
+      "appid": 5023310,
+      "name": "Alien Trilogy: Definitive Edition",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/f7be2ef9af37b2f7480b053845d5a6a9f7c20d10/header.jpg?t=1796328943",
+      "url": "https://store.steampowered.com/app/5023310/"
+    }
   }
 }

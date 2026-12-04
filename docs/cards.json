@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-04T07:45:12.283Z",
+  "generated_at": "2026-12-04T10:23:50.923Z",
   "version": 1,
   "cards": [
+    {
+      "id": "2d63883b8478",
+      "category": "release",
+      "tldr": "Larian's CEO says its next game, Divinity, will offer far more narrative choice than Baldur's Gate 3.",
+      "why_it_matters": "Players who loved Baldur's Gate 3's freedom can expect a deeper choice-driven RPG, though no release date or platforms are confirmed yet. Worth adding to a wishlist for now.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Divinity",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+        "published_at": "2026-12-04T10:19:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T10:23:38.706Z"
+    },
+    {
+      "id": "57a932e86c53",
+      "category": "release",
+      "tldr": "Dispatch Season 2 has been officially announced by developer AdHoc at a Hollywood anniversary concert.",
+      "why_it_matters": "Choices from the first game will carry into the new story, so replaying or revisiting Dispatch's decisions may matter. Release date and platforms are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Dispatch",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
+        "published_at": "2026-12-04T10:14:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
+        "steam_appid": 2592160,
+        "steam_url": "https://store.steampowered.com/app/2592160/"
+      },
+      "created_at": "2026-12-04T10:23:42.138Z"
+    },
+    {
+      "id": "7921cc2373a9",
+      "category": "release",
+      "tldr": "Nightdive Studios is remastering the classic PS1 shooter Alien Trilogy.",
+      "why_it_matters": "It is the game's first official re-release in 30 years, so shooter fans can look out for it. Price, platforms and release date are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Alien Trilogy",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
+        "published_at": "2026-12-04T09:45:13.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/f7be2ef9af37b2f7480b053845d5a6a9f7c20d10/header.jpg?t=1796328943",
+        "steam_appid": 5023310,
+        "steam_url": "https://store.steampowered.com/app/5023310/"
+      },
+      "created_at": "2026-12-04T10:23:43.417Z"
+    },
     {
       "id": "2229ee3c0ca7",
       "category": "release",
@@ -1188,62 +1247,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-03T17:21:06.278Z"
-    },
-    {
-      "id": "32c5b1454a4b",
-      "category": "release",
-      "tldr": "Europa is coming to PS5 and Xbox Series, according to a Gematsu announcement.",
-      "why_it_matters": "Console players get a new adventure release to add to their wishlist, though details beyond the platforms are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Europa",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
-        "published_at": "2026-12-03T17:05:57.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T17:21:07.713Z"
-    },
-    {
-      "id": "564e48387b20",
-      "category": "release",
-      "tldr": "EA has officially revealed Marvel's Iron Man, a single-player action-adventure game developed by Motive.",
-      "why_it_matters": "A new major action-adventure is now confirmed, so worth adding to your watchlist. Platforms, release date and price are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Marvel's Iron Man",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
-        "published_at": "2026-12-03T16:12:26.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T17:21:16.785Z"
-    },
-    {
-      "id": "337534ad422a",
-      "category": "release",
-      "tldr": "Marvel's Iron Man has been revealed with a trailer and is set to launch in 2027.",
-      "why_it_matters": "A single-player action-adventure with upgradable suit and flying combat, so it is worth watching. A gameplay showcase is planned for 20 January, which will show more.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Marvel's Iron Man",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer",
-        "published_at": "2026-12-03T16:07:48.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-03T17:21:19.475Z"
     }
   ]
 }
