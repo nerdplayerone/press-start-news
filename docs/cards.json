@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:39:50.599Z",
+  "generated_at": "2026-12-04T04:36:56.130Z",
   "version": 1,
   "cards": [
     {
@@ -185,27 +185,6 @@
       "created_at": "2026-12-03T22:56:07.067Z"
     },
     {
-      "id": "0ee182b31c74",
-      "category": "release",
-      "tldr": "The Talos Principle 3, the final entry in the puzzle series, has a confirmed March 2027 release date.",
-      "why_it_matters": "Fans of the series can now mark March 2027 on their calendars and plan around the final instalment of the puzzle narrative.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Talos Principle 3",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date",
-        "published_at": "2026-12-03T22:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703630/1585834a5d472da0123a0e2d016b526d558714af/header.jpg?t=1796332144",
-        "steam_appid": 3703630,
-        "steam_url": "https://store.steampowered.com/app/3703630/"
-      },
-      "created_at": "2026-12-03T22:56:08.661Z"
-    },
-    {
       "id": "5150fa811730",
       "category": "release",
       "tldr": "Breathless, a first-person narrative horror thriller, has been announced for PS5, Xbox Series and PC.",
@@ -288,6 +267,27 @@
         "steam_url": "https://store.steampowered.com/app/1037170/"
       },
       "created_at": "2026-12-04T02:38:50.149Z"
+    },
+    {
+      "id": "40b9f743a831",
+      "category": "release",
+      "tldr": "Trollheim: Gnomes, a PvE survival game about tiny gnomes, launches in early access on December 7.",
+      "why_it_matters": "Fans of Valheim-style survival may want to try it, and it is free to play during early access. Its full scope and final features are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Trollheim: Gnomes",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
+        "published_at": "2026-12-03T21:47:51.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b2d1931789c4fed61af14e376a6d7204248d01d6/header.jpg?t=1796336842",
+        "steam_appid": 4139890,
+        "steam_url": "https://store.steampowered.com/app/4139890/"
+      },
+      "created_at": "2026-12-04T04:35:47.514Z"
     },
     {
       "id": "754f7fce19fc",
@@ -525,6 +525,306 @@
         "steam_url": "https://store.steampowered.com/app/5406070/"
       },
       "created_at": "2026-12-04T02:39:18.205Z"
+    },
+    {
+      "id": "049cbb9bd826",
+      "category": "release",
+      "tldr": "Arcane Eats, a roguelike deckbuilder with a culinary theme, has a new trailer out.",
+      "why_it_matters": "Fans of roguelike deckbuilders may want to watch the trailer and wishlist it. Release date and platforms are not covered here, so those details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Arcane Eats",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist/",
+        "published_at": "2026-12-03T21:27:02.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640090/f937551b44ac1c5f957912ebfab421b3ab194ef3/header.jpg?t=1795629774",
+        "steam_appid": 2640090,
+        "steam_url": "https://store.steampowered.com/app/2640090/"
+      },
+      "created_at": "2026-12-04T04:35:50.111Z"
+    },
+    {
+      "id": "3253e5febc7f",
+      "category": "release",
+      "tldr": "Sword & Banner, an upcoming RTS, has a playable demo available now.",
+      "why_it_matters": "Fans of Mount & Blade may enjoy this large-scale battle game; a demo lets you try it before buying. Release details are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Sword & Banner",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now/",
+        "published_at": "2026-12-03T21:25:59.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574370/8c41d46c73da72c34efcdee42e3acefcbba5f326/header.jpg?t=1796333250",
+        "steam_appid": 4574370,
+        "steam_url": "https://store.steampowered.com/app/4574370/"
+      },
+      "created_at": "2026-12-04T04:35:51.027Z"
+    },
+    {
+      "id": "f423d72fde2e",
+      "category": "release",
+      "tldr": "Acornia: Mirror Worlds, a baking sim dungeon crawler from the Tinykin creators, lets players fight with pastries.",
+      "why_it_matters": "It blends shop management with combat, so fans of action indies may find it worth a wishlist. Platforms, release date and price are not yet announced.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Acornia: Mirror Worlds",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/",
+        "published_at": "2026-12-03T21:23:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3415640/bd8d7b25ba8133f36900936985c21336d9bfa0f5/header.jpg?t=1796333071",
+        "steam_appid": 3415640,
+        "steam_url": "https://store.steampowered.com/app/3415640/"
+      },
+      "created_at": "2026-12-04T04:35:53.410Z"
+    },
+    {
+      "id": "4d29b81dad9e",
+      "category": "release",
+      "tldr": "Wild n Chill is a wilderness survival game pitched as a relaxing experience rather than a harsh one.",
+      "why_it_matters": "Worth a wishlist if you want calm survival play over punishing difficulty. Release details and platforms are still unknown from this coverage.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Wild n Chill",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/escape-the-nonsense-and-enjoy-the-most-relaxing-wilderness-survival-ive-ever-seen-in-wild-n-chill/",
+        "published_at": "2026-12-03T21:22:04.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3847920/a4ceaa7261fb3f8c194e6be0e7c14788d87cc953/header.jpg?t=1793747690",
+        "steam_appid": 3847920,
+        "steam_url": "https://store.steampowered.com/app/3847920/"
+      },
+      "created_at": "2026-12-04T04:35:57.615Z"
+    },
+    {
+      "id": "00c9b8fba65d",
+      "category": "release",
+      "tldr": "Thief: The Dark Project Remastered arrives on Steam with a new campaign and Garrett's original voice actor.",
+      "why_it_matters": "Fans of stealth and immersive sims can now look at a remastered classic, with four new missions and a visual refresh. Check the Steam page for the details.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Thief: The Dark Project Remastered",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor/",
+        "published_at": "2026-12-03T21:20:57.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1794581617",
+        "steam_appid": 4200960,
+        "steam_url": "https://store.steampowered.com/app/4200960/"
+      },
+      "created_at": "2026-12-04T04:35:58.516Z"
+    },
+    {
+      "id": "2e6ab95b34fa",
+      "category": "release",
+      "tldr": "Hazard Suits, a co-op FPS blending Left 4 Dead and REPO, is heading to Steam early access in April.",
+      "why_it_matters": "Fans of chaotic co-op shooters can wishlist it now. Early access means content and balance will likely change before full release, so expect a rough but fast-paced experience.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Hazard Suits",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/left-4-dead-meets-repo-in-hazard-suits-a-chaotic-co-op-fps-where-you-blast-hordes-of-robot-zombies-across-procedurally-generated-maps/",
+        "published_at": "2026-12-03T21:19:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4498790/148a47f68c010add8836e4e63545e762d5e3becc/header_alt_assets_0.jpg?t=1796334300",
+        "steam_appid": 4498790,
+        "steam_url": "https://store.steampowered.com/app/4498790/"
+      },
+      "created_at": "2026-12-04T04:35:59.562Z"
+    },
+    {
+      "id": "032c8c2997c1",
+      "category": "release",
+      "tldr": "A new Lazarus DLC for Cronos: The New Dawn is now available, adding gadgets and a tougher monster.",
+      "why_it_matters": "Players who enjoyed Cronos: The New Dawn can now get the expansion. Details on price and platforms are not in this story.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Cronos: The New Dawn",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/horror/try-powerful-new-gadgets-and-take-on-the-deadliest-monster-yet-in-the-new-lazarus-dlc-for-cronos-the-new-dawn/",
+        "published_at": "2026-12-03T21:18:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header_alt_assets_6.jpg?t=1796315186",
+        "steam_appid": 2101960,
+        "steam_url": "https://store.steampowered.com/app/2101960/"
+      },
+      "created_at": "2026-12-04T04:36:03.227Z"
+    },
+    {
+      "id": "33316b46a5ce",
+      "category": "release",
+      "tldr": "Shadowstone, a co-op tactics roguelite, is set to launch in Early Access on January 21, 2027.",
+      "why_it_matters": "Players who enjoy turn-based co-op roguelites can add it to their wishlist. The summary is cut off, so platforms and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Shadowstone",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/shadowstone-launches-in-early-access-on-january-21-2027",
+        "published_at": "2026-12-03T21:15:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180840/5d5f917d3f20e1615197b2b3bcddf0522ae63f5d/header.jpg?t=1796331686",
+        "steam_appid": 4180840,
+        "steam_url": "https://store.steampowered.com/app/4180840/"
+      },
+      "created_at": "2026-12-04T04:36:05.274Z"
+    },
+    {
+      "id": "1634403b6374",
+      "category": "release",
+      "tldr": "Guild Wars is getting its first expansion in nearly 20 years, with a new story, region and roguelike-inspired mode.",
+      "why_it_matters": "Players returning to the original Guild Wars would get new content after a long gap. Still unknown are the release date and platforms.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Guild Wars",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mmo/the-original-guild-wars-is-getting-its-first-expansion-in-nearly-20-years-including-a-new-story-a-new-region-and-a-roguelike-inspired-game-mode/",
+        "published_at": "2026-12-03T21:15:25.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T04:36:06.385Z"
+    },
+    {
+      "id": "052e8907d0b6",
+      "category": "release",
+      "tldr": "Shadowstone, a tactical roguelite, is being described as more like chess than a card game.",
+      "why_it_matters": "Players who like strategy roguelites may want to follow it, though the input gives no release date or platforms, so the details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Shadowstone",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/roguelike/tactical-roguelite-shadowstone-is-more-like-chess-rather-than-a-card-game/",
+        "published_at": "2026-12-03T21:10:22.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180840/5d5f917d3f20e1615197b2b3bcddf0522ae63f5d/header.jpg?t=1796331686",
+        "steam_appid": 4180840,
+        "steam_url": "https://store.steampowered.com/app/4180840/"
+      },
+      "created_at": "2026-12-04T04:36:07.416Z"
+    },
+    {
+      "id": "21bb8a02e4a5",
+      "category": "release",
+      "tldr": "The Talos Principle 3 is set to release next March, closing out Croteam's puzzle series.",
+      "why_it_matters": "Puzzle fans have a release window to plan around. The summary promises more physics-based puzzles and story, but platforms and price are not covered here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Talos Principle 3",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/puzzle/the-talos-principle-3-will-release-next-march-bringing-croteams-sublime-puzzling-series-to-an-ambitious-physics-defying-close/",
+        "published_at": "2026-12-03T21:09:00.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3703630/1585834a5d472da0123a0e2d016b526d558714af/header.jpg?t=1796332144",
+        "steam_appid": 3703630,
+        "steam_url": "https://store.steampowered.com/app/3703630/"
+      },
+      "created_at": "2026-12-04T04:36:11.272Z"
+    },
+    {
+      "id": "7b13bed3e993",
+      "category": "release",
+      "tldr": "Tenjutsu has a new trailer showing slick, kinetic combat, with katana-focused action.",
+      "why_it_matters": "A roguelike with Dead Cells roots and katana combat is worth wishlisting for action fans. Release details beyond the 2027 mention are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Tenjutsu",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/roguelike/with-slick-kinetic-combat-and-dead-cells-dna-tenjutsu-looks-like-one-of-the-coolest-games-of-2027-in-this-new-trailer/",
+        "published_at": "2026-12-03T21:07:54.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363940/9b9a07f1465cf4a57801cd54a9449815a07e997e/header.jpg?t=1795105365",
+        "steam_appid": 1363940,
+        "steam_url": "https://store.steampowered.com/app/1363940/"
+      },
+      "created_at": "2026-12-04T04:36:12.434Z"
+    },
+    {
+      "id": "99bbcf241bda",
+      "category": "release",
+      "tldr": "God Save Birmingham, a physics-driven zombie survival simulator, will enter Early Access in March 2027.",
+      "why_it_matters": "A survival sim set in medieval Birmingham could suit players who like physics-driven action. Wishlist it if you enjoy experimental zombie games; details on platforms and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "God Save Birmingham",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/god-save-birmingham-launches-in-early-access-in-march-2027",
+        "published_at": "2026-12-03T21:03:08.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/use-crafting-ingenuity-and-slapstick-to-defend-medieval-england-from-a-zombie-horde-in-god-save-birmingham/"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/6eb9797b4340483464a0442c711bbd2269fe1125/header.jpg?t=1796340682",
+        "steam_appid": 3073940,
+        "steam_url": "https://store.steampowered.com/app/3073940/"
+      },
+      "created_at": "2026-12-04T04:36:18.519Z"
+    },
+    {
+      "id": "0a9f332a6115",
+      "category": "release",
+      "tldr": "Mouse: P.I. For Hire is getting a new DLC campaign where players fight the Great War as three rodent heroes.",
+      "why_it_matters": "The Invincible Trio adds three distinct playable characters and plenty of cartoon violence, so action fans may want to check it out.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Mouse: P.I. For Hire",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/fight-the-great-war-as-three-rodent-action-heroes-in-mouse-pi-for-hires-new-dlc-campaign/",
+        "published_at": "2026-12-03T21:00:44.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1796331753",
+        "steam_appid": 2416450,
+        "steam_url": "https://store.steampowered.com/app/2416450/"
+      },
+      "created_at": "2026-12-04T04:36:21.940Z"
     },
     {
       "id": "7c0d1b722dd7",
@@ -940,256 +1240,6 @@
         "steam_url": "https://store.steampowered.com/app/1808500/"
       },
       "created_at": "2026-12-03T17:21:37.116Z"
-    },
-    {
-      "id": "3cb52e95a199",
-      "category": "industry",
-      "tldr": "Resident Evil Requiem's producer says its story DLC is progressing smoothly, as the game wins a PlayStation award.",
-      "why_it_matters": "Requiem earned a Grand Award from Sony for third-party PS5 sales, so story DLC is on the way. Still unknown: its content, release date and price.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Resident Evil Requiem",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/",
-        "published_at": "2026-12-03T14:33:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-        "steam_appid": 3764200,
-        "steam_url": "https://store.steampowered.com/app/3764200/"
-      },
-      "created_at": "2026-12-03T14:38:23.436Z"
-    },
-    {
-      "id": "a896518ef223",
-      "category": "hardware",
-      "tldr": "PlayStation Link wireless technology is expanding to more gaming accessories.",
-      "why_it_matters": "Players wanting low-latency, lossless wireless audio may soon get more compatible accessories. Specific products and release details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/",
-        "published_at": "2026-12-03T14:31:04.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T14:38:25.484Z"
-    },
-    {
-      "id": "82f1a5532d24",
-      "category": "hardware",
-      "tldr": "Backbone has released the Neo PlayStation Edition, a mobile controller with a DualShock-style symmetrical thumbstick layout.",
-      "why_it_matters": "Players who wanted a PlayStation-style layout on a clamp-on phone controller now have a new option at $99.99, sold through Backbone's store and retailers.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming",
-        "published_at": "2026-12-03T14:30:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T14:38:29.225Z"
-    },
-    {
-      "id": "8e6210ade240",
-      "category": "hardware",
-      "tldr": "Backbone has released a free Windows app that streams PC games to phones, Apple TV and Roku.",
-      "why_it_matters": "PC players gain a free way to play their library on phones or TVs without needing a Backbone controller. Worth a look if you already stream games at home.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on",
-        "published_at": "2026-12-03T14:30:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T17:21:42.172Z"
-    },
-    {
-      "id": "10d6440ba1f2",
-      "category": "release",
-      "tldr": "Sea of Solitude: The Director's Cut is coming to PS5, Xbox Series and PC in spring 2027.",
-      "why_it_matters": "A confirmed release window for a narrative adventure game. Worth adding to your wishlist if you enjoy story-driven action-adventure titles on PC or console.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Sea of Solitude: The Director's Cut",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/sea-of-solitude-the-directors-cut-coming-to-ps5-xbox-series-and-pc-in-spring-2027",
-        "published_at": "2026-12-03T13:58:34.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T14:38:39.873Z"
-    },
-    {
-      "id": "e69750372f03",
-      "category": "hardware",
-      "tldr": "Sony has released another PS5 firmware update, its fourth in six weeks, aimed at jailbreak exploits.",
-      "why_it_matters": "Players wanting to stay on their current firmware may face pressure to update, and jailbreak-based mods may stop working. Still unknown: what the update changes beyond blocking jailbreaks.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
-        "published_at": "2026-12-03T12:27:58.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T14:38:51.735Z"
-    },
-    {
-      "id": "fca96ca10c5a",
-      "category": "release",
-      "tldr": "Nioh 3 is being praised as one of 2026's sharpest Soulslike games.",
-      "why_it_matters": "A strong Soulslike for action fans to consider adding to their list. Release details are not covered in this piece, so timing is still unclear.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Nioh 3",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/part-spirited-samurai-part-nimble-ninja-nioh-3-is-one-of-2026s-sharpest-soulslikes",
-        "published_at": "2026-12-03T12:00:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg?t=1772090941",
-        "steam_appid": 3681010,
-        "steam_url": "https://store.steampowered.com/app/3681010/"
-      },
-      "created_at": "2026-12-03T14:38:53.164Z"
-    },
-    {
-      "id": "da95648385df",
-      "category": "release",
-      "tldr": "Rockstar says GTA 6 satire has shifted to new subjects, as the studio looks for fresh targets.",
-      "why_it_matters": "Players wanting a sense of GTA 6's tone can read this as a hint that its satire will feel different. Details on release and content are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-        "published_at": "2026-12-03T11:57:51.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T14:38:57.202Z"
-    },
-    {
-      "id": "7e30c3322f67",
-      "category": "hardware",
-      "tldr": "Sony has released another PS5 system software update, version 26.08-14.40.00, focused on security and stability.",
-      "why_it_matters": "Players should install it when convenient, as it is available now at 1.267 GB. Patch notes mention only general security fixes, so the specific changes are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
-        "published_at": "2026-12-03T11:14:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T11:40:29.424Z"
-    },
-    {
-      "id": "0f32e7a391ee",
-      "category": "hardware",
-      "tldr": "The RTX 5070 has reached the top spot as the most popular graphics card, for the second time.",
-      "why_it_matters": "Players weighing a graphics card upgrade may find this useful context, though the summary gives no performance or price details to act on.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
-        "published_at": "2026-12-03T11:02:43.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T11:40:34.344Z"
-    },
-    {
-      "id": "30697827aac4",
-      "category": "release",
-      "tldr": "Arc of Icarus is a sci-fi colony builder where players guide a tribe across a rotating ringworld.",
-      "why_it_matters": "Players who enjoy migration-focused strategy games may want to watch this one. No release date or platforms are given in this coverage, so it is still unknown when it arrives.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Arc of Icarus",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
-        "published_at": "2026-12-03T11:01:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579540/15b212aff14708e86a22673e9d06c9345e3dd6a5/header.jpg?t=1796207806",
-        "steam_appid": 4579540,
-        "steam_url": "https://store.steampowered.com/app/4579540/"
-      },
-      "created_at": "2026-12-03T11:40:36.802Z"
-    },
-    {
-      "id": "2ed76e8281fa",
-      "category": "release",
-      "tldr": "Rockstar originally planned three protagonists for GTA 6, like GTA 5, before settling on a different approach.",
-      "why_it_matters": "Players wanting to know how GTA 6 is structured can note the protagonist setup changed during development. Details of the final cast and story are still unknown from this report.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
-        "published_at": "2026-12-03T09:32:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T11:40:48.773Z"
-    },
-    {
-      "id": "31f61c1a766c",
-      "category": "release",
-      "tldr": "Report: shoot 'em up Zaleste has been delayed to 2027 in Japan, according to Gematsu.",
-      "why_it_matters": "If you were waiting for Zaleste, expect a longer wait, as the Japanese release has slipped into 2027. The new dates for other regions are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Zaleste",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/zaleste-delayed-to-2027-in-japan",
-        "published_at": "2026-12-03T03:12:11.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T05:34:26.272Z"
-    },
-    {
-      "id": "7d77beb0e8aa",
-      "category": "release",
-      "tldr": "Kuro Games, developer of Wuthering Waves, has announced a new multiplayer action game called Burn Nor Blaze.",
-      "why_it_matters": "It is Kuro's first internally developed multiplayer title, so players who enjoy action games can watch for more details. Platforms, release timing and gameplay are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Burn Nor Blaze",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze",
-        "published_at": "2026-12-03T02:53:41.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T05:34:28.363Z"
     }
   ]
 }

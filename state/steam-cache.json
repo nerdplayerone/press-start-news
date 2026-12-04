@@ -1685,5 +1685,108 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406070/bd7c8df5de483631fff48139b1a2900476c92691/header.jpg?t=1792503191",
       "url": "https://store.steampowered.com/app/5406070/"
     }
+  },
+  "trollheim gnomes": {
+    "at": "2026-12-04T04:36:24.631Z",
+    "match": {
+      "appid": 4139890,
+      "name": "TROLLHEIM: GNOMES",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b2d1931789c4fed61af14e376a6d7204248d01d6/header.jpg?t=1796336842",
+      "url": "https://store.steampowered.com/app/4139890/"
+    }
+  },
+  "arcane eats": {
+    "at": "2026-12-04T04:36:27.626Z",
+    "match": {
+      "appid": 2640090,
+      "name": "Arcane Eats",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640090/f937551b44ac1c5f957912ebfab421b3ab194ef3/header.jpg?t=1795629774",
+      "url": "https://store.steampowered.com/app/2640090/"
+    }
+  },
+  "sword and banner": {
+    "at": "2026-12-04T04:36:30.628Z",
+    "match": {
+      "appid": 4574370,
+      "name": "Sword & Banner",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574370/8c41d46c73da72c34efcdee42e3acefcbba5f326/header.jpg?t=1796333250",
+      "url": "https://store.steampowered.com/app/4574370/"
+    }
+  },
+  "acornia mirror worlds": {
+    "at": "2026-12-04T04:36:33.642Z",
+    "match": {
+      "appid": 3415640,
+      "name": "Acornia: Mirror Worlds",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3415640/bd8d7b25ba8133f36900936985c21336d9bfa0f5/header.jpg?t=1796333071",
+      "url": "https://store.steampowered.com/app/3415640/"
+    }
+  },
+  "wild n chill": {
+    "at": "2026-12-04T04:36:36.697Z",
+    "match": {
+      "appid": 3847920,
+      "name": "Wild n Chill",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3847920/a4ceaa7261fb3f8c194e6be0e7c14788d87cc953/header.jpg?t=1793747690",
+      "url": "https://store.steampowered.com/app/3847920/"
+    }
+  },
+  "hazard suits": {
+    "at": "2026-12-04T04:36:39.626Z",
+    "match": {
+      "appid": 4498790,
+      "name": "Hazard Suits",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4498790/148a47f68c010add8836e4e63545e762d5e3becc/header_alt_assets_0.jpg?t=1796334300",
+      "url": "https://store.steampowered.com/app/4498790/"
+    }
+  },
+  "cronos the new dawn": {
+    "at": "2026-12-04T04:36:42.656Z",
+    "match": {
+      "appid": 2101960,
+      "name": "Cronos: The New Dawn",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header_alt_assets_6.jpg?t=1796315186",
+      "url": "https://store.steampowered.com/app/2101960/"
+    }
+  },
+  "shadowstone": {
+    "at": "2026-12-04T04:36:45.624Z",
+    "match": {
+      "appid": 4180840,
+      "name": "Shadowstone",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180840/5d5f917d3f20e1615197b2b3bcddf0522ae63f5d/header.jpg?t=1796331686",
+      "url": "https://store.steampowered.com/app/4180840/"
+    }
+  },
+  "guild wars": {
+    "at": "2026-12-04T04:36:47.170Z",
+    "match": null
+  },
+  "tenjutsu": {
+    "at": "2026-12-04T04:36:50.126Z",
+    "match": {
+      "appid": 1363940,
+      "name": "Tenjutsu",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363940/9b9a07f1465cf4a57801cd54a9449815a07e997e/header.jpg?t=1795105365",
+      "url": "https://store.steampowered.com/app/1363940/"
+    }
+  },
+  "god save birmingham": {
+    "at": "2026-12-04T04:36:53.122Z",
+    "match": {
+      "appid": 3073940,
+      "name": "God Save Birmingham",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/6eb9797b4340483464a0442c711bbd2269fe1125/header.jpg?t=1796340682",
+      "url": "https://store.steampowered.com/app/3073940/"
+    }
+  },
+  "mouse p i for hire": {
+    "at": "2026-12-04T04:36:56.122Z",
+    "match": {
+      "appid": 2416450,
+      "name": "MOUSE: P.I. For Hire",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/298ff2fc3f6a700d022b8d3ec58047f2b426be03/header.jpg?t=1796331753",
+      "url": "https://store.steampowered.com/app/2416450/"
+    }
   }
 }
