@@ -1591,5 +1591,99 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037170/f884a27039dd9ccb08a6762d01df772054e84069/header.jpg?t=1796335038",
       "url": "https://store.steampowered.com/app/1037170/"
     }
+  },
+  "fourteen years of flames": {
+    "at": "2026-12-04T02:39:22.039Z",
+    "match": {
+      "appid": 4228810,
+      "name": "Fourteen Years of Flames",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228810/4b3a0b5c8edcf2055570012ed34cd5bc546cf74c/header.jpg?t=1796342373",
+      "url": "https://store.steampowered.com/app/4228810/"
+    }
+  },
+  "north shore": {
+    "at": "2026-12-04T02:39:25.025Z",
+    "match": {
+      "appid": 3810210,
+      "name": "North Shore",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810210/d8619350b8b469496e839bd8f5801a5b95b7ab7f/header.jpg?t=1796337334",
+      "url": "https://store.steampowered.com/app/3810210/"
+    }
+  },
+  "steam guardian": {
+    "at": "2026-12-04T02:39:28.013Z",
+    "match": {
+      "appid": 5010040,
+      "name": "The Steam Guardian",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010040/e8c89bb3b523d71842a92d8708d6615a98422062/header.jpg?t=1796324257",
+      "url": "https://store.steampowered.com/app/5010040/"
+    }
+  },
+  "pecking order": {
+    "at": "2026-12-04T02:39:31.010Z",
+    "match": {
+      "appid": 3530640,
+      "name": "Pecking Order",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530640/5130595a0355f4dbe247617244e6bca0e46a1d72/header.jpg?t=1796334388",
+      "url": "https://store.steampowered.com/app/3530640/"
+    }
+  },
+  "echoranch": {
+    "at": "2026-12-04T02:39:34.010Z",
+    "match": {
+      "appid": 5005080,
+      "name": "Echoranch",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005080/835cac48b9786a48ed6b93b3483c53d752e18e78/header.jpg?t=1796341955",
+      "url": "https://store.steampowered.com/app/5005080/"
+    }
+  },
+  "deathmaster": {
+    "at": "2026-12-04T02:39:35.510Z",
+    "match": null
+  },
+  "wardens of avalon": {
+    "at": "2026-12-04T02:39:38.604Z",
+    "match": {
+      "appid": 2409660,
+      "name": "Wardens of Avalon",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/5b1a7f8eceba825f0344a5e1a016f5c00475cc20/header.jpg?t=1796334067",
+      "url": "https://store.steampowered.com/app/2409660/"
+    }
+  },
+  "hunger": {
+    "at": "2026-12-04T02:39:41.553Z",
+    "match": {
+      "appid": 1752080,
+      "name": "HUNGER",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+      "url": "https://store.steampowered.com/app/1752080/"
+    }
+  },
+  "thief reign of ash": {
+    "at": "2026-12-04T02:39:44.524Z",
+    "match": {
+      "appid": 4708820,
+      "name": "Thief: Reign of Ash",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708820/3f4115d237b934c91a5f7cc0db1b974ab6d657cb/header.jpg?t=1796332544",
+      "url": "https://store.steampowered.com/app/4708820/"
+    }
+  },
+  "cassette beasts 2002": {
+    "at": "2026-12-04T02:39:47.510Z",
+    "match": {
+      "appid": 3802140,
+      "name": "Cassette Beasts 2002",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3802140/e0be1cf638b8e24fcc65092980f1ff6ffca636fc/header.jpg?t=1795785320",
+      "url": "https://store.steampowered.com/app/3802140/"
+    }
+  },
+  "street witch": {
+    "at": "2026-12-04T02:39:50.594Z",
+    "match": {
+      "appid": 5406070,
+      "name": "Street Witch",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406070/bd7c8df5de483631fff48139b1a2900476c92691/header.jpg?t=1792503191",
+      "url": "https://store.steampowered.com/app/5406070/"
+    }
   }
 }

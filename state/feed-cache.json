@@ -3,29 +3,29 @@
     "etag": "W/\"1bc79fa01df175eca95ab5224fa5863d\"",
     "last_modified": "Thu, 03 Dec 2026 17:00:00 GMT"
   },
-  "https://www.gamesindustry.biz/feed": {
-    "last_modified": "Thu, 03 Dec 2026 16:11:20 GMT"
+  "https://www.videogameschronicle.com/feed/": {
+    "etag": "\"6b1226f4-a35\"",
+    "last_modified": "Fri, 04 Dec 2026 02:35:32 GMT"
   },
   "https://www.eurogamer.net/feed": {
     "last_modified": "Thu, 03 Dec 2026 22:00:00 GMT"
   },
-  "https://www.videogameschronicle.com/feed/": {
-    "etag": "\"6b11f364-a73\"",
-    "last_modified": "Thu, 03 Dec 2026 22:55:32 GMT"
+  "https://www.gamesindustry.biz/feed": {
+    "last_modified": "Thu, 03 Dec 2026 16:11:20 GMT"
+  },
+  "https://blog.playstation.com/feed/": {
+    "etag": "\"6b817db6e37dc9e80871c866487da244\"",
+    "last_modified": "Fri, 04 Dec 2026 01:14:03 GMT"
+  },
+  "https://www.rockpapershotgun.com/feed": {
+    "last_modified": "Thu, 03 Dec 2026 23:00:00 GMT"
+  },
+  "https://www.gematsu.com/feed": {
+    "etag": "W/\"cd8dd0bdcaad9b6ee0b43b6adcb09984\"",
+    "last_modified": "Fri, 04 Dec 2026 02:12:59 GMT"
   },
   "https://www.pcgamer.com/rss/": {},
   "https://www.theverge.com/rss/games/index.xml": {
-    "etag": "W/\"37105bc90e4e05f04cd7619a582f0e3b\""
-  },
-  "https://www.rockpapershotgun.com/feed": {
-    "last_modified": "Thu, 03 Dec 2026 22:53:30 GMT"
-  },
-  "https://blog.playstation.com/feed/": {
-    "etag": "\"d20c88a223c84d06eb6d52f54c50b5fe\"",
-    "last_modified": "Thu, 03 Dec 2026 14:31:12 GMT"
-  },
-  "https://www.gematsu.com/feed": {
-    "etag": "W/\"de672ca5ab44c133a99226d27062b218\"",
-    "last_modified": "Thu, 03 Dec 2026 22:50:20 GMT"
+    "etag": "W/\"8e294a35d5fc72864acb50101c2202e3\""
   }
 }

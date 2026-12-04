@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-03T22:56:42.176Z",
+  "generated_at": "2026-12-04T02:39:50.599Z",
   "version": 1,
   "cards": [
+    {
+      "id": "fb65689ac97d",
+      "category": "release",
+      "tldr": "Fourteen Years of Flames has received a 12-minute gameplay trailer and screenshots from publisher 2P Games.",
+      "why_it_matters": "Players interested in the game can now see its gameplay in detail. Release timing and platforms are not covered here, so wishlisting can wait until more details are announced.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Fourteen Years of Flames",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/fourteen-years-of-flames-reveal-trailer-screenshots",
+        "published_at": "2026-12-04T02:02:02.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228810/4b3a0b5c8edcf2055570012ed34cd5bc546cf74c/header.jpg?t=1796342373",
+        "steam_appid": 4228810,
+        "steam_url": "https://store.steampowered.com/app/4228810/"
+      },
+      "created_at": "2026-12-04T02:38:36.853Z"
+    },
+    {
+      "id": "a4a4e9e43bbd",
+      "category": "release",
+      "tldr": "Take-Two has confirmed a commercial PC release of GTA 6 while issuing takedowns against unofficial ports.",
+      "why_it_matters": "A PC version of GTA 6 is now officially confirmed, so PC players can add it to their wishlists. Platform details, date and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+        "published_at": "2026-12-03T23:18:34.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T02:38:41.960Z"
+    },
+    {
+      "id": "61c3ad9b0f24",
+      "category": "release",
+      "tldr": "North Shore, an atmospheric ice skating adventure set in rural Canada, was shown at Devolver Direct.",
+      "why_it_matters": "Players who like atmospheric, momentum-based adventures can add it to their wishlist. Release date and platforms are still unknown from this story.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "North Shore",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
+        "published_at": "2026-12-03T23:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810210/d8619350b8b469496e839bd8f5801a5b95b7ab7f/header.jpg?t=1796337334",
+        "steam_appid": 3810210,
+        "steam_url": "https://store.steampowered.com/app/3810210/"
+      },
+      "created_at": "2026-12-04T02:38:44.196Z"
+    },
     {
       "id": "42505e68b5b9",
       "category": "release",
@@ -208,6 +267,264 @@
         "steam_url": "https://store.steampowered.com/app/1037170/"
       },
       "created_at": "2026-12-03T22:56:17.899Z"
+    },
+    {
+      "id": "574a66965466",
+      "category": "release",
+      "tldr": "Roguelike shoot 'em up Maximum Thunderness launches in January, with players controlling one of three heroes against an alien threat.",
+      "why_it_matters": "A shooter fan should note the January date and wishlist it. The summary says little beyond the three heroes and alien menace, so gameplay depth and platforms remain unclear.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Maximum Thunderness",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
+        "published_at": "2026-12-03T21:49:59.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037170/f884a27039dd9ccb08a6762d01df772054e84069/header.jpg?t=1796335038",
+        "steam_appid": 1037170,
+        "steam_url": "https://store.steampowered.com/app/1037170/"
+      },
+      "created_at": "2026-12-04T02:38:50.149Z"
+    },
+    {
+      "id": "754f7fce19fc",
+      "category": "release",
+      "tldr": "The Steam Guardian, from Ratbit Games, has you upgrade an armoured train to fight off bat monsters.",
+      "why_it_matters": "A shooter with a drilling and upgrade loop, turning a locomotive into mobile artillery. Worth wishlisting for fans of Ratbit's The Ember Guardian. Release details are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Steam Guardian",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/strategy/drill-for-resources-to-upgrade-your-armoured-train-and-fend-off-the-apocalypse-in-the-steam-guardian/",
+        "published_at": "2026-12-03T21:44:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010040/e8c89bb3b523d71842a92d8708d6615a98422062/header.jpg?t=1796324257",
+        "steam_appid": 5010040,
+        "steam_url": "https://store.steampowered.com/app/5010040/"
+      },
+      "created_at": "2026-12-04T02:38:54.773Z"
+    },
+    {
+      "id": "88ce33c39455",
+      "category": "release",
+      "tldr": "Pecking Order, an asymmetric multiplayer game where worms and birds battle, has a free demo available now.",
+      "why_it_matters": "Worms can be captured and turned into birds, so teams swap sides mid-match. Try the free demo to see if its chaotic team play suits you.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Pecking Order",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain/",
+        "published_at": "2026-12-03T21:43:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530640/5130595a0355f4dbe247617244e6bca0e46a1d72/header.jpg?t=1796334388",
+        "steam_appid": 3530640,
+        "steam_url": "https://store.steampowered.com/app/3530640/"
+      },
+      "created_at": "2026-12-04T02:38:57.335Z"
+    },
+    {
+      "id": "33fce2b6c47b",
+      "category": "release",
+      "tldr": "Echoranch is a survival game where players reclaim Earth's surface from hostile robots by growing giant pumpkins.",
+      "why_it_matters": "A survival-farming shooter hybrid with an Arc Raiders feel may suit shooter fans. Release details are still unknown, so it's one to watch rather than buy yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Echoranch",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/echoranch-dares-to-ask-the-question-what-if-arc-raiders-was-a-survival-game-that-let-you-grow-massive-pumpkins/",
+        "published_at": "2026-12-03T21:41:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005080/835cac48b9786a48ed6b93b3483c53d752e18e78/header.jpg?t=1796341955",
+        "steam_appid": 5005080,
+        "steam_url": "https://store.steampowered.com/app/5005080/"
+      },
+      "created_at": "2026-12-04T02:39:00.908Z"
+    },
+    {
+      "id": "4f2980378ec2",
+      "category": "release",
+      "tldr": "A new trailer shows Warhammer stealth game Deathmaster, letting players control swarms of Skaven rats.",
+      "why_it_matters": "Deathmaster is a stealth action game drawing comparisons to Mark of the Ninja. Still unknown: release date, platforms and price, so wishlist it for now.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Deathmaster",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats/",
+        "published_at": "2026-12-03T21:40:37.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-04T02:39:02.172Z"
+    },
+    {
+      "id": "c400ac14a9ba",
+      "category": "release",
+      "tldr": "Wardens of Avalon, a top-down action RPG, has a launch date of February 9, 2027.",
+      "why_it_matters": "Players who enjoy action RPGs can add it to their wishlist. It supports solo play or up to four players, so co-op fans have a reason to watch for it.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Wardens of Avalon",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/wardens-of-avalon-launches-february-9-2027",
+        "published_at": "2026-12-03T21:40:04.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/classless-progression-lets-you-freely-mix-melee-and-magic-in-this-flashy-arthurian-action-rpg/"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/5b1a7f8eceba825f0344a5e1a016f5c00475cc20/header.jpg?t=1796334067",
+        "steam_appid": 2409660,
+        "steam_url": "https://store.steampowered.com/app/2409660/"
+      },
+      "created_at": "2026-12-04T02:39:05.408Z"
+    },
+    {
+      "id": "2eec6b8bfdc8",
+      "category": "release",
+      "tldr": "Hunger, a Napoleonic extraction RPG against undead monsters, is now out in early access.",
+      "why_it_matters": "Fans of extraction shooters may want to try it, since it mixes musket and saber combat with build-crafting. Its early access status means content and balance could still change.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Hunger",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/",
+        "published_at": "2026-12-03T21:36:11.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+        "steam_appid": 1752080,
+        "steam_url": "https://store.steampowered.com/app/1752080/"
+      },
+      "created_at": "2026-12-04T02:39:06.569Z"
+    },
+    {
+      "id": "ed6bc7038c14",
+      "category": "release",
+      "tldr": "Thief: Reign of Ash, a roguelike deckbuilder, has been announced for PC by publisher Big Fan Games.",
+      "why_it_matters": "A PC player who enjoys stealth and deckbuilding should wishlist it. Release date and price are still unknown, so wait for more details before buying.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Thief: Reign of Ash",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/roguelike-deckbuilder-thief-reign-of-ash-announced-for-pc",
+        "published_at": "2026-12-03T21:35:24.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708820/3f4115d237b934c91a5f7cc0db1b974ab6d657cb/header.jpg?t=1796332544",
+        "steam_appid": 4708820,
+        "steam_url": "https://store.steampowered.com/app/4708820/"
+      },
+      "created_at": "2026-12-04T02:39:09.060Z"
+    },
+    {
+      "id": "1cd283c0342b",
+      "category": "release",
+      "tldr": "Elta: Defy all Gods is a Banjo-Kazooie-style action game with uppercuts, and its demo is now playable.",
+      "why_it_matters": "Players who like punchy combat and Metroidvania exploration can try the demo now to decide whether to wishlist the full game.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Elta: Defy all Gods",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/elta-defy-all-gods-is-like-banjo-kazooie-with-uppercuts-and-you-can-try-the-demo-right-now/",
+        "published_at": "2026-12-03T21:34:58.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/b6b5c2d1f413b7b1d300d652ca9ff5679d47249f/header_alt_assets_0.jpg?t=1794230229",
+        "steam_appid": 2659410,
+        "steam_url": "https://store.steampowered.com/app/2659410/"
+      },
+      "created_at": "2026-12-04T02:39:10.250Z"
+    },
+    {
+      "id": "9a3400b3aa99",
+      "category": "release",
+      "tldr": "A tactical, deckbuilding take on the Thief stealth series is in development, made by some of the original creators.",
+      "why_it_matters": "A stealth fan could wishlist it, but the input gives no release date, platforms or price, so it is still unknown when it arrives.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Thief: Reign of Ash",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/strategy/thief-reign-of-ash-is-a-tactical-deckbuilding-spin-on-the-classic-stealth-series-from-some-of-its-original-creators/",
+        "published_at": "2026-12-03T21:33:53.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708820/3f4115d237b934c91a5f7cc0db1b974ab6d657cb/header.jpg?t=1796332544",
+        "steam_appid": 4708820,
+        "steam_url": "https://store.steampowered.com/app/4708820/"
+      },
+      "created_at": "2026-12-04T02:39:11.574Z"
+    },
+    {
+      "id": "cecbabe57eb6",
+      "category": "release",
+      "tldr": "Cassette Beasts 2002 has a launch date of March 4, 2027, on PlayStation 5, Xbox Series and Switch 2.",
+      "why_it_matters": "A creature collector RPG with a set date gives players a clear target to wishlist or plan around. Other platforms beyond the listed ones are not confirmed in this coverage.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Cassette Beasts 2002",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/cassette-beasts-2002-launches-march-4-2027",
+        "published_at": "2026-12-03T21:29:27.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3802140/e0be1cf638b8e24fcc65092980f1ff6ffca636fc/header.jpg?t=1795785320",
+        "steam_appid": 3802140,
+        "steam_url": "https://store.steampowered.com/app/3802140/"
+      },
+      "created_at": "2026-12-04T02:39:16.580Z"
+    },
+    {
+      "id": "a589838a9ca2",
+      "category": "release",
+      "tldr": "Street Witch, a boomer shooter with spellcasting and door-kicking, has been revealed in a PC Gamer feature.",
+      "why_it_matters": "It is a retro-styled shooter built around hunting goblins who kidnapped a cat, so shooter fans may want to wishlist it. Release details are not covered here.",
+      "relevance": 5,
+      "confidence": "low",
+      "game_name": "Street Witch",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones/",
+        "published_at": "2026-12-03T21:27:35.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406070/bd7c8df5de483631fff48139b1a2900476c92691/header.jpg?t=1792503191",
+        "steam_appid": 5406070,
+        "steam_url": "https://store.steampowered.com/app/5406070/"
+      },
+      "created_at": "2026-12-04T02:39:18.205Z"
     },
     {
       "id": "7c0d1b722dd7",
@@ -873,299 +1190,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-03T05:34:28.363Z"
-    },
-    {
-      "id": "eb9e29b9a357",
-      "category": "release",
-      "tldr": "Bungie has added safe pockets to Marathon's extraction mode, available only when playing as Rook.",
-      "why_it_matters": "Players who favour Rook get a safer way to keep loot in extraction, while other runners gain nothing from this change. Extraction remains the quickest route to wealth.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
-        "published_at": "2026-12-02T20:30:15.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-02T23:02:35.779Z"
-    },
-    {
-      "id": "e49c25b4d3fd",
-      "category": "release",
-      "tldr": "State of Decay 3 launches into Early Access on XBOX PC Game Preview on March 2, 2027.",
-      "why_it_matters": "A sandbox zombie survival game entering Early Access on PC gives players a chance to try it early. Worth wishlisting if you enjoy base-building survival games.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "State of Decay 3",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
-        "published_at": "2026-12-02T20:00:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/state-of-decay-3-launches-in-early-access-for-pc-on-march-2-2027"
-        },
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg?t=1796208335",
-        "steam_appid": 1340720,
-        "steam_url": "https://store.steampowered.com/app/1340720/"
-      },
-      "created_at": "2026-12-02T20:16:15.078Z"
-    },
-    {
-      "id": "29b9f6701086",
-      "category": "release",
-      "tldr": "EA will show the first gameplay trailer for Marvel's Iron Man tomorrow, four years after its initial reveal.",
-      "why_it_matters": "A shooter-leaning action fan can watch for real gameplay, not leaked footage, to judge whether it's worth a wishlist. Release details are not in this story.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Marvel's Iron Man",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
-        "published_at": "2026-12-02T19:09:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T20:16:18.870Z"
-    },
-    {
-      "id": "808751681e05",
-      "category": "release",
-      "tldr": "Absurd Ventures, founded by Dan Houser, has announced a second triple-A open-world game said to resemble GTA.",
-      "why_it_matters": "Houser's first project is still unreleased, so this second game is not yet dated. Wishlist only if you enjoy satirical open-world games; platforms and timing remain unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
-        "published_at": "2026-12-02T17:32:20.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-02T23:02:50.173Z"
-    },
-    {
-      "id": "50eeea28dc25",
-      "category": "release",
-      "tldr": "Thief: The Dark Project Remastered is out, with a new campaign called Tarnished Mirror.",
-      "why_it_matters": "Stealth fans and anyone who missed the original Thief may want to look into it. Platforms, price and release date are still unknown from this coverage.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief: The Dark Project Remastered",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
-        "published_at": "2026-12-02T17:27:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1794581617",
-        "steam_appid": 4200960,
-        "steam_url": "https://store.steampowered.com/app/4200960/"
-      },
-      "created_at": "2026-12-02T20:16:47.842Z"
-    },
-    {
-      "id": "26d82aa3a83d",
-      "category": "industry",
-      "tldr": "Take-Two has had 11 unofficial GTA 6 PC porting projects removed from GitHub through copyright takedown requests.",
-      "why_it_matters": "Players hoping for an early PC version should ignore unofficial builds, which target leaked console code. Nothing official about a Windows release is confirmed in this story.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries",
-        "published_at": "2026-12-02T17:21:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T20:16:51.277Z"
-    },
-    {
-      "id": "ad1fd81c9253",
-      "category": "release",
-      "tldr": "Call of Duty: Modern Warfare 4 adds a PvE option to DMZ, with fewer incentives than the PvP mode.",
-      "why_it_matters": "If you prefer shooting enemies to fighting other players, the PvE option is worth trying, but expect fewer rewards than PvP. Details beyond this are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Call of Duty: Modern Warfare 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
-        "published_at": "2026-12-02T16:38:23.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
-        "steam_appid": 4435490,
-        "steam_url": "https://store.steampowered.com/app/4435490/"
-      },
-      "created_at": "2026-12-02T17:17:05.861Z"
-    },
-    {
-      "id": "f26ade4af862",
-      "category": "hardware",
-      "tldr": "SteelSeries Sensei Pro is reviewed by PC Gamer, with the reviewer saying the brand is back.",
-      "why_it_matters": "A review of a mouse-related product for PC players, so it may help if you are shopping for gaming peripherals. The summary gives no further specifics on performance or price.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
-        "published_at": "2026-12-02T16:20:55.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T17:17:11.590Z"
-    },
-    {
-      "id": "9f7d545619de",
-      "category": "release",
-      "tldr": "Marvel's Iron Man has been officially announced for PS5, Xbox Series and PC.",
-      "why_it_matters": "Electronic Arts and Motive have confirmed the game, so it is now on the radar for action fans. Wishlist it, though release timing and full details are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Marvel's Iron Man",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
-        "published_at": "2026-12-02T16:10:12.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T17:17:13.389Z"
-    },
-    {
-      "id": "35461983e4dd",
-      "category": "release",
-      "tldr": "EA Sports UFC 6 gets a Pride FC Expansion on PS5 on December 11, adding 20 Pride fighters.",
-      "why_it_matters": "A roped ring replaces the Octagon, Pride's own rules apply, and a new Grand Prix tournament mode arrives. Fight fans with PS5 can wishlist it for launch day.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "EA Sports UFC 6",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
-        "published_at": "2026-12-02T16:00:23.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T17:17:17.069Z"
-    },
-    {
-      "id": "a7ba6f88bd19",
-      "category": "release",
-      "tldr": "Horses, a farmyard horror game once banned from Steam and Epic, gets an Anniversary Edition with behind-the-scenes material.",
-      "why_it_matters": "Horses is available again through GOG as an Anniversary Edition. Players interested in unusual horror can consider it, though no price or full contents are confirmed here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Horses",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
-        "published_at": "2026-12-02T15:58:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T17:17:22.430Z"
-    },
-    {
-      "id": "9f107fff37ad",
-      "category": "release",
-      "tldr": "State of Decay 3 has been given an early access release date, according to PC Gamer.",
-      "why_it_matters": "Early access makes it playable sooner, so zombie survival fans can plan to try it once the date arrives. The summary gives no platform or price details yet.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "State of Decay 3",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
-        "published_at": "2026-12-02T15:55:56.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1340720/45dc128cbf1d0498c8ca15663d60aafbf33690e6/header.jpg?t=1796208335",
-        "steam_appid": 1340720,
-        "steam_url": "https://store.steampowered.com/app/1340720/"
-      },
-      "created_at": "2026-12-02T17:17:24.237Z"
-    },
-    {
-      "id": "23c894d5ba1c",
-      "category": "hardware",
-      "tldr": "Valve's Steam Frame VR headset has received an OS update with 48 improvements.",
-      "why_it_matters": "Owners of the Steam Frame will get a range of refinements, but the summary gives no specifics, so the practical benefit for your games is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/vr-hardware/new-steam-frame-os-update-packs-in-48-improvements-as-valves-vr-headset-just-keep-getting-better-and-better/",
-        "published_at": "2026-12-02T15:37:09.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T20:16:56.219Z"
-    },
-    {
-      "id": "caed093141b2",
-      "category": "hardware",
-      "tldr": "Razer's Huntsman V3 HE TKL magnetic keyboard, with 8KHz polling, has been reviewed by PC Gamer.",
-      "why_it_matters": "The reviewer calls it as fast as keyboards get but says it feels somewhat hollow, so check the full review before buying. Ideal for players who prioritise input speed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-keyboards/razer-huntsman-v3-he-magnetic-8-khz-tenkeyless-review/",
-        "published_at": "2026-12-02T15:26:31.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-02T20:16:59.537Z"
-    },
-    {
-      "id": "cb97bb8f0a05",
-      "category": "release",
-      "tldr": "A reviewer says Monster Hunter Wilds on Switch 2 now feels far better after 30 hours of play.",
-      "why_it_matters": "Switch 2 owners who passed on Wilds at launch may want to revisit it, since the game has grown substantially. Performance is a mostly stable 30fps in quality mode.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Monster Hunter Wilds",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions",
-        "published_at": "2026-12-02T15:04:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1787549555",
-        "steam_appid": 2246340,
-        "steam_url": "https://store.steampowered.com/app/2246340/"
-      },
-      "created_at": "2026-12-02T20:17:01.354Z"
     }
   ]
 }
