@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-05T16:01:35.986Z",
+  "generated_at": "2026-12-05T19:14:31.881Z",
   "version": 1,
   "cards": [
+    {
+      "id": "232edf7ee946",
+      "category": "release",
+      "tldr": "Kitaria Fables 2 has a launch date of April 22, 2027.",
+      "why_it_matters": "Action RPG fans can mark the date on their calendar. Details on the rest of the game are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Kitaria Fables 2",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
+        "published_at": "2026-12-05T17:20:12.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471750/2be0cb250125ee594eb0cb2d4bd178ed19c3b5db/header.jpg?t=1796491647",
+        "steam_appid": 3471750,
+        "steam_url": "https://store.steampowered.com/app/3471750/"
+      },
+      "created_at": "2026-12-05T19:14:13.448Z"
+    },
+    {
+      "id": "e9a01c605cb8",
+      "category": "release",
+      "tldr": "Forager: Kingdoms, an incremental city builder, has been announced for PC.",
+      "why_it_matters": "Players who enjoy incremental and city-building games can add it to their wishlist. The release date and other details are still unknown from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Forager: Kingdoms",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc",
+        "published_at": "2026-12-05T17:10:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131420/00acf94c059eccc5945c28a10fb5c16d6012f01e/header.jpg?t=1796490662",
+        "steam_appid": 4131420,
+        "steam_url": "https://store.steampowered.com/app/4131420/"
+      },
+      "created_at": "2026-12-05T19:14:15.431Z"
+    },
     {
       "id": "c04938851572",
       "category": "industry",
@@ -1172,48 +1214,6 @@
         "steam_url": "https://store.steampowered.com/app/3802140/"
       },
       "created_at": "2026-12-04T02:39:16.580Z"
-    },
-    {
-      "id": "a589838a9ca2",
-      "category": "release",
-      "tldr": "Street Witch, a boomer shooter with spellcasting and door-kicking, has been revealed in a PC Gamer feature.",
-      "why_it_matters": "It is a retro-styled shooter built around hunting goblins who kidnapped a cat, so shooter fans may want to wishlist it. Release details are not covered here.",
-      "relevance": 5,
-      "confidence": "low",
-      "game_name": "Street Witch",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones/",
-        "published_at": "2026-12-03T21:27:35.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406070/bd7c8df5de483631fff48139b1a2900476c92691/header.jpg?t=1792503191",
-        "steam_appid": 5406070,
-        "steam_url": "https://store.steampowered.com/app/5406070/"
-      },
-      "created_at": "2026-12-04T02:39:18.205Z"
-    },
-    {
-      "id": "049cbb9bd826",
-      "category": "release",
-      "tldr": "Arcane Eats, a roguelike deckbuilder with a culinary theme, has a new trailer out.",
-      "why_it_matters": "Fans of roguelike deckbuilders may want to watch the trailer and wishlist it. Release date and platforms are not covered here, so those details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Arcane Eats",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist/",
-        "published_at": "2026-12-03T21:27:02.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640090/f937551b44ac1c5f957912ebfab421b3ab194ef3/header.jpg?t=1795629774",
-        "steam_appid": 2640090,
-        "steam_url": "https://store.steampowered.com/app/2640090/"
-      },
-      "created_at": "2026-12-04T04:35:50.111Z"
     }
   ]
 }
