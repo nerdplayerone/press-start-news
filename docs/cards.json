@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-05T13:25:57.713Z",
+  "generated_at": "2026-12-05T16:01:35.986Z",
   "version": 1,
   "cards": [
+    {
+      "id": "c04938851572",
+      "category": "industry",
+      "tldr": "Nightdive Studios wanted to add Thief's best mod to its remaster but was blocked by Silent Hill sound effects.",
+      "why_it_matters": "Players wanting that mod in the remaster should not expect it yet, as the sound-effect issue was not feasible. What replaces it is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Thief",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+        "published_at": "2026-12-05T13:53:04.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239160/header.jpg?t=1780670514",
+        "steam_appid": 239160,
+        "steam_url": "https://store.steampowered.com/app/239160/"
+      },
+      "created_at": "2026-12-05T16:01:30.230Z"
+    },
+    {
+      "id": "838004a4783d",
+      "category": "release",
+      "tldr": "Silver Palace version 1.0, titled Burned to Cinders, has received its official launch trailer and new details.",
+      "why_it_matters": "The summary is cut short, so the platforms and release date are still unknown. Keep an eye out for the full details before deciding whether to wishlist it.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Silver Palace",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
+        "published_at": "2026-12-05T12:45:31.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-05T16:01:31.791Z"
+    },
     {
       "id": "6c06fb275c6b",
       "category": "industry",
@@ -1176,48 +1214,6 @@
         "steam_url": "https://store.steampowered.com/app/2640090/"
       },
       "created_at": "2026-12-04T04:35:50.111Z"
-    },
-    {
-      "id": "3253e5febc7f",
-      "category": "release",
-      "tldr": "Sword & Banner, an upcoming RTS, has a playable demo available now.",
-      "why_it_matters": "Fans of Mount & Blade may enjoy this large-scale battle game; a demo lets you try it before buying. Release details are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Sword & Banner",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now/",
-        "published_at": "2026-12-03T21:25:59.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574370/8c41d46c73da72c34efcdee42e3acefcbba5f326/header.jpg?t=1796333250",
-        "steam_appid": 4574370,
-        "steam_url": "https://store.steampowered.com/app/4574370/"
-      },
-      "created_at": "2026-12-04T04:35:51.027Z"
-    },
-    {
-      "id": "f423d72fde2e",
-      "category": "release",
-      "tldr": "Acornia: Mirror Worlds, a baking sim dungeon crawler from the Tinykin creators, lets players fight with pastries.",
-      "why_it_matters": "It blends shop management with combat, so fans of action indies may find it worth a wishlist. Platforms, release date and price are not yet announced.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Acornia: Mirror Worlds",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/",
-        "published_at": "2026-12-03T21:23:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3415640/bd8d7b25ba8133f36900936985c21336d9bfa0f5/header.jpg?t=1796333071",
-        "steam_appid": 3415640,
-        "steam_url": "https://store.steampowered.com/app/3415640/"
-      },
-      "created_at": "2026-12-04T04:35:53.410Z"
     }
   ]
 }
