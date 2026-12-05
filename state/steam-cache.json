@@ -1908,5 +1908,14 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/f54c350bbd38a844d695aba4784cd91c319a4bb8/header.jpg?t=1796417720",
       "url": "https://store.steampowered.com/app/4980620/"
     }
+  },
+  "survival machine": {
+    "at": "2026-12-05T01:46:45.076Z",
+    "match": {
+      "appid": 1601330,
+      "name": "Survival Machine",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601330/d229c7b27e125aa695caa3126440601d53255977/header.jpg?t=1791289141",
+      "url": "https://store.steampowered.com/app/1601330/"
+    }
   }
 }

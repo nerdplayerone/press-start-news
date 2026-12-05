@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-04T22:08:15.598Z",
+  "generated_at": "2026-12-05T01:46:45.090Z",
   "version": 1,
   "cards": [
+    {
+      "id": "3e85a8ef6e0d",
+      "category": "release",
+      "tldr": "Survival Machine, an indie game from Grape Pickers, is arriving on Xbox, with a developer blog about its design.",
+      "why_it_matters": "Players who enjoy co-op survival can add it to their wishlist. Details on release date and price are not in this announcement, so check back before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Survival Machine",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
+        "published_at": "2026-12-04T23:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601330/d229c7b27e125aa695caa3126440601d53255977/header.jpg?t=1791289141",
+        "steam_appid": 1601330,
+        "steam_url": "https://store.steampowered.com/app/1601330/"
+      },
+      "created_at": "2026-12-05T01:46:40.324Z"
+    },
     {
       "id": "c8ef86c860cb",
       "category": "release",
@@ -1201,27 +1222,6 @@
         "steam_url": "https://store.steampowered.com/app/3847920/"
       },
       "created_at": "2026-12-04T04:35:57.615Z"
-    },
-    {
-      "id": "00c9b8fba65d",
-      "category": "release",
-      "tldr": "Thief: The Dark Project Remastered arrives on Steam with a new campaign and Garrett's original voice actor.",
-      "why_it_matters": "Fans of stealth and immersive sims can now look at a remastered classic, with four new missions and a visual refresh. Check the Steam page for the details.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Thief: The Dark Project Remastered",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor/",
-        "published_at": "2026-12-03T21:20:57.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1794581617",
-        "steam_appid": 4200960,
-        "steam_url": "https://store.steampowered.com/app/4200960/"
-      },
-      "created_at": "2026-12-04T04:35:58.516Z"
     }
   ]
 }
