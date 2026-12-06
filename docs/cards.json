@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-06T19:13:50.773Z",
+  "generated_at": "2026-12-06T22:03:39.341Z",
   "version": 1,
   "cards": [
+    {
+      "id": "1c4d1b71c780",
+      "category": "release",
+      "tldr": "Who's Aller is a Y2K-styled, furry-themed creature collector that reworks turn-based combat in a tactical way.",
+      "why_it_matters": "If you like Pokemon-style collecting but want tactical fights, this one is worth a wishlist. Release details are still unknown from this story.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Who's Aller",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+        "published_at": "2026-12-06T21:27:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615070/13764e6d4b91690fe50dbeb84a0f948d7720eb7a/header.jpg?t=1796439622",
+        "steam_appid": 5615070,
+        "steam_url": "https://store.steampowered.com/app/5615070/"
+      },
+      "created_at": "2026-12-06T22:03:31.687Z"
+    },
     {
       "id": "d0b1015890a1",
       "category": "release",
@@ -1167,32 +1188,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-04T02:39:02.172Z"
-    },
-    {
-      "id": "c400ac14a9ba",
-      "category": "release",
-      "tldr": "Wardens of Avalon, a top-down action RPG, has a launch date of February 9, 2027.",
-      "why_it_matters": "Players who enjoy action RPGs can add it to their wishlist. It supports solo play or up to four players, so co-op fans have a reason to watch for it.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Wardens of Avalon",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/wardens-of-avalon-launches-february-9-2027",
-        "published_at": "2026-12-03T21:40:04.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/classless-progression-lets-you-freely-mix-melee-and-magic-in-this-flashy-arthurian-action-rpg/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/5b1a7f8eceba825f0344a5e1a016f5c00475cc20/header.jpg?t=1796334067",
-        "steam_appid": 2409660,
-        "steam_url": "https://store.steampowered.com/app/2409660/"
-      },
-      "created_at": "2026-12-04T02:39:05.408Z"
     }
   ]
 }
