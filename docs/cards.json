@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-06T16:01:56.585Z",
+  "generated_at": "2026-12-06T19:13:50.773Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d0b1015890a1",
+      "category": "release",
+      "tldr": "Forager: Kingdoms, an incremental city-building spinoff of the survival idle game Forager, has been announced.",
+      "why_it_matters": "It moves the series into a god-like, city-building view with resource stockpiling. Fans of idle games may want to watch for release details, which are not yet confirmed here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Forager: Kingdoms",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+        "published_at": "2026-12-06T18:10:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131420/00acf94c059eccc5945c28a10fb5c16d6012f01e/header.jpg?t=1796490662",
+        "steam_appid": 4131420,
+        "steam_url": "https://store.steampowered.com/app/4131420/"
+      },
+      "created_at": "2026-12-06T19:13:41.050Z"
+    },
+    {
+      "id": "c1cd56e33a7d",
+      "category": "release",
+      "tldr": "Subnautica 2's latest early access update adds a new chapter that PC Gamer calls the game's scariest so far.",
+      "why_it_matters": "Fans of survival and horror in Subnautica 2 have a new chapter to play. Details beyond the scare factor are still unknown from this summary alone.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Subnautica 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+        "published_at": "2026-12-06T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
+        "steam_appid": 1962700,
+        "steam_url": "https://store.steampowered.com/app/1962700/"
+      },
+      "created_at": "2026-12-06T19:13:47.602Z"
+    },
+    {
+      "id": "70e1846afb48",
+      "category": "industry",
+      "tldr": "Nightdive says its System Shock 2 work helped it make the Thief: The Dark Project remaster faster.",
+      "why_it_matters": "Players wanting a remaster of the stealth classic can take this as a sign the team applied lessons from earlier work, though no release details are given yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Thief: The Dark Project",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+        "published_at": "2026-12-06T15:04:07.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-06T19:13:49.146Z"
+    },
     {
       "id": "e832da779592",
       "category": "release",
@@ -1134,69 +1193,6 @@
         "steam_url": "https://store.steampowered.com/app/2409660/"
       },
       "created_at": "2026-12-04T02:39:05.408Z"
-    },
-    {
-      "id": "2eec6b8bfdc8",
-      "category": "release",
-      "tldr": "Hunger, a Napoleonic extraction RPG against undead monsters, is now out in early access.",
-      "why_it_matters": "Fans of extraction shooters may want to try it, since it mixes musket and saber combat with build-crafting. Its early access status means content and balance could still change.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Hunger",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/",
-        "published_at": "2026-12-03T21:36:11.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-        "steam_appid": 1752080,
-        "steam_url": "https://store.steampowered.com/app/1752080/"
-      },
-      "created_at": "2026-12-04T02:39:06.569Z"
-    },
-    {
-      "id": "ed6bc7038c14",
-      "category": "release",
-      "tldr": "Thief: Reign of Ash, a roguelike deckbuilder, has been announced for PC by publisher Big Fan Games.",
-      "why_it_matters": "A PC player who enjoys stealth and deckbuilding should wishlist it. Release date and price are still unknown, so wait for more details before buying.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief: Reign of Ash",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/roguelike-deckbuilder-thief-reign-of-ash-announced-for-pc",
-        "published_at": "2026-12-03T21:35:24.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708820/3f4115d237b934c91a5f7cc0db1b974ab6d657cb/header.jpg?t=1796332544",
-        "steam_appid": 4708820,
-        "steam_url": "https://store.steampowered.com/app/4708820/"
-      },
-      "created_at": "2026-12-04T02:39:09.060Z"
-    },
-    {
-      "id": "1cd283c0342b",
-      "category": "release",
-      "tldr": "Elta: Defy all Gods is a Banjo-Kazooie-style action game with uppercuts, and its demo is now playable.",
-      "why_it_matters": "Players who like punchy combat and Metroidvania exploration can try the demo now to decide whether to wishlist the full game.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Elta: Defy all Gods",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/elta-defy-all-gods-is-like-banjo-kazooie-with-uppercuts-and-you-can-try-the-demo-right-now/",
-        "published_at": "2026-12-03T21:34:58.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/b6b5c2d1f413b7b1d300d652ca9ff5679d47249f/header_alt_assets_0.jpg?t=1794230229",
-        "steam_appid": 2659410,
-        "steam_url": "https://store.steampowered.com/app/2659410/"
-      },
-      "created_at": "2026-12-04T02:39:10.250Z"
     }
   ]
 }
