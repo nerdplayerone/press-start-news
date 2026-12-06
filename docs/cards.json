@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-06T13:19:46.791Z",
+  "generated_at": "2026-12-06T16:01:56.585Z",
   "version": 1,
   "cards": [
+    {
+      "id": "e832da779592",
+      "category": "release",
+      "tldr": "Nexon and IO DIVISION released a 20-minute Fareidolia gameplay demo with developer commentary at AGF 2026.",
+      "why_it_matters": "A long look at the actual gameplay is useful for judging whether Fareidolia is worth wishlisting. Release date and platforms are not covered in this update.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Fareidolia",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay",
+        "published_at": "2026-12-06T10:15:14.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-06T16:01:53.980Z"
+    },
     {
       "id": "c31f9957d583",
       "category": "industry",
@@ -1180,27 +1197,6 @@
         "steam_url": "https://store.steampowered.com/app/2659410/"
       },
       "created_at": "2026-12-04T02:39:10.250Z"
-    },
-    {
-      "id": "9a3400b3aa99",
-      "category": "release",
-      "tldr": "A tactical, deckbuilding take on the Thief stealth series is in development, made by some of the original creators.",
-      "why_it_matters": "A stealth fan could wishlist it, but the input gives no release date, platforms or price, so it is still unknown when it arrives.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief: Reign of Ash",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/strategy/thief-reign-of-ash-is-a-tactical-deckbuilding-spin-on-the-classic-stealth-series-from-some-of-its-original-creators/",
-        "published_at": "2026-12-03T21:33:53.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4708820/3f4115d237b934c91a5f7cc0db1b974ab6d657cb/header.jpg?t=1796332544",
-        "steam_appid": 4708820,
-        "steam_url": "https://store.steampowered.com/app/4708820/"
-      },
-      "created_at": "2026-12-04T02:39:11.574Z"
     }
   ]
 }
