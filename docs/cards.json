@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-07T13:41:54.349Z",
+  "generated_at": "2026-12-07T16:25:55.255Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d9039bc7cf6f",
+      "category": "release",
+      "tldr": "Hell Let Loose: Vietnam is getting a 2.0 update adding new guns, a new map and new weather.",
+      "why_it_matters": "Players who enjoy large-scale tactical shooters can expect a tougher experience, with the new weather adding difficulty. Details on release timing are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Hell Let Loose: Vietnam",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+        "published_at": "2026-12-07T16:08:29.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/eb1ac3445b65758453e2ad7fddb1c0853a7a0b84/header_alt_assets_0.jpg?t=1796644800",
+        "steam_appid": 3079210,
+        "steam_url": "https://store.steampowered.com/app/3079210/"
+      },
+      "created_at": "2026-12-07T16:25:39.374Z"
+    },
     {
       "id": "fc1835c25d3b",
       "category": "release",
@@ -1156,27 +1177,6 @@
         "steam_url": "https://store.steampowered.com/app/5041170/"
       },
       "created_at": "2026-12-03T22:56:07.067Z"
-    },
-    {
-      "id": "5150fa811730",
-      "category": "release",
-      "tldr": "Breathless, a first-person narrative horror thriller, has been announced for PS5, Xbox Series and PC.",
-      "why_it_matters": "Horror fans on PlayStation, Xbox or PC can add it to their wishlist. Release timing is not covered in this announcement, so check back for a date.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Breathless",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/first-person-narrative-horror-thriller-breathless-announced-for-ps5-xbox-series-and-pc",
-        "published_at": "2026-12-03T21:59:57.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685410/90f71b4297564de17eb2e7479a0a3f29dd9ba3fb/header.jpg?t=1796329344",
-        "steam_appid": 5685410,
-        "steam_url": "https://store.steampowered.com/app/5685410/"
-      },
-      "created_at": "2026-12-03T22:56:11.473Z"
     }
   ]
 }
