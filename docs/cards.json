@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-07T07:56:19.487Z",
+  "generated_at": "2026-12-07T10:38:42.560Z",
   "version": 1,
   "cards": [
+    {
+      "id": "eede59ce6a8d",
+      "category": "release",
+      "tldr": "Star Wars Galactic Racer receives a free Speed Legends update with new racers, scenarios and private multiplayer lobbies.",
+      "why_it_matters": "Players get two new podracers, more racing scenarios and private lobbies at no cost. Paid DLC ships inspired by Solo and The Mandalorian are also available.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars: Galactic Racer",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
+        "published_at": "2026-12-07T10:27:36.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1791388584",
+        "steam_appid": 4078430,
+        "steam_url": "https://store.steampowered.com/app/4078430/"
+      },
+      "created_at": "2026-12-07T10:38:33.920Z"
+    },
     {
       "id": "1f2be7fdf6ee",
       "category": "release",
@@ -1167,27 +1193,6 @@
         "steam_url": "https://store.steampowered.com/app/3530640/"
       },
       "created_at": "2026-12-04T02:38:57.335Z"
-    },
-    {
-      "id": "33fce2b6c47b",
-      "category": "release",
-      "tldr": "Echoranch is a survival game where players reclaim Earth's surface from hostile robots by growing giant pumpkins.",
-      "why_it_matters": "A survival-farming shooter hybrid with an Arc Raiders feel may suit shooter fans. Release details are still unknown, so it's one to watch rather than buy yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Echoranch",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/survival-crafting/echoranch-dares-to-ask-the-question-what-if-arc-raiders-was-a-survival-game-that-let-you-grow-massive-pumpkins/",
-        "published_at": "2026-12-03T21:41:39.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5005080/835cac48b9786a48ed6b93b3483c53d752e18e78/header.jpg?t=1796341955",
-        "steam_appid": 5005080,
-        "steam_url": "https://store.steampowered.com/app/5005080/"
-      },
-      "created_at": "2026-12-04T02:39:00.908Z"
     }
   ]
 }
