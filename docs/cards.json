@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-06T22:03:39.341Z",
+  "generated_at": "2026-12-07T01:38:37.842Z",
   "version": 1,
   "cards": [
+    {
+      "id": "1f2be7fdf6ee",
+      "category": "release",
+      "tldr": "Skarven, a Half-Life inspired FPS set in an alternate Danish past, has been shown with plant beasts and folklore.",
+      "why_it_matters": "A linear, curated shooter with retro-futurist folklore is worth adding to your wishlist. No release date or platforms are mentioned yet, so the launch details are still unknown.",
+      "relevance": 5,
+      "confidence": "high",
+      "game_name": "Skarven",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
+        "published_at": "2026-12-06T22:58:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T01:38:32.286Z"
+    },
     {
       "id": "1c4d1b71c780",
       "category": "release",
@@ -1171,23 +1188,6 @@
         "steam_url": "https://store.steampowered.com/app/5005080/"
       },
       "created_at": "2026-12-04T02:39:00.908Z"
-    },
-    {
-      "id": "4f2980378ec2",
-      "category": "release",
-      "tldr": "A new trailer shows Warhammer stealth game Deathmaster, letting players control swarms of Skaven rats.",
-      "why_it_matters": "Deathmaster is a stealth action game drawing comparisons to Mark of the Ninja. Still unknown: release date, platforms and price, so wishlist it for now.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Deathmaster",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats/",
-        "published_at": "2026-12-03T21:40:37.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T02:39:02.172Z"
     }
   ]
 }
