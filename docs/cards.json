@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-07T19:44:23.266Z",
+  "generated_at": "2026-12-07T22:21:07.176Z",
   "version": 1,
   "cards": [
+    {
+      "id": "90abe109c55f",
+      "category": "release",
+      "tldr": "Overwatch confirms a Fallout crossover arriving during its Season 6: Chasing Shadows, alongside a new robot detective hero.",
+      "why_it_matters": "A shooter fan may want to try the new season for the crossover and hero. Details like dates and what the crossover includes are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Overwatch",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+        "published_at": "2026-12-07T20:18:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
+        "steam_appid": 2357570,
+        "steam_url": "https://store.steampowered.com/app/2357570/"
+      },
+      "created_at": "2026-12-07T22:21:01.214Z"
+    },
     {
       "id": "d74ae2a04c56",
       "category": "hardware",
@@ -52,6 +73,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-07T19:43:53.792Z"
+    },
+    {
+      "id": "2ac538ac6958",
+      "category": "hardware",
+      "tldr": "Analogue is rereleasing its DAC on December 9th for $90, adding Game Boy output via a firmware update.",
+      "why_it_matters": "Retro fans wanting Game Boy and similar handheld games on a CRT now have a rereleased option, though it needs the Analogue Pocket Dock sold separately.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+        "published_at": "2026-12-07T18:27:31.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T22:21:03.216Z"
     },
     {
       "id": "b9f9df2d0a2d",
@@ -1127,44 +1165,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-04T02:38:41.960Z"
-    },
-    {
-      "id": "61c3ad9b0f24",
-      "category": "release",
-      "tldr": "North Shore, an atmospheric ice skating adventure set in rural Canada, was shown at Devolver Direct.",
-      "why_it_matters": "Players who like atmospheric, momentum-based adventures can add it to their wishlist. Release date and platforms are still unknown from this story.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "North Shore",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
-        "published_at": "2026-12-03T23:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810210/d8619350b8b469496e839bd8f5801a5b95b7ab7f/header.jpg?t=1796337334",
-        "steam_appid": 3810210,
-        "steam_url": "https://store.steampowered.com/app/3810210/"
-      },
-      "created_at": "2026-12-04T02:38:44.196Z"
-    },
-    {
-      "id": "67064aa8a059",
-      "category": "release",
-      "tldr": "Larian has teased multiplayer world-changing features for its upcoming Divinity game, which has not yet been shown in gameplay.",
-      "why_it_matters": "Players can expect shared-world changes that affect friends' games, but no release details or gameplay footage have been confirmed yet, so it is one to watch rather than act on.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Divinity",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
-        "published_at": "2026-12-03T22:53:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T13:39:15.909Z"
     }
   ]
 }
