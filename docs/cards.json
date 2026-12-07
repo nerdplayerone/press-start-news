@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-07T10:38:42.560Z",
+  "generated_at": "2026-12-07T13:41:54.349Z",
   "version": 1,
   "cards": [
+    {
+      "id": "fc1835c25d3b",
+      "category": "release",
+      "tldr": "Duskfade's free DLC Coliseum is now out on PC, with console release still to come.",
+      "why_it_matters": "If you play Duskfade on PC, you can grab the Coliseum DLC for free now. Console players should watch for the release date, which is not yet confirmed.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Duskfade",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles",
+        "published_at": "2026-12-07T12:15:14.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542020/7da9863bfbf566e67efb427d70eeaaf3ee6f384c/header.jpg?t=1796646442",
+        "steam_appid": 2542020,
+        "steam_url": "https://store.steampowered.com/app/2542020/"
+      },
+      "created_at": "2026-12-07T13:41:27.067Z"
+    },
+    {
+      "id": "069108f03c8c",
+      "category": "industry",
+      "tldr": "A former producer says many Doom developers did not fully know the trilogy's complex lore.",
+      "why_it_matters": "Players wanting the story behind the modern Doom games can expect it to be intricate, though details beyond this remark are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Doom",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/the-modern-doom-trilogys-lore-is-so-complex-that-many-of-its-developers-didt-even-know-it-former-producer-says/",
+        "published_at": "2026-12-07T12:11:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg?t=1750784856",
+        "steam_appid": 379720,
+        "steam_url": "https://store.steampowered.com/app/379720/"
+      },
+      "created_at": "2026-12-07T13:41:27.954Z"
+    },
+    {
+      "id": "f7e9c24174d7",
+      "category": "hardware",
+      "tldr": "Sony's official store lists new PlayStation 5 consoles as currently unavailable, with refurbished units taking pre-orders instead.",
+      "why_it_matters": "If you want a new PS5, expect no stock from Sony's own store right now. Refurbished units are the only option listed there, so check retailers before buying.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+        "published_at": "2026-12-07T11:38:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T13:41:33.985Z"
+    },
+    {
+      "id": "f8379d7aed8f",
+      "category": "industry",
+      "tldr": "Bethesda reportedly flew a terminally ill Elder Scrolls fan to its studio to play an in-development Elder Scrolls 6.",
+      "why_it_matters": "The story is about a fan experience rather than a release, so nothing changes for buyers yet. The game's release timing and platforms remain unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Elder Scrolls 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+        "published_at": "2026-12-07T11:24:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T13:41:35.036Z"
+    },
+    {
+      "id": "30bbaf228ea8",
+      "category": "industry",
+      "tldr": "NetherRealm boss Ed Boon confirms the next Mortal Kombat game will not be another reboot.",
+      "why_it_matters": "Fighting fans wanting a fresh start should not expect one from the next entry. Details about what it will be are still unknown, so wait for an official reveal.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+        "published_at": "2026-12-07T11:23:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T13:41:37.081Z"
+    },
+    {
+      "id": "26aad57ac5d8",
+      "category": "release",
+      "tldr": "Nintendo has dated Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass for 16th December.",
+      "why_it_matters": "Players who own the Expansion Pass get more content next week, plus a free 1.2.0 update that adds a classic series character to play as.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Fire Emblem: Fortune's Weave",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
+        "published_at": "2026-12-07T11:22:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T13:41:37.938Z"
+    },
     {
       "id": "eede59ce6a8d",
       "category": "release",
@@ -1067,132 +1177,6 @@
         "steam_url": "https://store.steampowered.com/app/5685410/"
       },
       "created_at": "2026-12-03T22:56:11.473Z"
-    },
-    {
-      "id": "37e07e55a756",
-      "category": "release",
-      "tldr": "Breathless is a new horror game set in a sunken wreck filled with surreal visions.",
-      "why_it_matters": "A horror title with an unusual underwater setting, though the input gives no release date or platforms, so the details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Breathless",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/horror/survive-a-sunken-wreck-full-of-surreal-visions-in-unique-new-horror-game-breathless/",
-        "published_at": "2026-12-03T21:57:46.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685410/90f71b4297564de17eb2e7479a0a3f29dd9ba3fb/header.jpg?t=1796329344",
-        "steam_appid": 5685410,
-        "steam_url": "https://store.steampowered.com/app/5685410/"
-      },
-      "created_at": "2026-12-03T22:56:13.750Z"
-    },
-    {
-      "id": "29c4cd8ca5fc",
-      "category": "release",
-      "tldr": "Maximum Thunderness, a side-scrolling roguelike co-op action game, has a launch date of January 12, 2027 on PC via Steam.",
-      "why_it_matters": "A dated PC release for a co-op action roguelike gives action fans a clear target to add to their wishlist. Check the full launch details before committing.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Maximum Thunderness",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027",
-        "published_at": "2026-12-03T21:51:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037170/f884a27039dd9ccb08a6762d01df772054e84069/header.jpg?t=1796335038",
-        "steam_appid": 1037170,
-        "steam_url": "https://store.steampowered.com/app/1037170/"
-      },
-      "created_at": "2026-12-03T22:56:17.899Z"
-    },
-    {
-      "id": "574a66965466",
-      "category": "release",
-      "tldr": "Roguelike shoot 'em up Maximum Thunderness launches in January, with players controlling one of three heroes against an alien threat.",
-      "why_it_matters": "A shooter fan should note the January date and wishlist it. The summary says little beyond the three heroes and alien menace, so gameplay depth and platforms remain unclear.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Maximum Thunderness",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
-        "published_at": "2026-12-03T21:49:59.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1037170/f884a27039dd9ccb08a6762d01df772054e84069/header.jpg?t=1796335038",
-        "steam_appid": 1037170,
-        "steam_url": "https://store.steampowered.com/app/1037170/"
-      },
-      "created_at": "2026-12-04T02:38:50.149Z"
-    },
-    {
-      "id": "40b9f743a831",
-      "category": "release",
-      "tldr": "Trollheim: Gnomes, a PvE survival game about tiny gnomes, launches in early access on December 7.",
-      "why_it_matters": "Fans of Valheim-style survival may want to try it, and it is free to play during early access. Its full scope and final features are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Trollheim: Gnomes",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
-        "published_at": "2026-12-03T21:47:51.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b2d1931789c4fed61af14e376a6d7204248d01d6/header.jpg?t=1796336842",
-        "steam_appid": 4139890,
-        "steam_url": "https://store.steampowered.com/app/4139890/"
-      },
-      "created_at": "2026-12-04T04:35:47.514Z"
-    },
-    {
-      "id": "754f7fce19fc",
-      "category": "release",
-      "tldr": "The Steam Guardian, from Ratbit Games, has you upgrade an armoured train to fight off bat monsters.",
-      "why_it_matters": "A shooter with a drilling and upgrade loop, turning a locomotive into mobile artillery. Worth wishlisting for fans of Ratbit's The Ember Guardian. Release details are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Steam Guardian",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/strategy/drill-for-resources-to-upgrade-your-armoured-train-and-fend-off-the-apocalypse-in-the-steam-guardian/",
-        "published_at": "2026-12-03T21:44:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5010040/e8c89bb3b523d71842a92d8708d6615a98422062/header.jpg?t=1796324257",
-        "steam_appid": 5010040,
-        "steam_url": "https://store.steampowered.com/app/5010040/"
-      },
-      "created_at": "2026-12-04T02:38:54.773Z"
-    },
-    {
-      "id": "88ce33c39455",
-      "category": "release",
-      "tldr": "Pecking Order, an asymmetric multiplayer game where worms and birds battle, has a free demo available now.",
-      "why_it_matters": "Worms can be captured and turned into birds, so teams swap sides mid-match. Try the free demo to see if its chaotic team play suits you.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Pecking Order",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain/",
-        "published_at": "2026-12-03T21:43:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530640/5130595a0355f4dbe247617244e6bca0e46a1d72/header.jpg?t=1796334388",
-        "steam_appid": 3530640,
-        "steam_url": "https://store.steampowered.com/app/3530640/"
-      },
-      "created_at": "2026-12-04T02:38:57.335Z"
     }
   ]
 }
