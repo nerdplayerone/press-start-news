@@ -1,7 +1,118 @@
 {
-  "generated_at": "2026-12-07T16:25:55.255Z",
+  "generated_at": "2026-12-07T19:44:23.266Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d74ae2a04c56",
+      "category": "hardware",
+      "tldr": "The digital PS5 briefly returned to stock at Sony's PS Direct site at $599.99, then sold out again.",
+      "why_it_matters": "Supply is tight because of GTA VI demand, and retailers are charging above MSRP. Wait for a stock drop at the official price rather than paying a markup.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+        "published_at": "2026-12-07T19:04:46.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T19:43:48.482Z"
+    },
+    {
+      "id": "3d8624b8cea4",
+      "category": "release",
+      "tldr": "Thief: The Tarnished Mirror's developers considered a more old-school approach before choosing to showcase the remaster's capabilities.",
+      "why_it_matters": "Players who love stealth and immersive level design can expect a Thief project aiming to recapture the awe and discovery of the originals. Specific release details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Thief: The Tarnished Mirror",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
+        "published_at": "2026-12-07T19:01:15.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T19:43:49.950Z"
+    },
+    {
+      "id": "890c2123cf62",
+      "category": "hardware",
+      "tldr": "An opinion-style feature looks at why PC hardware makers keep adding extra accessories to their products.",
+      "why_it_matters": "Mostly a commentary piece, not news about a specific product. Players wanting cheaper, simpler peripherals may find the argument useful when choosing gear.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
+        "published_at": "2026-12-07T18:30:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T19:43:53.792Z"
+    },
+    {
+      "id": "b9f9df2d0a2d",
+      "category": "release",
+      "tldr": "Report: EA's Steam page says generative AI may have been used in Marvel's Iron Man, without confirming it.",
+      "why_it_matters": "The vague wording leaves players unsure whether AI content is present. Wishlisters who avoid generative AI may want to check for an EA clarification before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Marvel's Iron Man",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+        "published_at": "2026-12-07T17:57:40.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-07T19:44:04.994Z"
+    },
+    {
+      "id": "239df89b32b6",
+      "category": "release",
+      "tldr": "Valor Mortis gets a New Game+ update launching December 10.",
+      "why_it_matters": "Players who finished the game can start a new run with carried-over progress. Only the title and date are confirmed here, so details of the update remain unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Valor Mortis",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10",
+        "published_at": "2026-12-07T17:44:07.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828710/e729c7f909db5c52ea780923d9b258517162866a/header.jpg?t=1793135279",
+        "steam_appid": 2828710,
+        "steam_url": "https://store.steampowered.com/app/2828710/"
+      },
+      "created_at": "2026-12-07T19:44:06.818Z"
+    },
+    {
+      "id": "20fae3b27d7f",
+      "category": "hardware",
+      "tldr": "Intel confirms another issue affecting its 13th and 14th Gen CPUs, though it is not chip-killing this time.",
+      "why_it_matters": "The problem is tied to Hyper-Threading and no fix is available yet, so affected owners should watch for an update before relying on these chips for demanding work.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+        "published_at": "2026-12-07T17:16:56.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-07T19:44:12.641Z"
+    },
     {
       "id": "d9039bc7cf6f",
       "category": "release",
@@ -1054,129 +1165,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-04T13:39:15.909Z"
-    },
-    {
-      "id": "42505e68b5b9",
-      "category": "release",
-      "tldr": "Devolver Digital will publish INARI: The Seven Daughters, a steampunk kunai action platformer from 1HP STUDIO.",
-      "why_it_matters": "Action platformer fans should note the publisher and developer, though the release window is cut off in the available text, so timing is still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "INARI: The Seven Daughters",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/steampunk-kunai-action-platformer-inari-the-seven-daughters-to-be-published-by-devolver-digital",
-        "published_at": "2026-12-03T22:33:34.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910680/12a648597ce0949dde1435c5011c307ae7acb6f6/header.jpg?t=1796337215",
-        "steam_appid": 3910680,
-        "steam_url": "https://store.steampowered.com/app/3910680/"
-      },
-      "created_at": "2026-12-03T22:55:44.434Z"
-    },
-    {
-      "id": "5d86b83f6f4e",
-      "category": "release",
-      "tldr": "Devolver Digital will publish Huedini, a rhythmic colour-matching roguelite from developer JuiceGoose Games.",
-      "why_it_matters": "A confirmed publisher for an indie roguelite, though the platforms and launch date are cut off in the source, so wishlist it and watch for those details.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Huedini",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/rhythmic-color-matching-roguelite-game-huedini-to-be-published-by-devolver-digital",
-        "published_at": "2026-12-03T22:30:26.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746120/abc068f83ab1a2c9666bd5fd367b684444b0deeb/header.jpg?t=1796336919",
-        "steam_appid": 2746120,
-        "steam_url": "https://store.steampowered.com/app/2746120/"
-      },
-      "created_at": "2026-12-03T22:55:47.304Z"
-    },
-    {
-      "id": "ea0f336f3831",
-      "category": "release",
-      "tldr": "Devolver Digital will publish Basalt: The Cursed Vein, a cozy Soulslike developed by Apomo.",
-      "why_it_matters": "A Studio Ghibli-inspired monster-hunting Soulslike from a known publisher, worth adding to a wishlist. Release date and platforms are not yet confirmed in this story.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Basalt: The Cursed Vein",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/studio-ghibli-inspired-monster-hunting-cozy-soulslike-game-apomo-district-to-be-published-by-devolver-digital",
-        "published_at": "2026-12-03T22:23:55.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3930130/205539db5ecebece41dee09cc3c04e27072cb5fa/header.jpg?t=1796336408",
-        "steam_appid": 3930130,
-        "steam_url": "https://store.steampowered.com/app/3930130/"
-      },
-      "created_at": "2026-12-03T22:55:49.736Z"
-    },
-    {
-      "id": "9eb4d3ddef14",
-      "category": "industry",
-      "tldr": "Larian's design lead says elemental interactions are returning to Divinity's combat.",
-      "why_it_matters": "Players who enjoyed the elemental systems of Original Sin may want to watch for more detail. Specifics on how the system works in the next Divinity are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Divinity",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
-        "published_at": "2026-12-03T22:11:17.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T22:55:55.676Z"
-    },
-    {
-      "id": "d8ba84a35baa",
-      "category": "release",
-      "tldr": "Divinity's story will draw on dark fantasy and take big influence from folk horror films.",
-      "why_it_matters": "Fans of atmospheric, eerie storytelling should keep an eye on it. Release date, platforms and gameplay details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Divinity",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/",
-        "published_at": "2026-12-03T22:08:44.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-03T22:55:58.728Z"
-    },
-    {
-      "id": "3b4c97041c1b",
-      "category": "release",
-      "tldr": "Roadwarden developer Moral Anxiety has announced Roadless, a spiritual sequel to the retro RPG.",
-      "why_it_matters": "Roadless is a sequel in spirit rather than a direct follow-up. Release details are not yet announced, so players who enjoyed Roadwarden can wishlist it and watch for a date.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Roadless",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
-        "published_at": "2026-12-03T22:00:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041170/6a11b1226669ba03e7be812d01021a17be28c8be/header.jpg?t=1796333449",
-        "steam_appid": 5041170,
-        "steam_url": "https://store.steampowered.com/app/5041170/"
-      },
-      "created_at": "2026-12-03T22:56:07.067Z"
     }
   ]
 }
