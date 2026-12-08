@@ -1,7 +1,202 @@
 {
-  "generated_at": "2026-12-08T19:22:28.957Z",
+  "generated_at": "2026-12-08T22:13:28.323Z",
   "version": 1,
   "cards": [
+    {
+      "id": "4defdf2f5086",
+      "category": "release",
+      "tldr": "Path of Exile 2 is set to leave early access later this week with its 1.0 patch.",
+      "why_it_matters": "Players who have been waiting for the full release can expect it this week. The summary does not cover specific changes, so details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Path of Exile 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+        "published_at": "2026-12-08T21:46:07.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1796676081",
+        "steam_appid": 2694490,
+        "steam_url": "https://store.steampowered.com/app/2694490/"
+      },
+      "created_at": "2026-12-08T22:12:39.124Z"
+    },
+    {
+      "id": "04726f2a62ec",
+      "category": "release",
+      "tldr": "Guns of Eschaton, an occult Western Soulslike FPS, has launched today.",
+      "why_it_matters": "A shooter-Soulslike with a bleak, apocalyptic Western look is out now, so FPS fans can try it immediately. The article does not yet say how well it plays.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Guns of Eschaton",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now",
+        "published_at": "2026-12-08T21:40:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796735503",
+        "steam_appid": 3734220,
+        "steam_url": "https://store.steampowered.com/app/3734220/"
+      },
+      "created_at": "2026-12-08T22:12:41.456Z"
+    },
+    {
+      "id": "d9a345794cb1",
+      "category": "release",
+      "tldr": "Phasmophobia has launched a 42 Edgefield Road rework alongside customisation options and other additions.",
+      "why_it_matters": "Players who enjoy co-op ghost hunting can now experience the reworked Edgefield Road map and new customisation options. Anyone tempted to revisit the game should check what has changed.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Phasmophobia",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
+        "published_at": "2026-12-08T20:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg?t=1794312564",
+        "steam_appid": 739630,
+        "steam_url": "https://store.steampowered.com/app/739630/"
+      },
+      "created_at": "2026-12-08T22:12:47.083Z"
+    },
+    {
+      "id": "f09c49378de0",
+      "category": "release",
+      "tldr": "Cairn, a survival-climbing adventure from The Game Bakers, is coming to Xbox Series X|S and Xbox on PC.",
+      "why_it_matters": "Xbox players get access to Cairn in Spring 2027, so it is worth wishlisting if you enjoy unusual climbing adventures.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Cairn",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/08/cairn-is-coming-to-xbox-beautiful-survival-climber-adventure/",
+        "published_at": "2026-12-08T20:00:00.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
+        "steam_appid": 1588550,
+        "steam_url": "https://store.steampowered.com/app/1588550/"
+      },
+      "created_at": "2026-12-08T22:12:48.341Z"
+    },
+    {
+      "id": "9751cf3e5a29",
+      "category": "release",
+      "tldr": "Payday: Aces High, a VR heist game, is coming to PS VR2 in early 2027.",
+      "why_it_matters": "PS VR2 owners who enjoy co-op heists get a solo or co-op option arriving early 2027. Players without PS VR2 can ignore it.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Payday: Aces High",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
+        "published_at": "2026-12-08T19:54:06.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/payday-aces-high-coming-to-ps-vr2-in-early-2027"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3456660/4d8dca2e8d0c3850edebe5b327041c5b3cf178df/header.jpg?t=1795709628",
+        "steam_appid": 3456660,
+        "steam_url": "https://store.steampowered.com/app/3456660/"
+      },
+      "created_at": "2026-12-08T22:12:49.780Z"
+    },
+    {
+      "id": "c7df633305ed",
+      "category": "release",
+      "tldr": "FlatOut 4: Total Insanity VR is set to launch for PlayStation VR2 on December 15.",
+      "why_it_matters": "Players with PS VR2 get a dated VR off-road racer to add to their library. Shooter fans can skip it, but it is a destruction-racing option for VR owners.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "FlatOut 4: Total Insanity VR",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
+        "published_at": "2026-12-08T19:34:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844750/6fb522dd9b6cb94dbd9312abc74070aacb305974/header.jpg?t=1792780957",
+        "steam_appid": 3844750,
+        "steam_url": "https://store.steampowered.com/app/3844750/"
+      },
+      "created_at": "2026-12-08T22:12:54.119Z"
+    },
+    {
+      "id": "6f4cdc2f5053",
+      "category": "release",
+      "tldr": "Vampire Survivors is coming to Netflix's TV games lineup, streamed from the cloud with phone controls.",
+      "why_it_matters": "The Netflix Edition includes three expansions and supports up to four players, so it may suit a couch co-op session without a console purchase.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Vampire Survivors",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+        "published_at": "2026-12-08T19:23:46.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+        "steam_appid": 1794680,
+        "steam_url": "https://store.steampowered.com/app/1794680/"
+      },
+      "created_at": "2026-12-08T22:12:55.349Z"
+    },
+    {
+      "id": "495ac526cc4f",
+      "category": "release",
+      "tldr": "METEORA: The Race Against Spacetime is set to launch in spring 2027.",
+      "why_it_matters": "A cosmic survival racing game with a spring 2027 window, so it is one to add to your wishlist. Platforms and price are not covered in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "METEORA: The Race Against Spacetime",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
+        "published_at": "2026-12-08T19:14:07.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T22:12:56.462Z"
+    },
+    {
+      "id": "f1b8257c37eb",
+      "category": "industry",
+      "tldr": "Valve has disabled Portal 2's Find a Friend matchmaking, reportedly due to a newly found Source engine exploit.",
+      "why_it_matters": "Players wanting to join friends through Find a Friend in Portal 2 may be unable to do so for now. Still unknown is how long the feature stays disabled.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Portal 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
+        "published_at": "2026-12-08T18:37:04.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
+        "steam_appid": 620,
+        "steam_url": "https://store.steampowered.com/app/620/"
+      },
+      "created_at": "2026-12-08T22:13:03.700Z"
+    },
     {
       "id": "cb2805b3c93e",
       "category": "release",
@@ -111,27 +306,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-08T19:22:07.890Z"
-    },
-    {
-      "id": "9ca88163652e",
-      "category": "release",
-      "tldr": "Cairn, a survival climbing adventure, is coming to Xbox Series consoles and PC in spring 2027.",
-      "why_it_matters": "Players who enjoy tough survival climbing games can add it to their wishlist and plan for a spring 2027 launch. Further details are still unknown from this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Cairn",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
-        "published_at": "2026-12-08T16:27:48.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
-        "steam_appid": 1588550,
-        "steam_url": "https://store.steampowered.com/app/1588550/"
-      },
-      "created_at": "2026-12-08T19:22:10.381Z"
     },
     {
       "id": "02ed96a4e60a",
@@ -434,7 +608,12 @@
         "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
         "published_at": "2026-12-08T02:15:52.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/"
+        }
+      ],
       "image": {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
         "steam_appid": 2638890,
@@ -1009,166 +1188,6 @@
         "steam_url": "https://store.steampowered.com/app/3471750/"
       },
       "created_at": "2026-12-05T19:14:13.448Z"
-    },
-    {
-      "id": "e9a01c605cb8",
-      "category": "release",
-      "tldr": "Forager: Kingdoms, an incremental city builder, has been announced for PC.",
-      "why_it_matters": "Players who enjoy incremental and city-building games can add it to their wishlist. The release date and other details are still unknown from this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Forager: Kingdoms",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc",
-        "published_at": "2026-12-05T17:10:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131420/00acf94c059eccc5945c28a10fb5c16d6012f01e/header.jpg?t=1796490662",
-        "steam_appid": 4131420,
-        "steam_url": "https://store.steampowered.com/app/4131420/"
-      },
-      "created_at": "2026-12-05T19:14:15.431Z"
-    },
-    {
-      "id": "c04938851572",
-      "category": "industry",
-      "tldr": "Nightdive Studios wanted to add Thief's best mod to its remaster but was blocked by Silent Hill sound effects.",
-      "why_it_matters": "Players wanting that mod in the remaster should not expect it yet, as the sound-effect issue was not feasible. What replaces it is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
-        "published_at": "2026-12-05T13:53:04.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239160/header.jpg?t=1780670514",
-        "steam_appid": 239160,
-        "steam_url": "https://store.steampowered.com/app/239160/"
-      },
-      "created_at": "2026-12-05T16:01:30.230Z"
-    },
-    {
-      "id": "838004a4783d",
-      "category": "release",
-      "tldr": "Silver Palace version 1.0, titled Burned to Cinders, has received its official launch trailer and new details.",
-      "why_it_matters": "The summary is cut short, so the platforms and release date are still unknown. Keep an eye out for the full details before deciding whether to wishlist it.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Silver Palace",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
-        "published_at": "2026-12-05T12:45:31.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-05T16:01:31.791Z"
-    },
-    {
-      "id": "6c06fb275c6b",
-      "category": "industry",
-      "tldr": "Origame Digital, the studio behind Umurangi Generation and Penguin Colony, is profiled as a small indigenous developer.",
-      "why_it_matters": "This is a studio profile rather than a release or hardware news. No new game date or feature is mentioned, so there is nothing to wishlist or wait for yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-        "published_at": "2026-12-05T11:40:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-05T13:25:56.505Z"
-    },
-    {
-      "id": "3e85a8ef6e0d",
-      "category": "release",
-      "tldr": "Survival Machine, an indie game from Grape Pickers, is arriving on Xbox, with a developer blog about its design.",
-      "why_it_matters": "Players who enjoy co-op survival can add it to their wishlist. Details on release date and price are not in this announcement, so check back before buying.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Survival Machine",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
-        "published_at": "2026-12-04T23:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601330/d229c7b27e125aa695caa3126440601d53255977/header.jpg?t=1791289141",
-        "steam_appid": 1601330,
-        "steam_url": "https://store.steampowered.com/app/1601330/"
-      },
-      "created_at": "2026-12-05T01:46:40.324Z"
-    },
-    {
-      "id": "c8ef86c860cb",
-      "category": "release",
-      "tldr": "Darktide's design director says adding a Meltagun was daunting, and it is now his favourite weapon the team has made.",
-      "why_it_matters": "Players of the Warhammer 40,000 shooter may want to try the Meltagun once it is available. Details on its release and balance are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Warhammer 40,000: Darktide",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-        "published_at": "2026-12-04T19:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/f07ebcb73a34112ac61c54608b1f1ded7e45eb8a/header.jpg?t=1794566003",
-        "steam_appid": 1361210,
-        "steam_url": "https://store.steampowered.com/app/1361210/"
-      },
-      "created_at": "2026-12-04T19:26:38.578Z"
-    },
-    {
-      "id": "1ba5454ad47f",
-      "category": "release",
-      "tldr": "Darktide's new Sisters of Battle class can use a Neural Whip to push teammates into fighting harder.",
-      "why_it_matters": "A shooter player who enjoys co-op Warhammer action may want to try this new class. The summary gives no detail on how strong the effect is.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Darktide",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-        "published_at": "2026-12-04T19:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/f07ebcb73a34112ac61c54608b1f1ded7e45eb8a/header.jpg?t=1794566003",
-        "steam_appid": 1361210,
-        "steam_url": "https://store.steampowered.com/app/1361210/"
-      },
-      "created_at": "2026-12-04T19:26:39.908Z"
-    },
-    {
-      "id": "7598aee4c75e",
-      "category": "release",
-      "tldr": "North Shore, a skating exploration game, was revealed at the Devolver Direct 2026 showcase.",
-      "why_it_matters": "It mixes skating with gothic horror set in 19th century Canadian winters, so fans of atmospheric exploration can add it to their wishlist. Release date and platforms are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "North Shore",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-        "published_at": "2026-12-04T18:34:37.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810210/d8619350b8b469496e839bd8f5801a5b95b7ab7f/header.jpg?t=1796337334",
-        "steam_appid": 3810210,
-        "steam_url": "https://store.steampowered.com/app/3810210/"
-      },
-      "created_at": "2026-12-04T19:26:41.117Z"
     }
   ]
 }

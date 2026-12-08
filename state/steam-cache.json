@@ -2115,5 +2115,54 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
       "url": "https://store.steampowered.com/app/1588550/"
     }
+  },
+  "path of exile 2": {
+    "at": "2026-12-08T22:13:14.817Z",
+    "match": {
+      "appid": 2694490,
+      "name": "Path of Exile 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1796676081",
+      "url": "https://store.steampowered.com/app/2694490/"
+    }
+  },
+  "guns of eschaton": {
+    "at": "2026-12-08T22:13:17.826Z",
+    "match": {
+      "appid": 3734220,
+      "name": "Guns of Eschaton",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796735503",
+      "url": "https://store.steampowered.com/app/3734220/"
+    }
+  },
+  "payday aces high": {
+    "at": "2026-12-08T22:13:20.834Z",
+    "match": {
+      "appid": 3456660,
+      "name": "PAYDAY: Aces High",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3456660/4d8dca2e8d0c3850edebe5b327041c5b3cf178df/header.jpg?t=1795709628",
+      "url": "https://store.steampowered.com/app/3456660/"
+    }
+  },
+  "flatout 4 total insanity vr": {
+    "at": "2026-12-08T22:13:23.859Z",
+    "match": {
+      "appid": 3844750,
+      "name": "FlatOut 4: Total Insanity VR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844750/6fb522dd9b6cb94dbd9312abc74070aacb305974/header.jpg?t=1792780957",
+      "url": "https://store.steampowered.com/app/3844750/"
+    }
+  },
+  "vampire survivors": {
+    "at": "2026-12-08T22:13:26.796Z",
+    "match": {
+      "appid": 1794680,
+      "name": "Vampire Survivors",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+      "url": "https://store.steampowered.com/app/1794680/"
+    }
+  },
+  "meteora the race against spacetime": {
+    "at": "2026-12-08T22:13:28.315Z",
+    "match": null
   }
 }
