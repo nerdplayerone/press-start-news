@@ -1,7 +1,125 @@
 {
-  "generated_at": "2026-12-08T13:38:09.827Z",
+  "generated_at": "2026-12-08T16:26:08.607Z",
   "version": 1,
   "cards": [
+    {
+      "id": "02ed96a4e60a",
+      "category": "release",
+      "tldr": "The Precinct is coming to Switch 2 on December 17, according to the announcement.",
+      "why_it_matters": "Switch 2 owners who like action sandbox police games can now plan to play it from December 17. The summary gives no further detail on content, price or other platforms.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Precinct",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17",
+        "published_at": "2026-12-08T16:02:45.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/490110/header.jpg?t=1790692291",
+        "steam_appid": 490110,
+        "steam_url": "https://store.steampowered.com/app/490110/"
+      },
+      "created_at": "2026-12-08T16:25:28.788Z"
+    },
+    {
+      "id": "13e07ad33a2c",
+      "category": "industry",
+      "tldr": "Warframe's creative director says the game will stay unapologetically weird as it starts a new era.",
+      "why_it_matters": "Players who like Warframe can expect bold, unconventional design choices going forward. Specific changes, features and dates are not covered in this piece, so details remain unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Warframe",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
+        "published_at": "2026-12-08T15:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
+        "steam_appid": 230410,
+        "steam_url": "https://store.steampowered.com/app/230410/"
+      },
+      "created_at": "2026-12-08T16:25:33.274Z"
+    },
+    {
+      "id": "601a2c774ed9",
+      "category": "industry",
+      "tldr": "Square Enix is reviving its indie publishing arm, Square Enix Collective, for non-Japanese content after three years dormant.",
+      "why_it_matters": "Its first new contract publishing deal is BetaDwarf's action RPG Vaultbreakers, so it is worth keeping an eye on as a sign of what the label backs next.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
+        "published_at": "2026-12-08T14:19:40.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T16:25:40.116Z"
+    },
+    {
+      "id": "c305d3890d60",
+      "category": "release",
+      "tldr": "Report: leaked screens purportedly show Aspyr's Knights of the Old Republic remake.",
+      "why_it_matters": "The screens are unconfirmed, so no release details are known yet. Fans of the original may want to watch for an official announcement from Aspyr.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Knights of the Old Republic",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+        "published_at": "2026-12-08T14:08:42.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T16:25:43.570Z"
+    },
+    {
+      "id": "388abc23fa86",
+      "category": "release",
+      "tldr": "Overwatch is getting a blind ability, a first for the game after years of failed attempts.",
+      "why_it_matters": "Players who enjoy Overwatch should expect a new mechanic that disrupts enemy aim. The summary gives no hero name or release date, so details remain unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Overwatch",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
+        "published_at": "2026-12-08T14:08:35.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
+        "steam_appid": 2357570,
+        "steam_url": "https://store.steampowered.com/app/2357570/"
+      },
+      "created_at": "2026-12-08T16:25:44.753Z"
+    },
+    {
+      "id": "223223410c62",
+      "category": "release",
+      "tldr": "A free beta of the Campaign Editor for Demeo x Dungeons & Dragons: Battlemarked is now available on PC.",
+      "why_it_matters": "Players who enjoy building their own adventures can now try the tool on PC. Details beyond the beta release are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Demeo x Dungeons & Dragons: Battlemarked",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/demeo-x-dungeons-dragons-battlemarked-campaign-editor-beta-now-available-on-pc",
+        "published_at": "2026-12-08T14:00:27.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124340/2c2c8a669cef63e8c46505bedda8fda57d559d71/header.jpg?t=1793778080",
+        "steam_appid": 3124340,
+        "steam_url": "https://store.steampowered.com/app/3124340/"
+      },
+      "created_at": "2026-12-08T16:25:45.770Z"
+    },
     {
       "id": "bb1df3ff82ee",
       "category": "release",
@@ -1044,124 +1162,6 @@
       ],
       "image": null,
       "created_at": "2026-12-04T16:21:03.622Z"
-    },
-    {
-      "id": "552ffb07363b",
-      "category": "release",
-      "tldr": "Where Winds Meet's largest expansion, Jiangnan, launches for free on December 25 with a new region.",
-      "why_it_matters": "Players who enjoy action games or open-world exploration can try the free expansion from December 25. Details beyond the launch date and region are not covered here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Where Winds Meet",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-        "published_at": "2026-12-04T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485",
-        "steam_appid": 3564740,
-        "steam_url": "https://store.steampowered.com/app/3564740/"
-      },
-      "created_at": "2026-12-04T16:21:04.812Z"
-    },
-    {
-      "id": "6d6d1bc1a2a9",
-      "category": "industry",
-      "tldr": "PlayerUnknown Productions, the studio led by PUBG creator Brendan Greene, has filed for bankruptcy.",
-      "why_it_matters": "Players of Greene's upcoming projects should expect delays or cancellations, so wishlist cautiously until the studio's future and game plans are clearer.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-        "published_at": "2026-12-04T15:48:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T19:27:04.501Z"
-    },
-    {
-      "id": "3b90eb33df16",
-      "category": "release",
-      "tldr": "PlayStation Blog profiles how actor Rahul Kohli and Housemarque developed Arjun Devraj, Saros's lead character, over almost three years.",
-      "why_it_matters": "Useful background if you plan to play Saros, as the lead's motives shift during the story. Nothing in the piece changes what you need to know about the game itself.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Saros",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
-        "published_at": "2026-12-04T15:00:17.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T16:21:17.333Z"
-    },
-    {
-      "id": "1543fee53b4a",
-      "category": "release",
-      "tldr": "AdHoc has confirmed a second season of Dispatch, which will show consequences of players' choices from season one.",
-      "why_it_matters": "Players who made harsh choices in Dispatch should expect those decisions to return. No release date or platform is confirmed yet, so there is nothing to pre-order.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Dispatch",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
-        "published_at": "2026-12-04T14:55:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
-        "steam_appid": 2592160,
-        "steam_url": "https://store.steampowered.com/app/2592160/"
-      },
-      "created_at": "2026-12-04T16:21:21.822Z"
-    },
-    {
-      "id": "3d6b44471fb4",
-      "category": "release",
-      "tldr": "Sanitarium Enhanced launches December 15 on PS5, Xbox Series, PS4 and PC, with Switch following shortly after.",
-      "why_it_matters": "A modernised version of the 1998 cult horror adventure is coming to current consoles and PC. Players wanting a classic point-and-click horror title can add it to their list now.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Sanitarium Enhanced",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch",
-        "published_at": "2026-12-04T14:40:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/f54c350bbd38a844d695aba4784cd91c319a4bb8/header.jpg?t=1796417720",
-        "steam_appid": 4980620,
-        "steam_url": "https://store.steampowered.com/app/4980620/"
-      },
-      "created_at": "2026-12-04T22:08:12.839Z"
-    },
-    {
-      "id": "1c779bb99133",
-      "category": "release",
-      "tldr": "Nightdive's sound work on Thief: The Dark Project Remastered reportedly helped them avoid a copyright dispute with Silent Hill.",
-      "why_it_matters": "The remaster has already launched, so players can judge it now. The story suggests Nightdive kept Thief's positional sound design intact, a key part of its stealth.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Thief: The Dark Project Remastered",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-        "published_at": "2026-12-04T14:21:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200960/20321014a4a5a0b71c8c70648eb37eef249466b1/header.jpg?t=1794581617",
-        "steam_appid": 4200960,
-        "steam_url": "https://store.steampowered.com/app/4200960/"
-      },
-      "created_at": "2026-12-04T16:21:29.505Z"
     }
   ]
 }
