@@ -2084,5 +2084,36 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124340/2c2c8a669cef63e8c46505bedda8fda57d559d71/header.jpg?t=1793778080",
       "url": "https://store.steampowered.com/app/3124340/"
     }
+  },
+  "remote control dandy": {
+    "at": "2026-12-08T19:22:19.914Z",
+    "match": null
+  },
+  "stage tour": {
+    "at": "2026-12-08T19:22:22.841Z",
+    "match": {
+      "appid": 4452700,
+      "name": "STAGE TOUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796740266",
+      "url": "https://store.steampowered.com/app/4452700/"
+    }
+  },
+  "hong kong massacre": {
+    "at": "2026-12-08T19:22:25.990Z",
+    "match": {
+      "appid": 741510,
+      "name": "The Hong Kong Massacre",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/741510/header.jpg?t=1796745517",
+      "url": "https://store.steampowered.com/app/741510/"
+    }
+  },
+  "cairn": {
+    "at": "2026-12-08T19:22:28.951Z",
+    "match": {
+      "appid": 1588550,
+      "name": "Cairn",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
+      "url": "https://store.steampowered.com/app/1588550/"
+    }
   }
 }

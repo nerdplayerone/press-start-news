@@ -1,7 +1,138 @@
 {
-  "generated_at": "2026-12-08T16:26:08.607Z",
+  "generated_at": "2026-12-08T19:22:28.957Z",
   "version": 1,
   "cards": [
+    {
+      "id": "cb2805b3c93e",
+      "category": "release",
+      "tldr": "Xbox Cloud Gaming now streams GTA VI to select Samsung smart TVs, with no console needed.",
+      "why_it_matters": "Players with a compatible Samsung TV can play GTA VI by streaming it, but they still need a copy of the game, a Bluetooth controller and fast internet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto VI",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+        "published_at": "2026-12-08T18:14:38.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T19:21:47.634Z"
+    },
+    {
+      "id": "65ea47e02d40",
+      "category": "hardware",
+      "tldr": "Xbox Cloud Gaming now lets players run Grand Theft Auto VI on Samsung Smart TVs without a console.",
+      "why_it_matters": "Players with a Samsung Smart TV and a fast connection can play without buying a console, needing only a controller. Check the connection requirements before relying on cloud play.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto VI",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+        "published_at": "2026-12-08T18:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T19:21:50.173Z"
+    },
+    {
+      "id": "3bdf91b9a340",
+      "category": "industry",
+      "tldr": "Grasshopper Manufacture has filed a trademark for mecha series Remote Control Dandy, originally a 1999 PS1 game.",
+      "why_it_matters": "It could be a simple renewal or a new mecha game from Suda51, and nothing is confirmed yet. Worth watching for any announcement before deciding whether to care.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Remote Control Dandy",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/grasshopper-manufacture-has-filed-a-new-trademark-for-90s-mecha-series-remote-control-dandy-which-could-be-a-simple-renewal-or-a-new-mecha-game-from-suda51",
+        "published_at": "2026-12-08T17:03:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T19:22:00.584Z"
+    },
+    {
+      "id": "30da7f9fb0ef",
+      "category": "release",
+      "tldr": "Stage Tour is a rhythm game from former Guitar Hero veterans, reviewed as a triumphant return for plastic instrument fans.",
+      "why_it_matters": "Fans of plastic instrument rhythm games may want to check the review. Details on platforms, price and release timing are not covered in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Stage Tour",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/review/stage-tour-review/",
+        "published_at": "2026-12-08T17:00:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796740266",
+        "steam_appid": 4452700,
+        "steam_url": "https://store.steampowered.com/app/4452700/"
+      },
+      "created_at": "2026-12-08T19:22:01.815Z"
+    },
+    {
+      "id": "1776672a8202",
+      "category": "release",
+      "tldr": "Publisher Untold Tales and developer VRESKI have announced downloadable content called The Reaper for The Hong Kong Massacre.",
+      "why_it_matters": "A new DLC is coming for a fast action shooter, so fans can add it to their wishlist. Release details and price are not yet confirmed in this announcement.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "The Hong Kong Massacre",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-hong-kong-massacre-dlc-the-reaper-announced",
+        "published_at": "2026-12-08T16:52:56.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/741510/header.jpg?t=1796745517",
+        "steam_appid": 741510,
+        "steam_url": "https://store.steampowered.com/app/741510/"
+      },
+      "created_at": "2026-12-08T19:22:06.523Z"
+    },
+    {
+      "id": "30007e26366b",
+      "category": "hardware",
+      "tldr": "Report: Samsung is reportedly raising DRAM prices by 20 percent, adding to rising hardware costs.",
+      "why_it_matters": "Higher memory prices could make PC upgrades and new builds more expensive, so players may want to plan purchases carefully. The timing and scope of the increase are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
+        "published_at": "2026-12-08T16:31:14.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T19:22:07.890Z"
+    },
+    {
+      "id": "9ca88163652e",
+      "category": "release",
+      "tldr": "Cairn, a survival climbing adventure, is coming to Xbox Series consoles and PC in spring 2027.",
+      "why_it_matters": "Players who enjoy tough survival climbing games can add it to their wishlist and plan for a spring 2027 launch. Further details are still unknown from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Cairn",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
+        "published_at": "2026-12-08T16:27:48.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
+        "steam_appid": 1588550,
+        "steam_url": "https://store.steampowered.com/app/1588550/"
+      },
+      "created_at": "2026-12-08T19:22:10.381Z"
+    },
     {
       "id": "02ed96a4e60a",
       "category": "release",
@@ -281,6 +412,10 @@
         {
           "outlet": "Eurogamer",
           "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+        },
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
         }
       ],
       "image": null,
@@ -1034,134 +1169,6 @@
         "steam_url": "https://store.steampowered.com/app/3810210/"
       },
       "created_at": "2026-12-04T19:26:41.117Z"
-    },
-    {
-      "id": "4b551b17345c",
-      "category": "release",
-      "tldr": "Insomniac has released an update for Marvel's Wolverine that expands combat, adds permadeath and a boss rush trial.",
-      "why_it_matters": "If you own the game, the update adds new modes and combat changes worth checking out. Details on exact changes and platforms are still unknown from this report.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Marvel's Wolverine",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
-        "published_at": "2026-12-04T17:58:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T19:26:43.513Z"
-    },
-    {
-      "id": "45b554726461",
-      "category": "hardware",
-      "tldr": "TriggerKey is a mechanical keyboard product that adds adjustable actuation to speed up key presses.",
-      "why_it_matters": "Players who want faster inputs may find it worth a look, but the input gives no detail on price, availability or how well it works.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-        "published_at": "2026-12-04T17:29:48.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T19:26:46.227Z"
-    },
-    {
-      "id": "247108acb57e",
-      "category": "release",
-      "tldr": "A game about terraforming Mars styled after Windows 98 has been covered by PC Gamer.",
-      "why_it_matters": "It is a retro-styled strategy title with a nostalgic interface; the input gives no release date, platform or price, so availability is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
-        "published_at": "2026-12-04T17:22:08.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T19:26:50.355Z"
-    },
-    {
-      "id": "6a824bb3da2b",
-      "category": "hardware",
-      "tldr": "Xbox has published a holiday gift guide covering controllers, headsets, storage and charging accessories.",
-      "why_it_matters": "Useful if you are buying for a gamer: it highlights Design Lab custom controllers and limited editions tied to Gears of War: E-Day and Forza Horizon 6.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/",
-        "published_at": "2026-12-04T17:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T19:26:57.043Z"
-    },
-    {
-      "id": "106d3609f147",
-      "category": "release",
-      "tldr": "Prison Architect 2 has a new release window of spring 2027 and a third developer.",
-      "why_it_matters": "Players who wanted this management sequel can now pencil in spring 2027, though the long delays and developer changes leave its quality still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Prison Architect 2",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
-        "published_at": "2026-12-04T16:26:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1257610/c886f7fcb2f6133c618015c2c7ae3bc3ac5f7ee6/header.jpg?t=1796384745",
-        "steam_appid": 1257610,
-        "steam_url": "https://store.steampowered.com/app/1257610/"
-      },
-      "created_at": "2026-12-04T19:27:02.264Z"
-    },
-    {
-      "id": "61f437df3837",
-      "category": "hardware",
-      "tldr": "AMD says it is developing neural rendering to match Nvidia, and has backported FSR to older titles.",
-      "why_it_matters": "Players with AMD GPUs may soon get DLSS-style features without relying on third-party mods. Timing and games supported are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-        "published_at": "2026-12-04T16:10:04.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T16:21:02.124Z"
-    },
-    {
-      "id": "269af86b97f0",
-      "category": "release",
-      "tldr": "Marvel's Wolverine has received a free December update adding a new suit, expanded combat options and Permadeath mode.",
-      "why_it_matters": "Players who already own the game get new content for free, including a Permadeath mode for a harder run. Worth checking out if you enjoy the game.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Marvel's Wolverine",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
-        "published_at": "2026-12-04T16:00:45.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-04T16:21:03.622Z"
     }
   ]
 }
