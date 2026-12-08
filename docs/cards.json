@@ -1,7 +1,130 @@
 {
-  "generated_at": "2026-12-08T10:25:24.820Z",
+  "generated_at": "2026-12-08T13:38:09.827Z",
   "version": 1,
   "cards": [
+    {
+      "id": "bb1df3ff82ee",
+      "category": "release",
+      "tldr": "Corpse Party II: Darkness Distortion gets a Switch 2 version and has moved its launch to July 22, 2027.",
+      "why_it_matters": "Players waiting on the horror title should note the delay and the added Switch 2 release; the summary does not give details on what changed beyond the date and platform.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Corpse Party II: Darkness Distortion",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027",
+        "published_at": "2026-12-08T13:25:06.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254990/header.jpg?t=1788901522",
+        "steam_appid": 3254990,
+        "steam_url": "https://store.steampowered.com/app/3254990/"
+      },
+      "created_at": "2026-12-08T13:37:30.021Z"
+    },
+    {
+      "id": "08691bfd1973",
+      "category": "release",
+      "tldr": "Helldivers 2 has received its Wings of Annihilation major update, bringing an Automaton armada invasion to Super Earth planets.",
+      "why_it_matters": "Players who love co-op shooters can jump in now, with new missions, enemies and larger, more destructible megacities to explore.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Helldivers 2",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
+        "published_at": "2026-12-08T13:01:09.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
+        "steam_appid": 553850,
+        "steam_url": "https://store.steampowered.com/app/553850/"
+      },
+      "created_at": "2026-12-08T13:37:34.820Z"
+    },
+    {
+      "id": "9efafe9b2b40",
+      "category": "release",
+      "tldr": "Helldivers 2 is getting a Dune-themed addition, according to Xbox Wire's announcement.",
+      "why_it_matters": "Helldivers 2 players can expect new Dune content, but the summary gives no release date, platforms or details of what is included, so specifics are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Helldivers 2",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/",
+        "published_at": "2026-12-08T13:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
+        "steam_appid": 553850,
+        "steam_url": "https://store.steampowered.com/app/553850/"
+      },
+      "created_at": "2026-12-08T13:37:35.769Z"
+    },
+    {
+      "id": "5a101cbe53d9",
+      "category": "release",
+      "tldr": "Valve has disabled Portal 2's co-op matchmaking after players reported a remote code execution exploit.",
+      "why_it_matters": "Avoid joining online co-op for now, as the exploit can spread malware. Watch for a security fix before returning to multiplayer, since no full fix has been announced yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Portal 2",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+        "published_at": "2026-12-08T12:35:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
+        "steam_appid": 620,
+        "steam_url": "https://store.steampowered.com/app/620/"
+      },
+      "created_at": "2026-12-08T13:37:42.062Z"
+    },
+    {
+      "id": "3ef1a30e0a84",
+      "category": "hardware",
+      "tldr": "Report: A power supply brand has reportedly been fined by the Chinese government for faking efficiency certificates.",
+      "why_it_matters": "Players buying PSUs should check independent reviews and efficiency certification before buying, as the brand's specific name and products are not in this story.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
+        "published_at": "2026-12-08T12:34:05.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T13:37:43.038Z"
+    },
+    {
+      "id": "d6aaa2ff1f4d",
+      "category": "release",
+      "tldr": "Rockstar has released a third major patch for Grand Theft Auto 6, fixing autosave bugs and mission progress blockers.",
+      "why_it_matters": "Players stuck on key missions or losing progress to autosave issues should install the patch. Details on specific fixes beyond the summary are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+        "published_at": "2026-12-08T12:21:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T13:37:43.968Z"
+    },
     {
       "id": "05494bc35a43",
       "category": "industry",
@@ -36,7 +159,12 @@
         "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
         "published_at": "2026-12-08T05:51:17.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+        }
+      ],
       "image": null,
       "created_at": "2026-12-08T07:40:11.155Z"
     },
@@ -1034,128 +1162,6 @@
         "steam_url": "https://store.steampowered.com/app/4200960/"
       },
       "created_at": "2026-12-04T16:21:29.505Z"
-    },
-    {
-      "id": "71c774435db2",
-      "category": "industry",
-      "tldr": "Activision has acquired Methodical Games, which will lead development on the next Halo title.",
-      "why_it_matters": "Halo fans have a new Halo project to watch for, though no release details or platforms are known yet. The purchase price was not disclosed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Halo",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
-        "published_at": "2026-12-04T14:15:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T16:21:30.763Z"
-    },
-    {
-      "id": "8c34489ec08f",
-      "category": "release",
-      "tldr": "Elta: Defy All Gods, an action-platformer, is slated for release on February 2, 2027.",
-      "why_it_matters": "Fans of action platformers and Metroidvania-style exploration can add it to their wishlist, with a dragon companion central to the combat.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Elta: Defy All Gods",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
-        "published_at": "2026-12-04T14:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659410/b6b5c2d1f413b7b1d300d652ca9ff5679d47249f/header_alt_assets_0.jpg?t=1794230229",
-        "steam_appid": 2659410,
-        "steam_url": "https://store.steampowered.com/app/2659410/"
-      },
-      "created_at": "2026-12-04T16:21:37.434Z"
-    },
-    {
-      "id": "b8e396ef4dc4",
-      "category": "release",
-      "tldr": "Arc System Works has announced Nexus Controls, a simplified input option for Guilty Gear Strive.",
-      "why_it_matters": "Players can choose it alongside the Classic layout, making moves easier to pull off. Fighting game fans wanting easier entry may want to try it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Guilty Gear Strive",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-        "published_at": "2026-12-04T13:07:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1788400087",
-        "steam_appid": 1384160,
-        "steam_url": "https://store.steampowered.com/app/1384160/"
-      },
-      "created_at": "2026-12-04T13:38:48.638Z"
-    },
-    {
-      "id": "4bf8633ac7e1",
-      "category": "release",
-      "tldr": "Hello Games boss Sean Murray says planet simulator Light No Fire is still in development, with no new footage yet.",
-      "why_it_matters": "Nothing new is being shown for now, so there is nothing to act on yet. Wishlist it if you want to follow it, but expect no release details soon.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Light No Fire",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-        "published_at": "2026-12-04T12:58:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2719590/header.jpg?t=1761303632",
-        "steam_appid": 2719590,
-        "steam_url": "https://store.steampowered.com/app/2719590/"
-      },
-      "created_at": "2026-12-04T16:21:38.512Z"
-    },
-    {
-      "id": "bc6df3eb322a",
-      "category": "release",
-      "tldr": "A fan-made expansion for Thief is being updated for Nightdive's remaster.",
-      "why_it_matters": "Players who enjoy Thief's stealth should note the remaster may include this fan expansion. Details on platforms and release are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
-        "published_at": "2026-12-04T12:19:34.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239160/header.jpg?t=1780670514",
-        "steam_appid": 239160,
-        "steam_url": "https://store.steampowered.com/app/239160/"
-      },
-      "created_at": "2026-12-04T13:38:59.800Z"
-    },
-    {
-      "id": "624857dd709e",
-      "category": "release",
-      "tldr": "Resident Evil Requiem's producer says development of its upcoming mystery DLC is proceeding smoothly.",
-      "why_it_matters": "No release date or content details are given yet, so there is nothing to act on. Players waiting for the DLC should watch for a date announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Resident Evil Requiem",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-        "published_at": "2026-12-04T11:05:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-        "steam_appid": 3764200,
-        "steam_url": "https://store.steampowered.com/app/3764200/"
-      },
-      "created_at": "2026-12-04T13:39:09.593Z"
     }
   ]
 }
