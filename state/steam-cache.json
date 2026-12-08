@@ -2013,5 +2013,32 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
       "url": "https://store.steampowered.com/app/2357570/"
     }
+  },
+  "onimusha way of the sword": {
+    "at": "2026-12-08T04:26:49.366Z",
+    "match": {
+      "appid": 2638890,
+      "name": "Onimusha: Way of the Sword",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
+      "url": "https://store.steampowered.com/app/2638890/"
+    }
+  },
+  "ananta": {
+    "at": "2026-12-08T04:26:52.303Z",
+    "match": {
+      "appid": 4814120,
+      "name": "ANANTA",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/72a93e44443ca5a6178cad227d4889de6d84c160/header.jpg?t=1796695530",
+      "url": "https://store.steampowered.com/app/4814120/"
+    }
+  },
+  "nitro kid": {
+    "at": "2026-12-08T04:26:55.290Z",
+    "match": {
+      "appid": 1709050,
+      "name": "Nitro Kid",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709050/header.jpg?t=1739398923",
+      "url": "https://store.steampowered.com/app/1709050/"
+    }
   }
 }

@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-08T01:38:04.952Z",
+  "generated_at": "2026-12-08T04:26:55.295Z",
   "version": 1,
   "cards": [
+    {
+      "id": "8ab5bc07565a",
+      "category": "industry",
+      "tldr": "Onimusha: Way of the Sword has sold over two million copies.",
+      "why_it_matters": "A strong sales milestone suggests more Onimusha content may follow, so action fans could watch for future announcements. Nothing here confirms new releases yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Onimusha: Way of the Sword",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
+        "published_at": "2026-12-08T02:15:52.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
+        "steam_appid": 2638890,
+        "steam_url": "https://store.steampowered.com/app/2638890/"
+      },
+      "created_at": "2026-12-08T04:26:28.676Z"
+    },
+    {
+      "id": "6f62e6d552ce",
+      "category": "release",
+      "tldr": "Ananta, an urban open-world RPG, is launching on PS5 on January 15, 2027, with new gameplay revealed.",
+      "why_it_matters": "A PS5 release date is now set, and the new trailer shows the martial arts system and city activities. Worth watching if you enjoy open-world action RPGs.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Ananta",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+        "published_at": "2026-12-08T02:00:33.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/72a93e44443ca5a6178cad227d4889de6d84c160/header.jpg?t=1796695530",
+        "steam_appid": 4814120,
+        "steam_url": "https://store.steampowered.com/app/4814120/"
+      },
+      "created_at": "2026-12-08T04:26:30.788Z"
+    },
+    {
+      "id": "6bef66cf2f56",
+      "category": "hardware",
+      "tldr": "PlayStation Portal's latest system update is out, adding cloud streaming for child accounts and a redesigned quick menu.",
+      "why_it_matters": "Players with a PlayStation Portal can update now to get the new quick menu and child account cloud streaming. The summary is cut off, so other changes are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more",
+        "published_at": "2026-12-08T01:05:51.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-08T04:26:36.213Z"
+    },
     {
       "id": "6f11f97d9205",
       "category": "hardware",
@@ -167,6 +226,27 @@
         "steam_url": "https://store.steampowered.com/app/2828710/"
       },
       "created_at": "2026-12-07T19:44:06.818Z"
+    },
+    {
+      "id": "8e974f6daf51",
+      "category": "release",
+      "tldr": "Nitro Kid, a roguelike deckbuilder, is set to launch on PS5, Xbox Series and Switch on January 19, 2027.",
+      "why_it_matters": "Players who enjoy roguelike deckbuilders can add it to their wishlist now. The summary does not mention price or demo details, so those are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Nitro Kid",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/nitro-kid-coming-to-ps5-xbox-series-and-switch-on-january-19-2027",
+        "published_at": "2026-12-07T17:37:37.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709050/header.jpg?t=1739398923",
+        "steam_appid": 1709050,
+        "steam_url": "https://store.steampowered.com/app/1709050/"
+      },
+      "created_at": "2026-12-08T04:26:41.317Z"
     },
     {
       "id": "20fae3b27d7f",
@@ -1076,91 +1156,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-04T10:23:38.706Z"
-    },
-    {
-      "id": "57a932e86c53",
-      "category": "release",
-      "tldr": "Dispatch Season 2 has been officially announced by developer AdHoc at a Hollywood anniversary concert.",
-      "why_it_matters": "Choices from the first game will carry into the new story, so replaying or revisiting Dispatch's decisions may matter. Release date and platforms are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Dispatch",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
-        "published_at": "2026-12-04T10:14:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
-        "steam_appid": 2592160,
-        "steam_url": "https://store.steampowered.com/app/2592160/"
-      },
-      "created_at": "2026-12-04T10:23:42.138Z"
-    },
-    {
-      "id": "7921cc2373a9",
-      "category": "release",
-      "tldr": "Nightdive Studios is remastering the classic PS1 shooter Alien Trilogy.",
-      "why_it_matters": "It is the game's first official re-release in 30 years, so shooter fans can look out for it. Price, platforms and release date are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Alien Trilogy",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
-        "published_at": "2026-12-04T09:45:13.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/f7be2ef9af37b2f7480b053845d5a6a9f7c20d10/header.jpg?t=1796328943",
-        "steam_appid": 5023310,
-        "steam_url": "https://store.steampowered.com/app/5023310/"
-      },
-      "created_at": "2026-12-04T10:23:43.417Z"
-    },
-    {
-      "id": "2229ee3c0ca7",
-      "category": "release",
-      "tldr": "Doom Breaker, a roguelike action game, has been announced for PS5, Xbox Series, Switch 2 and PC.",
-      "why_it_matters": "A new action roguelike is coming to several platforms, so it is worth adding to your wishlist. Release date and price are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Doom Breaker",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-04T06:42:06.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602520/header.jpg?t=1734563671",
-        "steam_appid": 1602520,
-        "steam_url": "https://store.steampowered.com/app/1602520/"
-      },
-      "created_at": "2026-12-04T07:44:51.707Z"
-    },
-    {
-      "id": "cf9a3b374645",
-      "category": "release",
-      "tldr": "AdHoc Studio has announced Dispatch Season 2, a sequel to its superhero workplace comedy adventure.",
-      "why_it_matters": "Fans of the first Dispatch can add the sequel to their watchlist. The summary gives no platform or release date yet, so those details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Dispatch Season 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
-        "published_at": "2026-12-04T05:48:25.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-04T07:44:53.257Z"
     }
   ]
 }
