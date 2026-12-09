@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-09T11:02:11.605Z",
+  "generated_at": "2026-12-09T14:01:13.907Z",
   "version": 1,
   "cards": [
+    {
+      "id": "eba461d478cc",
+      "category": "release",
+      "tldr": "Assetto Corsa Evo has added a free roam mode with recreated roads in Germany's Eifel region.",
+      "why_it_matters": "Sim racing fans can now drive beyond the Nürburgring Nordschleife on open roads. Not a shooter, but a notable driving update for action-minded players to try.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Assetto Corsa Evo",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
+        "published_at": "2026-12-09T13:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058630/69faf70b7cbaa0f576969a54d04e31dc238fa723/header_alt_assets_8.jpg?t=1796819011",
+        "steam_appid": 3058630,
+        "steam_url": "https://store.steampowered.com/app/3058630/"
+      },
+      "created_at": "2026-12-09T14:00:35.976Z"
+    },
+    {
+      "id": "bc4f4f1ac7f6",
+      "category": "release",
+      "tldr": "Report: Injustice 3 art and screenshots appear to have leaked ahead of a possible reveal at The Game Awards.",
+      "why_it_matters": "Injustice 3 is still unannounced, so no release details are known yet. Fighting game fans can watch for an official reveal, which may not come.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Injustice 3",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
+        "published_at": "2026-12-09T12:54:55.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-09T14:00:37.199Z"
+    },
+    {
+      "id": "6e77abfda9c7",
+      "category": "release",
+      "tldr": "Xenoblade Chronicles 3 Nintendo Switch 2 Edition has new content, and a guide explains how to access it.",
+      "why_it_matters": "If you own or plan to buy this edition, the guide shows how to reach the extra material. The summary gives no details of what the new content contains.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Xenoblade Chronicles 3",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
+        "published_at": "2026-12-09T12:13:53.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T14:00:42.301Z"
+    },
+    {
+      "id": "a6c7584431a3",
+      "category": "release",
+      "tldr": "Eurogamer publishes a long interview with Rockstar about how it made GTA 6, prompted by a debate over a backflip.",
+      "why_it_matters": "Offers background on Rockstar's development approach, though the excerpt gives no new release date or features to plan around. Worth a skim if you want the studio's thinking.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto VI",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+        "published_at": "2026-12-09T12:02:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T14:00:48.887Z"
+    },
     {
       "id": "f54f76039e72",
       "category": "release",
@@ -79,6 +156,23 @@
       "created_at": "2026-12-09T11:01:50.156Z"
     },
     {
+      "id": "5c82cfbba5a7",
+      "category": "release",
+      "tldr": "Console Archives Front Line launches on PlayStation 5 and Switch 2 on December 10.",
+      "why_it_matters": "A retro-style archive release for PS5 and Switch 2 is on its way. Check the summary for a clearer date, since the source lists December 3 as the launch day.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Console Archives Front Line",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/console-archives-front-line-launches-december-10",
+        "published_at": "2026-12-09T10:10:49.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T14:00:59.790Z"
+    },
+    {
       "id": "4a4fd445bb8b",
       "category": "hardware",
       "tldr": "Report: Sony reportedly set 1st December 2027 as the last date for new PlayStation game disc orders.",
@@ -94,6 +188,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-09T11:01:55.725Z"
+    },
+    {
+      "id": "43845ba499bd",
+      "category": "release",
+      "tldr": "Arcade Archives 2 Space Chaser launches on December 10 for PlayStation 5, Xbox Series and Switch 2.",
+      "why_it_matters": "A retro arcade shooter re-release on current consoles, useful to add to a wishlist if you enjoy classic arcade-style shooting. Pricing and extra details are not covered in the summary.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Arcade Archives 2 Space Chaser",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/arcade-archives-space-chaser-launches-december-10",
+        "published_at": "2026-12-09T08:10:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T14:01:02.164Z"
     },
     {
       "id": "a11b048e828e",
@@ -721,6 +832,27 @@
       "created_at": "2026-12-08T13:37:30.021Z"
     },
     {
+      "id": "260a6bd8611c",
+      "category": "release",
+      "tldr": "Persona 4 Revival's Switch 2 version is delayed by three months, reportedly due to Unreal Engine features.",
+      "why_it_matters": "Switch 2 players will have to wait longer than Xbox, PlayStation and PC owners for Persona 4 Revival. Not yet clear whether the delay affects anything beyond launch timing.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Persona 4 Revival",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+        "published_at": "2026-12-08T13:04:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796774856",
+        "steam_appid": 2963950,
+        "steam_url": "https://store.steampowered.com/app/2963950/"
+      },
+      "created_at": "2026-12-09T14:01:03.542Z"
+    },
+    {
       "id": "08691bfd1973",
       "category": "release",
       "tldr": "Helldivers 2 has received its Wings of Annihilation major update, bringing an Automaton armada invasion to Super Earth planets.",
@@ -1059,146 +1191,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-07T19:43:53.792Z"
-    },
-    {
-      "id": "2ac538ac6958",
-      "category": "hardware",
-      "tldr": "Analogue is rereleasing its DAC on December 9th for $90, adding Game Boy output via a firmware update.",
-      "why_it_matters": "Retro fans wanting Game Boy and similar handheld games on a CRT now have a rereleased option, though it needs the Analogue Pocket Dock sold separately.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-        "published_at": "2026-12-07T18:27:31.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T22:21:03.216Z"
-    },
-    {
-      "id": "b9f9df2d0a2d",
-      "category": "release",
-      "tldr": "Report: EA's Steam page says generative AI may have been used in Marvel's Iron Man, without confirming it.",
-      "why_it_matters": "The vague wording leaves players unsure whether AI content is present. Wishlisters who avoid generative AI may want to check for an EA clarification before buying.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Marvel's Iron Man",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-        "published_at": "2026-12-07T17:57:40.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-07T19:44:04.994Z"
-    },
-    {
-      "id": "239df89b32b6",
-      "category": "release",
-      "tldr": "Valor Mortis gets a New Game+ update launching December 10.",
-      "why_it_matters": "Players who finished the game can start a new run with carried-over progress. Only the title and date are confirmed here, so details of the update remain unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Valor Mortis",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10",
-        "published_at": "2026-12-07T17:44:07.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828710/e729c7f909db5c52ea780923d9b258517162866a/header.jpg?t=1793135279",
-        "steam_appid": 2828710,
-        "steam_url": "https://store.steampowered.com/app/2828710/"
-      },
-      "created_at": "2026-12-07T19:44:06.818Z"
-    },
-    {
-      "id": "8e974f6daf51",
-      "category": "release",
-      "tldr": "Nitro Kid, a roguelike deckbuilder, is set to launch on PS5, Xbox Series and Switch on January 19, 2027.",
-      "why_it_matters": "Players who enjoy roguelike deckbuilders can add it to their wishlist now. The summary does not mention price or demo details, so those are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Nitro Kid",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/nitro-kid-coming-to-ps5-xbox-series-and-switch-on-january-19-2027",
-        "published_at": "2026-12-07T17:37:37.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709050/header.jpg?t=1739398923",
-        "steam_appid": 1709050,
-        "steam_url": "https://store.steampowered.com/app/1709050/"
-      },
-      "created_at": "2026-12-08T04:26:41.317Z"
-    },
-    {
-      "id": "20fae3b27d7f",
-      "category": "hardware",
-      "tldr": "Intel confirms another issue affecting its 13th and 14th Gen CPUs, though it is not chip-killing this time.",
-      "why_it_matters": "The problem is tied to Hyper-Threading and no fix is available yet, so affected owners should watch for an update before relying on these chips for demanding work.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
-        "published_at": "2026-12-07T17:16:56.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T19:44:12.641Z"
-    },
-    {
-      "id": "d9039bc7cf6f",
-      "category": "release",
-      "tldr": "Hell Let Loose: Vietnam is getting a 2.0 update adding new guns, a new map and new weather.",
-      "why_it_matters": "Players who enjoy large-scale tactical shooters can expect a tougher experience, with the new weather adding difficulty. Details on release timing are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Hell Let Loose: Vietnam",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-        "published_at": "2026-12-07T16:08:29.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/eb1ac3445b65758453e2ad7fddb1c0853a7a0b84/header_alt_assets_0.jpg?t=1796644800",
-        "steam_appid": 3079210,
-        "steam_url": "https://store.steampowered.com/app/3079210/"
-      },
-      "created_at": "2026-12-07T16:25:39.374Z"
-    },
-    {
-      "id": "fc1835c25d3b",
-      "category": "release",
-      "tldr": "Duskfade's free DLC Coliseum is now out on PC, with console release still to come.",
-      "why_it_matters": "If you play Duskfade on PC, you can grab the Coliseum DLC for free now. Console players should watch for the release date, which is not yet confirmed.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Duskfade",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles",
-        "published_at": "2026-12-07T12:15:14.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542020/7da9863bfbf566e67efb427d70eeaaf3ee6f384c/header.jpg?t=1796646442",
-        "steam_appid": 2542020,
-        "steam_url": "https://store.steampowered.com/app/2542020/"
-      },
-      "created_at": "2026-12-07T13:41:27.067Z"
     }
   ]
 }
