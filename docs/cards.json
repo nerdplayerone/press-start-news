@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-09T19:26:32.163Z",
+  "generated_at": "2026-12-09T22:29:07.855Z",
   "version": 1,
   "cards": [
+    {
+      "id": "1d998662611c",
+      "category": "release",
+      "tldr": "Substrata, a multiplayer FPS set a nonillion years in the future, has been revealed as upcoming.",
+      "why_it_matters": "A new multiplayer shooter from the developers of several well-regarded games. No release date or platforms are confirmed in this coverage, so watch for those before deciding.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Substrata",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
+        "published_at": "2026-12-09T21:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2817120/9a339801cd5aa4e60abc2e2220ea4631373126f5/header.jpg?t=1796838303",
+        "steam_appid": 2817120,
+        "steam_url": "https://store.steampowered.com/app/2817120/"
+      },
+      "created_at": "2026-12-09T22:28:36.485Z"
+    },
+    {
+      "id": "7ed4497bbe80",
+      "category": "industry",
+      "tldr": "Rumour: GTA 6 Online reportedly will not arrive until summer 2027 at the earliest.",
+      "why_it_matters": "Players wanting multiplayer should not expect GTA 6 Online soon after launch. Still unknown is whether the single-player game ships on the same schedule.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
+        "published_at": "2026-12-09T20:19:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T22:28:39.048Z"
+    },
+    {
+      "id": "a39d276b0e61",
+      "category": "release",
+      "tldr": "Salt and Sacrilege, the third Salt and Sanctuary title, has been announced for PS5 next year.",
+      "why_it_matters": "A 2D Soulslike with parry-heavy combat and a labyrinthine open world, so worth adding to your wishlist if you enjoy action games. Exact release date not yet announced.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Salt and Sacrilege",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
+        "published_at": "2026-12-09T20:00:32.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/be7e5d4b592c38f5e4b3ae6c6972166957ebf790/header.jpg?t=1796835842",
+        "steam_appid": 2784900,
+        "steam_url": "https://store.steampowered.com/app/2784900/"
+      },
+      "created_at": "2026-12-09T22:28:41.409Z"
+    },
     {
       "id": "034dcadb12ef",
       "category": "release",
@@ -201,6 +260,69 @@
       "created_at": "2026-12-09T19:26:08.745Z"
     },
     {
+      "id": "56aafa61dbac",
+      "category": "release",
+      "tldr": "Monster Chef, a roguelite hack-and-slash management game, is set to launch on PC via Steam in Q3 2027.",
+      "why_it_matters": "A PC release is confirmed for Q3 2027, so it is one to add to your wishlist. Further details on price and features are not yet known.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Monster Chef",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/monster-chef-launches-in-q3-2027",
+        "published_at": "2026-12-09T17:10:52.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3063720/0aa274635fb6de9b50c7594e4df0b4a9026723e2/header.jpg?t=1796835659",
+        "steam_appid": 3063720,
+        "steam_url": "https://store.steampowered.com/app/3063720/"
+      },
+      "created_at": "2026-12-09T22:28:46.598Z"
+    },
+    {
+      "id": "17e1c0d123e0",
+      "category": "release",
+      "tldr": "ustwo games has announced Hoot, a new owl adventure game for consoles and PC.",
+      "why_it_matters": "Players who enjoyed Monument Valley or Alba may want to wishlist Hoot. Release date and details are not yet known from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Hoot",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/ustwo-games-announces-owl-adventure-game-hoot-for-consoles-pc",
+        "published_at": "2026-12-09T17:04:55.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4536860/eb4ad2f170dff1159aa745751ad2206563faaeb2/header.jpg?t=1796835671",
+        "steam_appid": 4536860,
+        "steam_url": "https://store.steampowered.com/app/4536860/"
+      },
+      "created_at": "2026-12-09T22:28:50.440Z"
+    },
+    {
+      "id": "d5615b0d52fc",
+      "category": "release",
+      "tldr": "Don't Fret, a first-person psychological horror game, is now available on Xbox Series X|S.",
+      "why_it_matters": "A roughly 10-hour survival horror campaign with musical puzzles and a guitar protagonist, a fresh take for horror fans. Worth a look if you enjoy unusual, story-driven horror.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Don't Fret",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
+        "published_at": "2026-12-09T17:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796840995",
+        "steam_appid": 2716830,
+        "steam_url": "https://store.steampowered.com/app/2716830/"
+      },
+      "created_at": "2026-12-09T22:28:52.757Z"
+    },
+    {
       "id": "6bdd3153786c",
       "category": "release",
       "tldr": "Astro Bot is joining PlayStation Plus in time for Christmas.",
@@ -365,6 +487,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-09T14:00:48.887Z"
+    },
+    {
+      "id": "7760945d9f99",
+      "category": "release",
+      "tldr": "Grand Theft Auto 6 can now be played on Samsung TVs without owning a console.",
+      "why_it_matters": "Players without a console can now try the game through a Samsung TV, which may suit anyone who wants to play without buying new hardware.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+        "published_at": "2026-12-09T11:33:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T22:28:55.095Z"
     },
     {
       "id": "f54f76039e72",
@@ -1037,154 +1176,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-08T16:25:40.116Z"
-    },
-    {
-      "id": "c305d3890d60",
-      "category": "release",
-      "tldr": "Report: leaked screens purportedly show Aspyr's Knights of the Old Republic remake.",
-      "why_it_matters": "The screens are unconfirmed, so no release details are known yet. Fans of the original may want to watch for an official announcement from Aspyr.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Knights of the Old Republic",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-        "published_at": "2026-12-08T14:08:42.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T16:25:43.570Z"
-    },
-    {
-      "id": "388abc23fa86",
-      "category": "release",
-      "tldr": "Overwatch is getting a blind ability, a first for the game after years of failed attempts.",
-      "why_it_matters": "Players who enjoy Overwatch should expect a new mechanic that disrupts enemy aim. The summary gives no hero name or release date, so details remain unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Overwatch",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
-        "published_at": "2026-12-08T14:08:35.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
-        "steam_appid": 2357570,
-        "steam_url": "https://store.steampowered.com/app/2357570/"
-      },
-      "created_at": "2026-12-08T16:25:44.753Z"
-    },
-    {
-      "id": "223223410c62",
-      "category": "release",
-      "tldr": "A free beta of the Campaign Editor for Demeo x Dungeons & Dragons: Battlemarked is now available on PC.",
-      "why_it_matters": "Players who enjoy building their own adventures can now try the tool on PC. Details beyond the beta release are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Demeo x Dungeons & Dragons: Battlemarked",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/demeo-x-dungeons-dragons-battlemarked-campaign-editor-beta-now-available-on-pc",
-        "published_at": "2026-12-08T14:00:27.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124340/2c2c8a669cef63e8c46505bedda8fda57d559d71/header.jpg?t=1793778080",
-        "steam_appid": 3124340,
-        "steam_url": "https://store.steampowered.com/app/3124340/"
-      },
-      "created_at": "2026-12-08T16:25:45.770Z"
-    },
-    {
-      "id": "bb1df3ff82ee",
-      "category": "release",
-      "tldr": "Corpse Party II: Darkness Distortion gets a Switch 2 version and has moved its launch to July 22, 2027.",
-      "why_it_matters": "Players waiting on the horror title should note the delay and the added Switch 2 release; the summary does not give details on what changed beyond the date and platform.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Corpse Party II: Darkness Distortion",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027",
-        "published_at": "2026-12-08T13:25:06.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254990/header.jpg?t=1788901522",
-        "steam_appid": 3254990,
-        "steam_url": "https://store.steampowered.com/app/3254990/"
-      },
-      "created_at": "2026-12-08T13:37:30.021Z"
-    },
-    {
-      "id": "260a6bd8611c",
-      "category": "release",
-      "tldr": "Persona 4 Revival's Switch 2 version is delayed by three months, reportedly due to Unreal Engine features.",
-      "why_it_matters": "Switch 2 players will have to wait longer than Xbox, PlayStation and PC owners for Persona 4 Revival. Not yet clear whether the delay affects anything beyond launch timing.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Persona 4 Revival",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-        "published_at": "2026-12-08T13:04:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796774856",
-        "steam_appid": 2963950,
-        "steam_url": "https://store.steampowered.com/app/2963950/"
-      },
-      "created_at": "2026-12-09T14:01:03.542Z"
-    },
-    {
-      "id": "08691bfd1973",
-      "category": "release",
-      "tldr": "Helldivers 2 has received its Wings of Annihilation major update, bringing an Automaton armada invasion to Super Earth planets.",
-      "why_it_matters": "Players who love co-op shooters can jump in now, with new missions, enemies and larger, more destructible megacities to explore.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Helldivers 2",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
-        "published_at": "2026-12-08T13:01:09.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
-        "steam_appid": 553850,
-        "steam_url": "https://store.steampowered.com/app/553850/"
-      },
-      "created_at": "2026-12-08T13:37:34.820Z"
-    },
-    {
-      "id": "9efafe9b2b40",
-      "category": "release",
-      "tldr": "Helldivers 2 is getting a Dune-themed addition, according to Xbox Wire's announcement.",
-      "why_it_matters": "Helldivers 2 players can expect new Dune content, but the summary gives no release date, platforms or details of what is included, so specifics are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Helldivers 2",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/",
-        "published_at": "2026-12-08T13:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
-        "steam_appid": 553850,
-        "steam_url": "https://store.steampowered.com/app/553850/"
-      },
-      "created_at": "2026-12-08T13:37:35.769Z"
     }
   ]
 }

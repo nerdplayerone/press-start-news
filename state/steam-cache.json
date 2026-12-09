@@ -2363,5 +2363,41 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886550/35f076edb997c68080197f2219a2d020ae491e78/header.jpg?t=1796842685",
       "url": "https://store.steampowered.com/app/3886550/"
     }
+  },
+  "substrata": {
+    "at": "2026-12-09T22:28:58.868Z",
+    "match": {
+      "appid": 2817120,
+      "name": "Substrata",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2817120/9a339801cd5aa4e60abc2e2220ea4631373126f5/header.jpg?t=1796838303",
+      "url": "https://store.steampowered.com/app/2817120/"
+    }
+  },
+  "monster chef": {
+    "at": "2026-12-09T22:29:02.110Z",
+    "match": {
+      "appid": 3063720,
+      "name": "Monster Chef",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3063720/0aa274635fb6de9b50c7594e4df0b4a9026723e2/header.jpg?t=1796835659",
+      "url": "https://store.steampowered.com/app/3063720/"
+    }
+  },
+  "hoot": {
+    "at": "2026-12-09T22:29:04.898Z",
+    "match": {
+      "appid": 4536860,
+      "name": "Hoot",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4536860/eb4ad2f170dff1159aa745751ad2206563faaeb2/header.jpg?t=1796835671",
+      "url": "https://store.steampowered.com/app/4536860/"
+    }
+  },
+  "don t fret": {
+    "at": "2026-12-09T22:29:07.846Z",
+    "match": {
+      "appid": 2716830,
+      "name": "Don't Fret",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796840995",
+      "url": "https://store.steampowered.com/app/2716830/"
+    }
   }
 }
