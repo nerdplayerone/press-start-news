@@ -1,7 +1,100 @@
 {
-  "generated_at": "2026-12-09T08:10:27.201Z",
+  "generated_at": "2026-12-09T11:02:11.605Z",
   "version": 1,
   "cards": [
+    {
+      "id": "f54f76039e72",
+      "category": "release",
+      "tldr": "Building Relationships, a game about houses seeking romance, has slipped from 2026 to 2027.",
+      "why_it_matters": "Players wanting this quirky title should keep it on their wishlist, but expect a longer wait. The developer blamed underestimated development work for the delay.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Building Relationships",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
+        "published_at": "2026-12-09T10:57:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2666920/header.jpg?t=1793814142",
+        "steam_appid": 2666920,
+        "steam_url": "https://store.steampowered.com/app/2666920/"
+      },
+      "created_at": "2026-12-09T11:01:46.609Z"
+    },
+    {
+      "id": "5a1f9d4ea3af",
+      "category": "hardware",
+      "tldr": "Report: Nintendo's Switch 2 may use a neural upscaling technology called NDSR to improve game visuals.",
+      "why_it_matters": "Players may see sharper games and better performance on Switch 2 from this upscaling, though Nintendo has not yet announced it, so official details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+        "published_at": "2026-12-09T10:54:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T11:01:47.810Z"
+    },
+    {
+      "id": "7321279e996f",
+      "category": "release",
+      "tldr": "Ardenfall, a Morrowind-inspired RPG, is set to enter early access in January 2027.",
+      "why_it_matters": "Players wanting a Morrowind-style open RPG now have a dated early access release to watch. Platforms and price are not covered here.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Ardenfall",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+        "published_at": "2026-12-09T10:30:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154960/e5395b0ab67ba7477771edb19fe1b4427d783b0e/header.jpg?t=1796797698",
+        "steam_appid": 1154960,
+        "steam_url": "https://store.steampowered.com/app/1154960/"
+      },
+      "created_at": "2026-12-09T11:01:49.072Z"
+    },
+    {
+      "id": "ac8d1066fee4",
+      "category": "industry",
+      "tldr": "Sony has set a final deadline for publishers to order new PlayStation game discs.",
+      "why_it_matters": "Players who want physical copies may find fewer new releases on disc after the cutoff. Wait for digital sales or preorder physical copies early if you prefer discs.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/sony-gives-game-publishers-their-final-deadline-date-for-ordering-new-playstation-game-discs/",
+        "published_at": "2026-12-09T10:11:49.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T11:01:50.156Z"
+    },
+    {
+      "id": "4a4fd445bb8b",
+      "category": "hardware",
+      "tldr": "Report: Sony reportedly set 1st December 2027 as the last date for new PlayStation game disc orders.",
+      "why_it_matters": "After that date, new games may be digital only, so players wanting physical copies should buy or preorder discs before then. Sony has not confirmed the deadline.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+        "published_at": "2026-12-09T09:31:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T11:01:55.725Z"
+    },
     {
       "id": "a11b048e828e",
       "category": "release",
@@ -730,6 +823,27 @@
       "created_at": "2026-12-08T13:37:43.968Z"
     },
     {
+      "id": "778722c08aa3",
+      "category": "release",
+      "tldr": "Report: Leaked screenshots allegedly from a Knights of the Old Republic remake have surfaced online ahead of a rumoured reveal.",
+      "why_it_matters": "Nothing is confirmed yet, so treat the images as unverified. Worth watching The Game Awards for an official announcement, which could bring a release date or platforms.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars: Knights of the Old Republic",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+        "published_at": "2026-12-08T12:19:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
+        "steam_appid": 32370,
+        "steam_url": "https://store.steampowered.com/app/32370/"
+      },
+      "created_at": "2026-12-09T11:02:01.355Z"
+    },
+    {
       "id": "05494bc35a43",
       "category": "industry",
       "tldr": "Capcom says Onimusha: Way of the Sword has passed two million sales, and the series has topped 10 million overall.",
@@ -1085,121 +1199,6 @@
         "steam_url": "https://store.steampowered.com/app/2542020/"
       },
       "created_at": "2026-12-07T13:41:27.067Z"
-    },
-    {
-      "id": "069108f03c8c",
-      "category": "industry",
-      "tldr": "A former producer says many Doom developers did not fully know the trilogy's complex lore.",
-      "why_it_matters": "Players wanting the story behind the modern Doom games can expect it to be intricate, though details beyond this remark are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Doom",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/the-modern-doom-trilogys-lore-is-so-complex-that-many-of-its-developers-didt-even-know-it-former-producer-says/",
-        "published_at": "2026-12-07T12:11:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg?t=1750784856",
-        "steam_appid": 379720,
-        "steam_url": "https://store.steampowered.com/app/379720/"
-      },
-      "created_at": "2026-12-07T13:41:27.954Z"
-    },
-    {
-      "id": "f7e9c24174d7",
-      "category": "hardware",
-      "tldr": "Sony's official store lists new PlayStation 5 consoles as currently unavailable, with refurbished units taking pre-orders instead.",
-      "why_it_matters": "If you want a new PS5, expect no stock from Sony's own store right now. Refurbished units are the only option listed there, so check retailers before buying.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
-        "published_at": "2026-12-07T11:38:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T13:41:33.985Z"
-    },
-    {
-      "id": "f8379d7aed8f",
-      "category": "industry",
-      "tldr": "Bethesda reportedly flew a terminally ill Elder Scrolls fan to its studio to play an in-development Elder Scrolls 6.",
-      "why_it_matters": "The story is about a fan experience rather than a release, so nothing changes for buyers yet. The game's release timing and platforms remain unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Elder Scrolls 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
-        "published_at": "2026-12-07T11:24:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T13:41:35.036Z"
-    },
-    {
-      "id": "30bbaf228ea8",
-      "category": "industry",
-      "tldr": "NetherRealm boss Ed Boon confirms the next Mortal Kombat game will not be another reboot.",
-      "why_it_matters": "Fighting fans wanting a fresh start should not expect one from the next entry. Details about what it will be are still unknown, so wait for an official reveal.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
-        "published_at": "2026-12-07T11:23:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T13:41:37.081Z"
-    },
-    {
-      "id": "26aad57ac5d8",
-      "category": "release",
-      "tldr": "Nintendo has dated Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass for 16th December.",
-      "why_it_matters": "Players who own the Expansion Pass get more content next week, plus a free 1.2.0 update that adds a classic series character to play as.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Fire Emblem: Fortune's Weave",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
-        "published_at": "2026-12-07T11:22:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T13:41:37.938Z"
-    },
-    {
-      "id": "eede59ce6a8d",
-      "category": "release",
-      "tldr": "Star Wars Galactic Racer receives a free Speed Legends update with new racers, scenarios and private multiplayer lobbies.",
-      "why_it_matters": "Players get two new podracers, more racing scenarios and private lobbies at no cost. Paid DLC ships inspired by Solo and The Mandalorian are also available.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars: Galactic Racer",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
-        "published_at": "2026-12-07T10:27:36.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1791388584",
-        "steam_appid": 4078430,
-        "steam_url": "https://store.steampowered.com/app/4078430/"
-      },
-      "created_at": "2026-12-07T10:38:33.920Z"
     }
   ]
 }
