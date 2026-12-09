@@ -1,7 +1,96 @@
 {
-  "generated_at": "2026-12-09T14:01:13.907Z",
+  "generated_at": "2026-12-09T16:57:41.186Z",
   "version": 1,
   "cards": [
+    {
+      "id": "6bdd3153786c",
+      "category": "release",
+      "tldr": "Astro Bot is joining PlayStation Plus in time for Christmas.",
+      "why_it_matters": "Subscribers gain access to the platformer without buying it, so it is worth checking the PS Plus catalogue. Exact tier and date details are not in this report.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Astro Bot",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
+        "published_at": "2026-12-09T16:31:51.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T16:57:14.324Z"
+    },
+    {
+      "id": "6d42e0158647",
+      "category": "release",
+      "tldr": "PlayStation Plus Game Catalog for December adds Astro Bot, Mass Effect Legendary Edition and Dynasty Warriors: Origins.",
+      "why_it_matters": "Subscribers get three titles at no extra cost this month. Astro Bot and Mass Effect Legendary Edition are worth a look for players wanting a platformer or a sprawling RPG.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+        "published_at": "2026-12-09T16:30:34.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T16:57:15.579Z"
+    },
+    {
+      "id": "dd5c0eba2d95",
+      "category": "industry",
+      "tldr": "Overwatch developers say they still have a large backlog of ideas for new hero abilities after ten years.",
+      "why_it_matters": "Players can expect continued new hero abilities for Overwatch, though the summary gives no specific heroes, dates or changes yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Overwatch",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
+        "published_at": "2026-12-09T15:08:41.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
+        "steam_appid": 2357570,
+        "steam_url": "https://store.steampowered.com/app/2357570/"
+      },
+      "created_at": "2026-12-09T16:57:25.498Z"
+    },
+    {
+      "id": "f74fe7b39d22",
+      "category": "release",
+      "tldr": "New DokeV gameplay will premiere on December 16, with a teaser trailer also released.",
+      "why_it_matters": "Players interested in the open-world action adventure should watch the December 16 showing for the first real look at how it plays. Details beyond the premiere are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "DokeV",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16-teaser-trailer",
+        "published_at": "2026-12-09T14:24:52.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T16:57:26.617Z"
+    },
+    {
+      "id": "3fcf8f4726f6",
+      "category": "industry",
+      "tldr": "Sony has set a December 2027 deadline for publishers to order discs for new PlayStation games.",
+      "why_it_matters": "Players buying physical PlayStation games should know disc orders stop after this deadline, with production ending around January 2028. Digital purchases may become the main option afterwards.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+        "published_at": "2026-12-09T14:20:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T16:57:27.700Z"
+    },
     {
       "id": "eba461d478cc",
       "category": "release",
@@ -1102,95 +1191,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-08T01:37:50.909Z"
-    },
-    {
-      "id": "7d75e0d7e69a",
-      "category": "hardware",
-      "tldr": "Acer's Predator Atlas 8 handheld now costs $1,449 at Best Buy after its initial $1,299 stock sold out.",
-      "why_it_matters": "The launch price was a one-off that sold out fast, so the new $1,449 price is what buyers should expect. Hold off if the budget is tight.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-        "published_at": "2026-12-07T23:51:17.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T01:38:00.609Z"
-    },
-    {
-      "id": "90abe109c55f",
-      "category": "release",
-      "tldr": "Overwatch confirms a Fallout crossover arriving during its Season 6: Chasing Shadows, alongside a new robot detective hero.",
-      "why_it_matters": "A shooter fan may want to try the new season for the crossover and hero. Details like dates and what the crossover includes are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Overwatch",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-        "published_at": "2026-12-07T20:18:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
-        "steam_appid": 2357570,
-        "steam_url": "https://store.steampowered.com/app/2357570/"
-      },
-      "created_at": "2026-12-07T22:21:01.214Z"
-    },
-    {
-      "id": "d74ae2a04c56",
-      "category": "hardware",
-      "tldr": "The digital PS5 briefly returned to stock at Sony's PS Direct site at $599.99, then sold out again.",
-      "why_it_matters": "Supply is tight because of GTA VI demand, and retailers are charging above MSRP. Wait for a stock drop at the official price rather than paying a markup.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-        "published_at": "2026-12-07T19:04:46.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T19:43:48.482Z"
-    },
-    {
-      "id": "3d8624b8cea4",
-      "category": "release",
-      "tldr": "Thief: The Tarnished Mirror's developers considered a more old-school approach before choosing to showcase the remaster's capabilities.",
-      "why_it_matters": "Players who love stealth and immersive level design can expect a Thief project aiming to recapture the awe and discovery of the originals. Specific release details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Thief: The Tarnished Mirror",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
-        "published_at": "2026-12-07T19:01:15.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T19:43:49.950Z"
-    },
-    {
-      "id": "890c2123cf62",
-      "category": "hardware",
-      "tldr": "An opinion-style feature looks at why PC hardware makers keep adding extra accessories to their products.",
-      "why_it_matters": "Mostly a commentary piece, not news about a specific product. Players wanting cheaper, simpler peripherals may find the argument useful when choosing gear.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
-        "published_at": "2026-12-07T18:30:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T19:43:53.792Z"
     }
   ]
 }
