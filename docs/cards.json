@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:40:00.248Z",
+  "generated_at": "2026-12-09T04:50:38.497Z",
   "version": 1,
   "cards": [
     {
@@ -24,6 +24,27 @@
       "created_at": "2026-12-09T01:39:23.445Z"
     },
     {
+      "id": "88c3d1d6725d",
+      "category": "release",
+      "tldr": "Xplorite, an action adventure Metroidvania, is set to launch on March 18, 2027.",
+      "why_it_matters": "Players who enjoy Metroidvanias can add it to their wishlist now. The source does not give details on gameplay or price yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Xplorite",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/action-adventure-metroidvania-game-xplorite-launches-march-18-2027-for-ps5-xbox-series-switch-and-pc",
+        "published_at": "2026-12-09T01:22:45.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720230/43144ed95b8893766487ce3ef172617c3f3cfc3f/header.jpg?t=1796780144",
+        "steam_appid": 2720230,
+        "steam_url": "https://store.steampowered.com/app/2720230/"
+      },
+      "created_at": "2026-12-09T04:50:32.800Z"
+    },
+    {
       "id": "a68bf658f65f",
       "category": "release",
       "tldr": "Gunny Ascend, a roguelite puzzle game, is set to launch on Xbox Series, Switch and PC.",
@@ -43,6 +64,23 @@
         "steam_url": "https://store.steampowered.com/app/2886300/"
       },
       "created_at": "2026-12-09T01:39:26.315Z"
+    },
+    {
+      "id": "82d9b7fcf67b",
+      "category": "release",
+      "tldr": "Secret Mixture Studios has announced Under the Frozen Fate, a 2.5D Metroidvania for PC.",
+      "why_it_matters": "A steampunk Metroidvania for PC is worth wishlisting if you enjoy exploration-led action. Platforms beyond PC and a release date are not confirmed in the available details.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Under the Frozen Fate",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/steampunk-2-5d-metroidvania-under-the-frozen-fate-announced-for-pc",
+        "published_at": "2026-12-09T01:05:47.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T04:50:34.161Z"
     },
     {
       "id": "ae00277d839c",
@@ -1162,44 +1200,6 @@
         "steam_url": "https://store.steampowered.com/app/4078430/"
       },
       "created_at": "2026-12-07T10:38:33.920Z"
-    },
-    {
-      "id": "1f2be7fdf6ee",
-      "category": "release",
-      "tldr": "Skarven, a Half-Life inspired FPS set in an alternate Danish past, has been shown with plant beasts and folklore.",
-      "why_it_matters": "A linear, curated shooter with retro-futurist folklore is worth adding to your wishlist. No release date or platforms are mentioned yet, so the launch details are still unknown.",
-      "relevance": 5,
-      "confidence": "high",
-      "game_name": "Skarven",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
-        "published_at": "2026-12-06T22:58:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-07T01:38:32.286Z"
-    },
-    {
-      "id": "1c4d1b71c780",
-      "category": "release",
-      "tldr": "Who's Aller is a Y2K-styled, furry-themed creature collector that reworks turn-based combat in a tactical way.",
-      "why_it_matters": "If you like Pokemon-style collecting but want tactical fights, this one is worth a wishlist. Release details are still unknown from this story.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Who's Aller",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
-        "published_at": "2026-12-06T21:27:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615070/13764e6d4b91690fe50dbeb84a0f948d7720eb7a/header.jpg?t=1796439622",
-        "steam_appid": 5615070,
-        "steam_url": "https://store.steampowered.com/app/5615070/"
-      },
-      "created_at": "2026-12-06T22:03:31.687Z"
     }
   ]
 }
