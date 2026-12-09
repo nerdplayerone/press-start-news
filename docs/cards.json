@@ -1,7 +1,205 @@
 {
-  "generated_at": "2026-12-09T16:57:41.186Z",
+  "generated_at": "2026-12-09T19:26:32.163Z",
   "version": 1,
   "cards": [
+    {
+      "id": "034dcadb12ef",
+      "category": "release",
+      "tldr": "A Twin Peaks video game adaptation inspired by Dino Crisis and Resident Evil is in development.",
+      "why_it_matters": "A retro-inspired survival horror take on Twin Peaks could suit fans of classic Resident Evil-style games. Release details, platforms and dates are still unknown, so watch for an official reveal.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Twin Peaks",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+        "published_at": "2026-12-09T19:12:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T19:25:31.798Z"
+    },
+    {
+      "id": "b91ddf5049c9",
+      "category": "industry",
+      "tldr": "Day of the Devs: The Game Awards 2026 Edition showed 21 games, including seven world premieres.",
+      "why_it_matters": "A roundup of many titles, so check the full list for shooters or action games worth wishlisting. Specific names and details are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
+        "published_at": "2026-12-09T17:58:09.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T19:25:40.313Z"
+    },
+    {
+      "id": "010b346e3889",
+      "category": "release",
+      "tldr": "Salt and Sacrilege has been announced for PS5, Xbox Series, Switch 2, Switch and PC.",
+      "why_it_matters": "Ska Studios and Devoured Studios are behind it, and it is the third entry in the series. Check the platforms if you want it on your preferred console or PC.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Salt and Sacrilege",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
+        "published_at": "2026-12-09T17:57:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/be7e5d4b592c38f5e4b3ae6c6972166957ebf790/header.jpg?t=1796835842",
+        "steam_appid": 2784900,
+        "steam_url": "https://store.steampowered.com/app/2784900/"
+      },
+      "created_at": "2026-12-09T19:25:41.679Z"
+    },
+    {
+      "id": "bc79c29e04d6",
+      "category": "release",
+      "tldr": "Rhythm adventure game MR. RECORDS has a launch date of March 25, 2027.",
+      "why_it_matters": "It is due for PlayStation 5, Xbox Series, Switch 2 and PC, so a player who likes rhythm adventures can add it to their wishlist now.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "MR. RECORDS",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/mr-records-launches-march-25-2027",
+        "published_at": "2026-12-09T17:55:58.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3053470/ea19571dd209290bf2429b93d28564d0de2cb616/header.jpg?t=1796838837",
+        "steam_appid": 3053470,
+        "steam_url": "https://store.steampowered.com/app/3053470/"
+      },
+      "created_at": "2026-12-09T19:25:45.163Z"
+    },
+    {
+      "id": "0201e63f8cf4",
+      "category": "release",
+      "tldr": "Midnight Horde launches in Early Access on PC via Steam on February 15, 2027.",
+      "why_it_matters": "A roguelite action game with a dated PC Early Access launch, so wishlist it if you enjoy fast action runs. Full scope and price are still unknown from this summary.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Midnight Horde",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027",
+        "published_at": "2026-12-09T17:51:03.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864170/e894509c1117117aba51b89c9b187a315b773de1/header.jpg?t=1796840615",
+        "steam_appid": 864170,
+        "steam_url": "https://store.steampowered.com/app/864170/"
+      },
+      "created_at": "2026-12-09T19:25:47.791Z"
+    },
+    {
+      "id": "eb1a97100de2",
+      "category": "release",
+      "tldr": "Dogs vs. Robots, a chaotic online co-op game, has been announced for PC.",
+      "why_it_matters": "A new co-op game from Tender Claws is coming to PC, so it is worth adding to your wishlist. Release date and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Dogs vs. Robots",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc",
+        "published_at": "2026-12-09T17:37:22.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493330/51ade0c96db38480f9ef55d88d55e0dd7ecfad66/header.jpg?t=1796840535",
+        "steam_appid": 5493330,
+        "steam_url": "https://store.steampowered.com/app/5493330/"
+      },
+      "created_at": "2026-12-09T19:25:56.370Z"
+    },
+    {
+      "id": "145b92143164",
+      "category": "release",
+      "tldr": "Demi and the Fractured Dream has a set launch date of February 11, 2027.",
+      "why_it_matters": "A dated action adventure from a known release calendar is worth adding to your wishlist. Check the platform list and trailers before deciding on a purchase.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Demi and the Fractured Dream",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/demi-and-the-fractured-dream-launches-february-11-2027",
+        "published_at": "2026-12-09T17:25:41.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725710/e2d7133adcb26a70c9648cf7a83c67a0bfc2f4d1/header.jpg?t=1796842920",
+        "steam_appid": 1725710,
+        "steam_url": "https://store.steampowered.com/app/1725710/"
+      },
+      "created_at": "2026-12-09T19:26:02.761Z"
+    },
+    {
+      "id": "fa15ff3be660",
+      "category": "release",
+      "tldr": "Machinarium 2, a hand-drawn adventure game sequel, is set to launch in 2027 for PC.",
+      "why_it_matters": "A puzzle adventure rather than a shooter or action game, so it suits fans of the original and of hand-drawn indie titles. Watch the wishlist and storefront pages for details.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Machinarium 2",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027",
+        "published_at": "2026-12-09T17:22:52.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619280/18dc88dc16572e54aec9b105768bdf44138ea592/header.jpg?t=1796837224",
+        "steam_appid": 1619280,
+        "steam_url": "https://store.steampowered.com/app/1619280/"
+      },
+      "created_at": "2026-12-09T19:26:05.250Z"
+    },
+    {
+      "id": "1e3d407a3055",
+      "category": "release",
+      "tldr": "Twin Peaks: The Game has been announced for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "Players who enjoy retro-style adventure games can add it to their wishlist. Release date and pricing are still unknown from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Twin Peaks: The Game",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-09T17:19:35.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886550/35f076edb997c68080197f2219a2d020ae491e78/header.jpg?t=1796842685",
+        "steam_appid": 3886550,
+        "steam_url": "https://store.steampowered.com/app/3886550/"
+      },
+      "created_at": "2026-12-09T19:26:06.439Z"
+    },
+    {
+      "id": "5179362804b2",
+      "category": "hardware",
+      "tldr": "A 3D-printed foot-operated mouse called the FreeStep has been shown off for players with mobility issues.",
+      "why_it_matters": "Players with limited hand use may want to watch this accessibility device. Details on availability and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/",
+        "published_at": "2026-12-09T17:14:17.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T19:26:08.745Z"
+    },
     {
       "id": "6bdd3153786c",
       "category": "release",
@@ -987,210 +1185,6 @@
         "steam_url": "https://store.steampowered.com/app/553850/"
       },
       "created_at": "2026-12-08T13:37:35.769Z"
-    },
-    {
-      "id": "5a101cbe53d9",
-      "category": "release",
-      "tldr": "Valve has disabled Portal 2's co-op matchmaking after players reported a remote code execution exploit.",
-      "why_it_matters": "Avoid joining online co-op for now, as the exploit can spread malware. Watch for a security fix before returning to multiplayer, since no full fix has been announced yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Portal 2",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
-        "published_at": "2026-12-08T12:35:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
-        "steam_appid": 620,
-        "steam_url": "https://store.steampowered.com/app/620/"
-      },
-      "created_at": "2026-12-08T13:37:42.062Z"
-    },
-    {
-      "id": "3ef1a30e0a84",
-      "category": "hardware",
-      "tldr": "Report: A power supply brand has reportedly been fined by the Chinese government for faking efficiency certificates.",
-      "why_it_matters": "Players buying PSUs should check independent reviews and efficiency certification before buying, as the brand's specific name and products are not in this story.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
-        "published_at": "2026-12-08T12:34:05.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T13:37:43.038Z"
-    },
-    {
-      "id": "d6aaa2ff1f4d",
-      "category": "release",
-      "tldr": "Rockstar has released a third major patch for Grand Theft Auto 6, fixing autosave bugs and mission progress blockers.",
-      "why_it_matters": "Players stuck on key missions or losing progress to autosave issues should install the patch. Details on specific fixes beyond the summary are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-        "published_at": "2026-12-08T12:21:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T13:37:43.968Z"
-    },
-    {
-      "id": "778722c08aa3",
-      "category": "release",
-      "tldr": "Report: Leaked screenshots allegedly from a Knights of the Old Republic remake have surfaced online ahead of a rumoured reveal.",
-      "why_it_matters": "Nothing is confirmed yet, so treat the images as unverified. Worth watching The Game Awards for an official announcement, which could bring a release date or platforms.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars: Knights of the Old Republic",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-        "published_at": "2026-12-08T12:19:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
-        "steam_appid": 32370,
-        "steam_url": "https://store.steampowered.com/app/32370/"
-      },
-      "created_at": "2026-12-09T11:02:01.355Z"
-    },
-    {
-      "id": "05494bc35a43",
-      "category": "industry",
-      "tldr": "Capcom says Onimusha: Way of the Sword has passed two million sales, and the series has topped 10 million overall.",
-      "why_it_matters": "A strong sales milestone suggests more Onimusha is likely, so action fans may want to keep an eye on future announcements for the series.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Onimusha: Way of the Sword",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
-        "published_at": "2026-12-08T09:51:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
-        "steam_appid": 2638890,
-        "steam_url": "https://store.steampowered.com/app/2638890/"
-      },
-      "created_at": "2026-12-08T10:25:12.493Z"
-    },
-    {
-      "id": "88b35cb14ddb",
-      "category": "release",
-      "tldr": "Rumour: A Back 4 Blood 2 closed beta test has appeared on SteamDB.",
-      "why_it_matters": "A closed beta listing hints at a near-term test, but details are still unknown. Wishlist the game if you enjoy co-op zombie shooters, and watch for an official beta announcement.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Back 4 Blood 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
-        "published_at": "2026-12-08T05:51:17.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
-        },
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-08T07:40:11.155Z"
-    },
-    {
-      "id": "8ab5bc07565a",
-      "category": "industry",
-      "tldr": "Onimusha: Way of the Sword has sold over two million copies.",
-      "why_it_matters": "A strong sales milestone suggests more Onimusha content may follow, so action fans could watch for future announcements. Nothing here confirms new releases yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Onimusha: Way of the Sword",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
-        "published_at": "2026-12-08T02:15:52.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
-        "steam_appid": 2638890,
-        "steam_url": "https://store.steampowered.com/app/2638890/"
-      },
-      "created_at": "2026-12-08T04:26:28.676Z"
-    },
-    {
-      "id": "6f62e6d552ce",
-      "category": "release",
-      "tldr": "Ananta, an urban open-world RPG, is launching on PS5 on January 15, 2027, with new gameplay revealed.",
-      "why_it_matters": "A PS5 release date is now set, and the new trailer shows the martial arts system and city activities. Worth watching if you enjoy open-world action RPGs.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Ananta",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
-        "published_at": "2026-12-08T02:00:33.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/72a93e44443ca5a6178cad227d4889de6d84c160/header.jpg?t=1796695530",
-        "steam_appid": 4814120,
-        "steam_url": "https://store.steampowered.com/app/4814120/"
-      },
-      "created_at": "2026-12-08T04:26:30.788Z"
-    },
-    {
-      "id": "6bef66cf2f56",
-      "category": "hardware",
-      "tldr": "PlayStation Portal's latest system update is out, adding cloud streaming for child accounts and a redesigned quick menu.",
-      "why_it_matters": "Players with a PlayStation Portal can update now to get the new quick menu and child account cloud streaming. The summary is cut off, so other changes are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more",
-        "published_at": "2026-12-08T01:05:51.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T04:26:36.213Z"
-    },
-    {
-      "id": "6f11f97d9205",
-      "category": "hardware",
-      "tldr": "PlayStation Portal's latest system update adds cloud streaming support for child accounts and a redesigned quick menu.",
-      "why_it_matters": "Families using PlayStation Portal can now stream games on child accounts, which may suit shared households. The update is hardware-focused, so it matters most to Portal owners.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
-        "published_at": "2026-12-08T01:00:37.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T01:37:50.909Z"
     }
   ]
 }

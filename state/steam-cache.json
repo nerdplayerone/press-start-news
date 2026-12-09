@@ -2296,5 +2296,72 @@
   "dokev": {
     "at": "2026-12-09T16:57:41.180Z",
     "match": null
+  },
+  "twin peaks": {
+    "at": "2026-12-09T19:26:11.242Z",
+    "match": null
+  },
+  "salt and sacrilege": {
+    "at": "2026-12-09T19:26:14.115Z",
+    "match": {
+      "appid": 2784900,
+      "name": "Salt and Sacrilege",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/be7e5d4b592c38f5e4b3ae6c6972166957ebf790/header.jpg?t=1796835842",
+      "url": "https://store.steampowered.com/app/2784900/"
+    }
+  },
+  "mr records": {
+    "at": "2026-12-09T19:26:17.188Z",
+    "match": {
+      "appid": 3053470,
+      "name": "MR. RECORDS",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3053470/ea19571dd209290bf2429b93d28564d0de2cb616/header.jpg?t=1796838837",
+      "url": "https://store.steampowered.com/app/3053470/"
+    }
+  },
+  "midnight horde": {
+    "at": "2026-12-09T19:26:20.092Z",
+    "match": {
+      "appid": 864170,
+      "name": "Midnight Horde",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864170/e894509c1117117aba51b89c9b187a315b773de1/header.jpg?t=1796840615",
+      "url": "https://store.steampowered.com/app/864170/"
+    }
+  },
+  "dogs vs robots": {
+    "at": "2026-12-09T19:26:23.090Z",
+    "match": {
+      "appid": 5493330,
+      "name": "Dogs vs Robots",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493330/51ade0c96db38480f9ef55d88d55e0dd7ecfad66/header.jpg?t=1796840535",
+      "url": "https://store.steampowered.com/app/5493330/"
+    }
+  },
+  "demi and the fractured dream": {
+    "at": "2026-12-09T19:26:26.107Z",
+    "match": {
+      "appid": 1725710,
+      "name": "Demi and the Fractured Dream",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725710/e2d7133adcb26a70c9648cf7a83c67a0bfc2f4d1/header.jpg?t=1796842920",
+      "url": "https://store.steampowered.com/app/1725710/"
+    }
+  },
+  "machinarium 2": {
+    "at": "2026-12-09T19:26:29.088Z",
+    "match": {
+      "appid": 1619280,
+      "name": "Machinarium 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619280/18dc88dc16572e54aec9b105768bdf44138ea592/header.jpg?t=1796837224",
+      "url": "https://store.steampowered.com/app/1619280/"
+    }
+  },
+  "twin peaks the game": {
+    "at": "2026-12-09T19:26:32.159Z",
+    "match": {
+      "appid": 3886550,
+      "name": "Twin Peaks: The Game",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886550/35f076edb997c68080197f2219a2d020ae491e78/header.jpg?t=1796842685",
+      "url": "https://store.steampowered.com/app/3886550/"
+    }
   }
 }
