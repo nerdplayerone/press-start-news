@@ -1,7 +1,133 @@
 {
-  "generated_at": "2026-12-08T22:13:28.323Z",
+  "generated_at": "2026-12-09T01:40:00.248Z",
   "version": 1,
   "cards": [
+    {
+      "id": "a11b048e828e",
+      "category": "release",
+      "tldr": "Talaka, a fast-paced combat roguelite based on Afro-Brazilian mythology, launches on January 21, 2027.",
+      "why_it_matters": "A release date is now set for this action roguelite, so it is worth adding to your wishlist if you enjoy fast combat. Other details are limited in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Talaka",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027",
+        "published_at": "2026-12-09T01:29:21.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3815370/db4be2a0153394f0c463e5508d4a1fee44fe679a/header.jpg?t=1796770758",
+        "steam_appid": 3815370,
+        "steam_url": "https://store.steampowered.com/app/3815370/"
+      },
+      "created_at": "2026-12-09T01:39:23.445Z"
+    },
+    {
+      "id": "a68bf658f65f",
+      "category": "release",
+      "tldr": "Gunny Ascend, a roguelite puzzle game, is set to launch on Xbox Series, Switch and PC.",
+      "why_it_matters": "A dated launch for a roguelite puzzle game on PC and console. Worth a wishlist if you enjoy roguelites, though the summary gives few other details.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Gunny Ascend",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/gunny-ascend-launches-february-11-2027-for-xbox-series-switch-and-pc",
+        "published_at": "2026-12-09T01:07:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886300/0e10dbf6a8367c7fc7b528c516436ef202f8dd8b/header.jpg?t=1796493460",
+        "steam_appid": 2886300,
+        "steam_url": "https://store.steampowered.com/app/2886300/"
+      },
+      "created_at": "2026-12-09T01:39:26.315Z"
+    },
+    {
+      "id": "ae00277d839c",
+      "category": "release",
+      "tldr": "A demo for HYPERyuki: Snowboard Syndicate is now available on PC.",
+      "why_it_matters": "Players who enjoy Y2K-style extreme snowboarding can try the game before buying. The summary gives no price or full release date, so those details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "HYPERyuki: Snowboard Syndicate",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/hyperyuki-snowboard-syndicate-pc-demo-now-available",
+        "published_at": "2026-12-09T00:55:13.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082730/053cff42876a1db2105d7b44ec869c9072447eac/header.jpg?t=1793894517",
+        "steam_appid": 3082730,
+        "steam_url": "https://store.steampowered.com/app/3082730/"
+      },
+      "created_at": "2026-12-09T01:39:31.136Z"
+    },
+    {
+      "id": "19aa23deb4e4",
+      "category": "release",
+      "tldr": "Ragdoll Frog has announced Unrivaled Under The Sun, an anime-inspired beat 'em up RPG for PC.",
+      "why_it_matters": "A new action RPG for PC is announced, but release timing and other details are still unknown. Worth wishlisting if you enjoy beat 'em ups.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Unrivaled Under The Sun",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/anime-inspired-beat-em-up-rpg-unrivaled-under-the-sun-announced-for-pc",
+        "published_at": "2026-12-09T00:48:26.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564180/56ef805df1d783166994d54fcbfae31757400167/header.jpg?t=1796777656",
+        "steam_appid": 5564180,
+        "steam_url": "https://store.steampowered.com/app/5564180/"
+      },
+      "created_at": "2026-12-09T01:39:32.317Z"
+    },
+    {
+      "id": "618cac013784",
+      "category": "release",
+      "tldr": "SOPA: Tale of the Stolen Potato is set to launch on Switch on February 5, 2027.",
+      "why_it_matters": "A narrative adventure with a firm Switch date, published by PM Studios and developed by StudioBando. Worth adding to a wishlist if story-driven games appeal, otherwise safe to skip.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "SOPA: Tale of the Stolen Potato",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sopa-tale-of-the-stolen-potato-coming-to-switch-on-february-5-2027",
+        "published_at": "2026-12-09T00:22:27.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1935330/header.jpg?t=1774885526",
+        "steam_appid": 1935330,
+        "steam_url": "https://store.steampowered.com/app/1935330/"
+      },
+      "created_at": "2026-12-09T01:39:33.545Z"
+    },
+    {
+      "id": "021589f061b6",
+      "category": "release",
+      "tldr": "Teardown has added a new Rally mode, a destructible racing mode, in a recent update.",
+      "why_it_matters": "Fans of destruction-heavy games may want to try the new racing mode in Teardown. Details on how it plays are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Teardown",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
+        "published_at": "2026-12-08T22:55:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c96bb0c8ede0afc0c350f61c5dacf45720cf438a/header_alt_assets_8.jpg?t=1796734511",
+        "steam_appid": 1167630,
+        "steam_url": "https://store.steampowered.com/app/1167630/"
+      },
+      "created_at": "2026-12-09T01:39:36.931Z"
+    },
     {
       "id": "4defdf2f5086",
       "category": "release",
@@ -43,6 +169,23 @@
         "steam_url": "https://store.steampowered.com/app/3734220/"
       },
       "created_at": "2026-12-08T22:12:41.456Z"
+    },
+    {
+      "id": "be4c144508ab",
+      "category": "hardware",
+      "tldr": "Sony will stop producing PlayStation discs for new games from January 2028, with publisher orders due by December 2027.",
+      "why_it_matters": "If you buy physical PS5 games, buy the ones you want while discs are still available. Publishers can still release disc games after January 2028 if they order in time.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+        "published_at": "2026-12-08T20:34:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-09T01:39:41.004Z"
     },
     {
       "id": "d9a345794cb1",
@@ -1057,137 +1200,6 @@
         "steam_url": "https://store.steampowered.com/app/5615070/"
       },
       "created_at": "2026-12-06T22:03:31.687Z"
-    },
-    {
-      "id": "d0b1015890a1",
-      "category": "release",
-      "tldr": "Forager: Kingdoms, an incremental city-building spinoff of the survival idle game Forager, has been announced.",
-      "why_it_matters": "It moves the series into a god-like, city-building view with resource stockpiling. Fans of idle games may want to watch for release details, which are not yet confirmed here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Forager: Kingdoms",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
-        "published_at": "2026-12-06T18:10:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131420/00acf94c059eccc5945c28a10fb5c16d6012f01e/header.jpg?t=1796490662",
-        "steam_appid": 4131420,
-        "steam_url": "https://store.steampowered.com/app/4131420/"
-      },
-      "created_at": "2026-12-06T19:13:41.050Z"
-    },
-    {
-      "id": "c1cd56e33a7d",
-      "category": "release",
-      "tldr": "Subnautica 2's latest early access update adds a new chapter that PC Gamer calls the game's scariest so far.",
-      "why_it_matters": "Fans of survival and horror in Subnautica 2 have a new chapter to play. Details beyond the scare factor are still unknown from this summary alone.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Subnautica 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
-        "published_at": "2026-12-06T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
-        "steam_appid": 1962700,
-        "steam_url": "https://store.steampowered.com/app/1962700/"
-      },
-      "created_at": "2026-12-06T19:13:47.602Z"
-    },
-    {
-      "id": "70e1846afb48",
-      "category": "industry",
-      "tldr": "Nightdive says its System Shock 2 work helped it make the Thief: The Dark Project remaster faster.",
-      "why_it_matters": "Players wanting a remaster of the stealth classic can take this as a sign the team applied lessons from earlier work, though no release details are given yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief: The Dark Project",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
-        "published_at": "2026-12-06T15:04:07.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-06T19:13:49.146Z"
-    },
-    {
-      "id": "e832da779592",
-      "category": "release",
-      "tldr": "Nexon and IO DIVISION released a 20-minute Fareidolia gameplay demo with developer commentary at AGF 2026.",
-      "why_it_matters": "A long look at the actual gameplay is useful for judging whether Fareidolia is worth wishlisting. Release date and platforms are not covered in this update.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Fareidolia",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay",
-        "published_at": "2026-12-06T10:15:14.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-06T16:01:53.980Z"
-    },
-    {
-      "id": "c31f9957d583",
-      "category": "industry",
-      "tldr": "Thief: The Tarnished Mirror co-director calls continuing the series a privilege words cannot describe.",
-      "why_it_matters": "This is a mood piece from a developer, with no release date, platform or gameplay details given yet. Keep an eye out for official announcements before deciding whether to wishlist.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief: The Tarnished Mirror",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
-        "published_at": "2026-12-05T21:02:14.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-05T22:01:12.288Z"
-    },
-    {
-      "id": "12184772ea87",
-      "category": "release",
-      "tldr": "Thief remaster has made quality-of-life changes to its most controversial levels, without altering their layouts.",
-      "why_it_matters": "Players who found those levels frustrating may find them easier now, though the developers kept the original layouts intact. Worth a look if you're tempted to revisit the series.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Thief Remastered",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
-        "published_at": "2026-12-05T20:46:28.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-05T22:01:14.228Z"
-    },
-    {
-      "id": "232edf7ee946",
-      "category": "release",
-      "tldr": "Kitaria Fables 2 has a launch date of April 22, 2027.",
-      "why_it_matters": "Action RPG fans can mark the date on their calendar. Details on the rest of the game are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Kitaria Fables 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
-        "published_at": "2026-12-05T17:20:12.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471750/2be0cb250125ee594eb0cb2d4bd178ed19c3b5db/header.jpg?t=1796491647",
-        "steam_appid": 3471750,
-        "steam_url": "https://store.steampowered.com/app/3471750/"
-      },
-      "created_at": "2026-12-05T19:14:13.448Z"
     }
   ]
 }

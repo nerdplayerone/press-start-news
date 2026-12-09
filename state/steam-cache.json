@@ -2164,5 +2164,59 @@
   "meteora the race against spacetime": {
     "at": "2026-12-08T22:13:28.315Z",
     "match": null
+  },
+  "talaka": {
+    "at": "2026-12-09T01:39:45.044Z",
+    "match": {
+      "appid": 3815370,
+      "name": "Talaka",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3815370/db4be2a0153394f0c463e5508d4a1fee44fe679a/header.jpg?t=1796770758",
+      "url": "https://store.steampowered.com/app/3815370/"
+    }
+  },
+  "gunny ascend": {
+    "at": "2026-12-09T01:39:48.001Z",
+    "match": {
+      "appid": 2886300,
+      "name": "Gunny Ascend",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886300/0e10dbf6a8367c7fc7b528c516436ef202f8dd8b/header.jpg?t=1796493460",
+      "url": "https://store.steampowered.com/app/2886300/"
+    }
+  },
+  "hyperyuki snowboard syndicate": {
+    "at": "2026-12-09T01:39:51.152Z",
+    "match": {
+      "appid": 3082730,
+      "name": "HYPERyuki: Snowboard Syndicate ",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082730/053cff42876a1db2105d7b44ec869c9072447eac/header.jpg?t=1793894517",
+      "url": "https://store.steampowered.com/app/3082730/"
+    }
+  },
+  "unrivaled under the sun": {
+    "at": "2026-12-09T01:39:54.108Z",
+    "match": {
+      "appid": 5564180,
+      "name": "Unrivaled Under The Sun",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564180/56ef805df1d783166994d54fcbfae31757400167/header.jpg?t=1796777656",
+      "url": "https://store.steampowered.com/app/5564180/"
+    }
+  },
+  "sopa tale of the stolen potato": {
+    "at": "2026-12-09T01:39:57.047Z",
+    "match": {
+      "appid": 1935330,
+      "name": "SOPA - Tale of the Stolen Potato",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1935330/header.jpg?t=1774885526",
+      "url": "https://store.steampowered.com/app/1935330/"
+    }
+  },
+  "teardown": {
+    "at": "2026-12-09T01:40:00.244Z",
+    "match": {
+      "appid": 1167630,
+      "name": "Teardown",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c96bb0c8ede0afc0c350f61c5dacf45720cf438a/header_alt_assets_8.jpg?t=1796734511",
+      "url": "https://store.steampowered.com/app/1167630/"
+    }
   }
 }
