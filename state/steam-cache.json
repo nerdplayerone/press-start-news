@@ -2474,5 +2474,18 @@
   "star wars knights of the old republic remake": {
     "at": "2026-12-10T16:54:02.502Z",
     "match": null
+  },
+  "bioshock the collection": {
+    "at": "2026-12-10T19:48:37.857Z",
+    "match": null
+  },
+  "raiden fighters remix collection": {
+    "at": "2026-12-10T19:48:40.788Z",
+    "match": {
+      "appid": 4942400,
+      "name": "RAIDEN FIGHTERS REMIX COLLECTION",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/75eb68ba8a3148f641596eea707178ceda1e0786/header.jpg?t=1796891253",
+      "url": "https://store.steampowered.com/app/4942400/"
+    }
   }
 }

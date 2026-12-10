@@ -1,7 +1,100 @@
 {
-  "generated_at": "2026-12-10T16:54:02.506Z",
+  "generated_at": "2026-12-10T19:48:40.796Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d7dbf0ccfbf0",
+      "category": "release",
+      "tldr": "A free Legacy Edition update for BioShock: The Collection is now available, with the collection renamed.",
+      "why_it_matters": "If you own BioShock: The Collection, install the update to get the renamed version. Details beyond the title are still unknown, so check the publisher's notes for what changed.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "BioShock: The Collection",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
+        "published_at": "2026-12-10T19:09:48.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T19:47:59.527Z"
+    },
+    {
+      "id": "d79a509d8e96",
+      "category": "release",
+      "tldr": "Path of Exile 2 is leaving early access, with a release time published for each region.",
+      "why_it_matters": "Players wanting to jump in can check their regional launch time now. It is a free-to-play action RPG, so no purchase is needed to start.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Path of Exile 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
+        "published_at": "2026-12-10T18:37:05.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1796676081",
+        "steam_appid": 2694490,
+        "steam_url": "https://store.steampowered.com/app/2694490/"
+      },
+      "created_at": "2026-12-10T19:48:01.276Z"
+    },
+    {
+      "id": "ab4288bf52aa",
+      "category": "release",
+      "tldr": "Rockstar says it picked Florida for GTA 6 because the state offers a wide range of craziness.",
+      "why_it_matters": "Players wanting a feel for GTA 6's setting can take it as a hint at varied, chaotic locations. Nothing here confirms release timing or platforms.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
+        "published_at": "2026-12-10T17:23:13.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T19:48:14.669Z"
+    },
+    {
+      "id": "966875f519d5",
+      "category": "industry",
+      "tldr": "Housemarque's creative director explains why Saros was built without co-op, citing a wish to create something new.",
+      "why_it_matters": "Players wanting co-op should not expect it from Saros, but the studio's next direction is still unknown. Wait for details before assuming future projects will follow the same design.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Saros",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/housemarque-explains-why-saros-didnt-get-co-op-we-wanted-to-create-something-new/",
+        "published_at": "2026-12-10T17:09:53.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T19:48:16.563Z"
+    },
+    {
+      "id": "a8f10e6ffba5",
+      "category": "release",
+      "tldr": "Dawn of War 4 has received its first major patch, a week after launch, with fixes and improvements.",
+      "why_it_matters": "Players already in Dawn of War 4 should expect quicker rejoining of multiplayer matches and less input delay. Newcomers may find it a better time to pick up the game.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Warhammer 40,000: Dawn of War 4",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
+        "published_at": "2026-12-10T17:06:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
+        "steam_appid": 2272360,
+        "steam_url": "https://store.steampowered.com/app/2272360/"
+      },
+      "created_at": "2026-12-10T19:48:18.303Z"
+    },
     {
       "id": "bcb551e8ddeb",
       "category": "release",
@@ -334,6 +427,27 @@
         "steam_url": "https://store.steampowered.com/app/2073850/"
       },
       "created_at": "2026-12-10T10:57:18.408Z"
+    },
+    {
+      "id": "6ded90fce6f8",
+      "category": "release",
+      "tldr": "Raiden Fighters Remix Collection is set to launch on PC on December 24.",
+      "why_it_matters": "Shoot 'em up fans can note the December 24 PC date for this collection from publisher H2 Interactive and developer MOSS. Details beyond the launch date are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Raiden Fighters Remix Collection",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24",
+        "published_at": "2026-12-10T08:00:44.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/75eb68ba8a3148f641596eea707178ceda1e0786/header.jpg?t=1796891253",
+        "steam_appid": 4942400,
+        "steam_url": "https://store.steampowered.com/app/4942400/"
+      },
+      "created_at": "2026-12-10T19:48:32.450Z"
     },
     {
       "id": "0819b25eab06",
@@ -1048,124 +1162,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-09T11:01:55.725Z"
-    },
-    {
-      "id": "43845ba499bd",
-      "category": "release",
-      "tldr": "Arcade Archives 2 Space Chaser launches on December 10 for PlayStation 5, Xbox Series and Switch 2.",
-      "why_it_matters": "A retro arcade shooter re-release on current consoles, useful to add to a wishlist if you enjoy classic arcade-style shooting. Pricing and extra details are not covered in the summary.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Arcade Archives 2 Space Chaser",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/arcade-archives-space-chaser-launches-december-10",
-        "published_at": "2026-12-09T08:10:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T14:01:02.164Z"
-    },
-    {
-      "id": "a11b048e828e",
-      "category": "release",
-      "tldr": "Talaka, a fast-paced combat roguelite based on Afro-Brazilian mythology, launches on January 21, 2027.",
-      "why_it_matters": "A release date is now set for this action roguelite, so it is worth adding to your wishlist if you enjoy fast combat. Other details are limited in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Talaka",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027",
-        "published_at": "2026-12-09T01:29:21.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3815370/db4be2a0153394f0c463e5508d4a1fee44fe679a/header.jpg?t=1796770758",
-        "steam_appid": 3815370,
-        "steam_url": "https://store.steampowered.com/app/3815370/"
-      },
-      "created_at": "2026-12-09T01:39:23.445Z"
-    },
-    {
-      "id": "88c3d1d6725d",
-      "category": "release",
-      "tldr": "Xplorite, an action adventure Metroidvania, is set to launch on March 18, 2027.",
-      "why_it_matters": "Players who enjoy Metroidvanias can add it to their wishlist now. The source does not give details on gameplay or price yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Xplorite",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/action-adventure-metroidvania-game-xplorite-launches-march-18-2027-for-ps5-xbox-series-switch-and-pc",
-        "published_at": "2026-12-09T01:22:45.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720230/43144ed95b8893766487ce3ef172617c3f3cfc3f/header.jpg?t=1796780144",
-        "steam_appid": 2720230,
-        "steam_url": "https://store.steampowered.com/app/2720230/"
-      },
-      "created_at": "2026-12-09T04:50:32.800Z"
-    },
-    {
-      "id": "a68bf658f65f",
-      "category": "release",
-      "tldr": "Gunny Ascend, a roguelite puzzle game, is set to launch on Xbox Series, Switch and PC.",
-      "why_it_matters": "A dated launch for a roguelite puzzle game on PC and console. Worth a wishlist if you enjoy roguelites, though the summary gives few other details.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Gunny Ascend",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/gunny-ascend-launches-february-11-2027-for-xbox-series-switch-and-pc",
-        "published_at": "2026-12-09T01:07:39.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886300/0e10dbf6a8367c7fc7b528c516436ef202f8dd8b/header.jpg?t=1796493460",
-        "steam_appid": 2886300,
-        "steam_url": "https://store.steampowered.com/app/2886300/"
-      },
-      "created_at": "2026-12-09T01:39:26.315Z"
-    },
-    {
-      "id": "82d9b7fcf67b",
-      "category": "release",
-      "tldr": "Secret Mixture Studios has announced Under the Frozen Fate, a 2.5D Metroidvania for PC.",
-      "why_it_matters": "A steampunk Metroidvania for PC is worth wishlisting if you enjoy exploration-led action. Platforms beyond PC and a release date are not confirmed in the available details.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Under the Frozen Fate",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/steampunk-2-5d-metroidvania-under-the-frozen-fate-announced-for-pc",
-        "published_at": "2026-12-09T01:05:47.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T04:50:34.161Z"
-    },
-    {
-      "id": "ae00277d839c",
-      "category": "release",
-      "tldr": "A demo for HYPERyuki: Snowboard Syndicate is now available on PC.",
-      "why_it_matters": "Players who enjoy Y2K-style extreme snowboarding can try the game before buying. The summary gives no price or full release date, so those details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "HYPERyuki: Snowboard Syndicate",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/hyperyuki-snowboard-syndicate-pc-demo-now-available",
-        "published_at": "2026-12-09T00:55:13.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3082730/053cff42876a1db2105d7b44ec869c9072447eac/header.jpg?t=1793894517",
-        "steam_appid": 3082730,
-        "steam_url": "https://store.steampowered.com/app/3082730/"
-      },
-      "created_at": "2026-12-09T01:39:31.136Z"
     }
   ]
 }
