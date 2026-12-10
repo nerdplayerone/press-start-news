@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-10T02:02:58.194Z",
+  "generated_at": "2026-12-10T05:02:45.662Z",
   "version": 1,
   "cards": [
+    {
+      "id": "0819b25eab06",
+      "category": "release",
+      "tldr": "Silksong: Sea of Sorrow's release date is the subject of a PC Gamer piece, which suggests a likely timing.",
+      "why_it_matters": "The input gives no confirmed date or platforms, so the exact release timing is still unknown. Wishlist only once an official date is announced.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Silksong: Sea of Sorrow",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
+        "published_at": "2026-12-10T03:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T05:02:42.750Z"
+    },
     {
       "id": "d8fb70e5a093",
       "category": "release",
@@ -1159,27 +1176,6 @@
         "steam_url": "https://store.steampowered.com/app/4452700/"
       },
       "created_at": "2026-12-08T19:22:01.815Z"
-    },
-    {
-      "id": "1776672a8202",
-      "category": "release",
-      "tldr": "Publisher Untold Tales and developer VRESKI have announced downloadable content called The Reaper for The Hong Kong Massacre.",
-      "why_it_matters": "A new DLC is coming for a fast action shooter, so fans can add it to their wishlist. Release details and price are not yet confirmed in this announcement.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "The Hong Kong Massacre",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/the-hong-kong-massacre-dlc-the-reaper-announced",
-        "published_at": "2026-12-08T16:52:56.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/741510/header.jpg?t=1796745517",
-        "steam_appid": 741510,
-        "steam_url": "https://store.steampowered.com/app/741510/"
-      },
-      "created_at": "2026-12-08T19:22:06.523Z"
     }
   ]
 }
