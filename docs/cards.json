@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-10T08:21:52.173Z",
+  "generated_at": "2026-12-10T10:57:25.463Z",
   "version": 1,
   "cards": [
+    {
+      "id": "c99fd562fc67",
+      "category": "release",
+      "tldr": "Report: GTA 6's online mode may not launch until summer 2027 or later, according to a new claim.",
+      "why_it_matters": "A PC port is also rumoured for early 2027, so PC players may get the game before its online mode. Still unknown: confirmed dates for both.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
+        "published_at": "2026-12-10T10:47:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T10:57:11.812Z"
+    },
+    {
+      "id": "2bbeb170cd94",
+      "category": "release",
+      "tldr": "Report: A leaked trailer suggests the Star Wars KOTOR remake is coming to Xbox Game Pass.",
+      "why_it_matters": "The leak suggests the remake is no longer a PS5 exclusive. Players wanting it on Xbox could watch for official confirmation, but the platforms and date are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Star Wars: Knights of the Old Republic",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+        "published_at": "2026-12-10T10:14:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
+        "steam_appid": 32370,
+        "steam_url": "https://store.steampowered.com/app/32370/"
+      },
+      "created_at": "2026-12-10T10:57:16.002Z"
+    },
+    {
+      "id": "dde5f20664f3",
+      "category": "hardware",
+      "tldr": "Nvidia has launched Reflex 2 in The Finals, claiming up to 74% lower latency.",
+      "why_it_matters": "PC players who enjoy fast shooters can expect lower input lag in The Finals with Reflex 2. More supported games are hoped for, but none are named yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Finals",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+        "published_at": "2026-12-10T10:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659",
+        "steam_appid": 2073850,
+        "steam_url": "https://store.steampowered.com/app/2073850/"
+      },
+      "created_at": "2026-12-10T10:57:17.300Z"
+    },
+    {
+      "id": "3b2134b8c51c",
+      "category": "hardware",
+      "tldr": "Nvidia has released Reflex 2, its latency-reducing technology, starting with The Finals and expanding to all RTX GPUs.",
+      "why_it_matters": "Players on RTX cards gain access to lower-latency tech, though so far only The Finals supports it. Watch for other games adding support.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Finals",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+        "published_at": "2026-12-10T10:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659",
+        "steam_appid": 2073850,
+        "steam_url": "https://store.steampowered.com/app/2073850/"
+      },
+      "created_at": "2026-12-10T10:57:18.408Z"
+    },
     {
       "id": "0819b25eab06",
       "category": "release",
@@ -1108,78 +1188,6 @@
         "steam_url": "https://store.steampowered.com/app/620/"
       },
       "created_at": "2026-12-08T22:13:03.700Z"
-    },
-    {
-      "id": "cb2805b3c93e",
-      "category": "release",
-      "tldr": "Xbox Cloud Gaming now streams GTA VI to select Samsung smart TVs, with no console needed.",
-      "why_it_matters": "Players with a compatible Samsung TV can play GTA VI by streaming it, but they still need a copy of the game, a Bluetooth controller and fast internet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-        "published_at": "2026-12-08T18:14:38.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T19:21:47.634Z"
-    },
-    {
-      "id": "65ea47e02d40",
-      "category": "hardware",
-      "tldr": "Xbox Cloud Gaming now lets players run Grand Theft Auto VI on Samsung Smart TVs without a console.",
-      "why_it_matters": "Players with a Samsung Smart TV and a fast connection can play without buying a console, needing only a controller. Check the connection requirements before relying on cloud play.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
-        "published_at": "2026-12-08T18:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T19:21:50.173Z"
-    },
-    {
-      "id": "3bdf91b9a340",
-      "category": "industry",
-      "tldr": "Grasshopper Manufacture has filed a trademark for mecha series Remote Control Dandy, originally a 1999 PS1 game.",
-      "why_it_matters": "It could be a simple renewal or a new mecha game from Suda51, and nothing is confirmed yet. Worth watching for any announcement before deciding whether to care.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Remote Control Dandy",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/grasshopper-manufacture-has-filed-a-new-trademark-for-90s-mecha-series-remote-control-dandy-which-could-be-a-simple-renewal-or-a-new-mecha-game-from-suda51",
-        "published_at": "2026-12-08T17:03:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T19:22:00.584Z"
-    },
-    {
-      "id": "30da7f9fb0ef",
-      "category": "release",
-      "tldr": "Stage Tour is a rhythm game from former Guitar Hero veterans, reviewed as a triumphant return for plastic instrument fans.",
-      "why_it_matters": "Fans of plastic instrument rhythm games may want to check the review. Details on platforms, price and release timing are not covered in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Stage Tour",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/review/stage-tour-review/",
-        "published_at": "2026-12-08T17:00:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796740266",
-        "steam_appid": 4452700,
-        "steam_url": "https://store.steampowered.com/app/4452700/"
-      },
-      "created_at": "2026-12-08T19:22:01.815Z"
     }
   ]
 }

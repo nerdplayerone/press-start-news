@@ -2430,5 +2430,14 @@
   "silksong sea of sorrow": {
     "at": "2026-12-10T05:02:45.657Z",
     "match": null
+  },
+  "finals": {
+    "at": "2026-12-10T10:57:25.456Z",
+    "match": {
+      "appid": 2073850,
+      "name": "THE FINALS",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659",
+      "url": "https://store.steampowered.com/app/2073850/"
+    }
   }
 }
