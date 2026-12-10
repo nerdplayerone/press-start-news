@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-10T19:48:40.796Z",
+  "generated_at": "2026-12-10T22:33:28.760Z",
   "version": 1,
   "cards": [
+    {
+      "id": "f54683b29a7c",
+      "category": "industry",
+      "tldr": "Arkheron developer Bonfire Studios is attempting a final effort to save the game after announcing its closure.",
+      "why_it_matters": "Player numbers spiked after the closure news, but the details of the rescue effort are still unknown. Watch for an update on whether the game can continue.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Arkheron",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+        "published_at": "2026-12-10T19:55:01.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+        "steam_appid": 3333850,
+        "steam_url": "https://store.steampowered.com/app/3333850/"
+      },
+      "created_at": "2026-12-10T22:33:18.481Z"
+    },
     {
       "id": "d7dbf0ccfbf0",
       "category": "release",
@@ -159,27 +180,6 @@
       "created_at": "2026-12-10T16:53:25.219Z"
     },
     {
-      "id": "a3976d0bf313",
-      "category": "release",
-      "tldr": "007 First Light gets a free DLC called You Only Live Once with optional campaign permadeath.",
-      "why_it_matters": "It also adds a roguelite tactical challenge mode and weakness-detecting goggles, so action fans can try a harder, more replayable version of the game at no cost.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "007 First Light",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
-        "published_at": "2026-12-10T14:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
-        "steam_appid": 3768760,
-        "steam_url": "https://store.steampowered.com/app/3768760/"
-      },
-      "created_at": "2026-12-10T16:53:36.813Z"
-    },
-    {
       "id": "a8923b7d010e",
       "category": "hardware",
       "tldr": "Sony's new black PlayStation Portal in Japan has 128 GB of storage, with its purpose still unclear.",
@@ -302,13 +302,44 @@
         "url": "https://www.gematsu.com/2026/12/control-resonant-version-1-5-update-now-available-adds-photo-mode-narrative-focused-story-mode-and-more",
         "published_at": "2026-12-10T12:05:37.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/"
+        }
+      ],
       "image": {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
         "steam_appid": 3669870,
         "steam_url": "https://store.steampowered.com/app/3669870/"
       },
       "created_at": "2026-12-10T14:09:29.104Z"
+    },
+    {
+      "id": "d8255ad1a490",
+      "category": "release",
+      "tldr": "IO Interactive has released a free DLC called You Only Live Once for 007 First Light.",
+      "why_it_matters": "Players who already own 007 First Light can download the free expansion now. The summary gives no details on content, so what it adds is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "007 First Light",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/007-first-light-free-dlc-you-only-live-once-now-available",
+        "published_at": "2026-12-10T12:00:24.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
+        "steam_appid": 3768760,
+        "steam_url": "https://store.steampowered.com/app/3768760/"
+      },
+      "created_at": "2026-12-10T22:33:22.685Z"
     },
     {
       "id": "1c1ae8602d3e",
@@ -448,6 +479,23 @@
         "steam_url": "https://store.steampowered.com/app/4942400/"
       },
       "created_at": "2026-12-10T19:48:32.450Z"
+    },
+    {
+      "id": "69f1f767f749",
+      "category": "release",
+      "tldr": "A Microsoft Store page for a Knights of the Old Republic remake has appeared, with a trailer and screenshots.",
+      "why_it_matters": "The listing suggests the long-dormant remake may be returning. Players wanting it should watch for an official announcement, as the release details remain unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Star Wars: Knights of the Old Republic Remake",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
+        "published_at": "2026-12-10T06:08:16.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T22:33:24.323Z"
     },
     {
       "id": "0819b25eab06",
@@ -1128,40 +1176,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-09T11:01:50.156Z"
-    },
-    {
-      "id": "5c82cfbba5a7",
-      "category": "release",
-      "tldr": "Console Archives Front Line launches on PlayStation 5 and Switch 2 on December 10.",
-      "why_it_matters": "A retro-style archive release for PS5 and Switch 2 is on its way. Check the summary for a clearer date, since the source lists December 3 as the launch day.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Console Archives Front Line",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/console-archives-front-line-launches-december-10",
-        "published_at": "2026-12-09T10:10:49.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T14:00:59.790Z"
-    },
-    {
-      "id": "4a4fd445bb8b",
-      "category": "hardware",
-      "tldr": "Report: Sony reportedly set 1st December 2027 as the last date for new PlayStation game disc orders.",
-      "why_it_matters": "After that date, new games may be digital only, so players wanting physical copies should buy or preorder discs before then. Sony has not confirmed the deadline.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
-        "published_at": "2026-12-09T09:31:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T11:01:55.725Z"
     }
   ]
 }

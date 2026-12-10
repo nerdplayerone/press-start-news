@@ -2487,5 +2487,14 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/75eb68ba8a3148f641596eea707178ceda1e0786/header.jpg?t=1796891253",
       "url": "https://store.steampowered.com/app/4942400/"
     }
+  },
+  "arkheron": {
+    "at": "2026-12-10T22:33:28.753Z",
+    "match": {
+      "appid": 3333850,
+      "name": "Arkheron",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+      "url": "https://store.steampowered.com/app/3333850/"
+    }
   }
 }
