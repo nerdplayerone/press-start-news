@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-10T14:10:06.627Z",
+  "generated_at": "2026-12-10T16:54:02.506Z",
   "version": 1,
   "cards": [
+    {
+      "id": "bcb551e8ddeb",
+      "category": "release",
+      "tldr": "Remedy has released a major update for Control Resonant across PC, PS5 and Xbox Series X/S, plus a Steam demo.",
+      "why_it_matters": "Shooter fans can try the game through a Steam demo, and PS5 owners gain QSSR upscaling, a new Story Mode difficulty and Photo Mode.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Control Resonant",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+        "published_at": "2026-12-10T15:18:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
+        "steam_appid": 3669870,
+        "steam_url": "https://store.steampowered.com/app/3669870/"
+      },
+      "created_at": "2026-12-10T16:53:21.917Z"
+    },
+    {
+      "id": "61d4e605fd25",
+      "category": "release",
+      "tldr": "Remedy has released a Steam demo for Control Resonant alongside its 1.5 update, which adds new items and photo mode.",
+      "why_it_matters": "If you missed Control Resonant at launch, the demo lets you try its surreal action-RPG before buying. The update also adds items and photo mode for existing players.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Control Resonant",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+        "published_at": "2026-12-10T15:18:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
+        "steam_appid": 3669870,
+        "steam_url": "https://store.steampowered.com/app/3669870/"
+      },
+      "created_at": "2026-12-10T16:53:23.699Z"
+    },
+    {
+      "id": "1b7934f168d5",
+      "category": "industry",
+      "tldr": "War Fantasy, an upcoming game, is being discussed for blurring the line between military shooters and real-life war.",
+      "why_it_matters": "This is a discussion piece about an upcoming shooter, not a release or dated announcement, so there is nothing to wishlist yet. Platforms, date and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "War Fantasy",
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
+        "published_at": "2026-12-10T15:12:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657920/1fdf2641f610b451f1ec29d68f44c99699ba062d/header.jpg?t=1786841789",
+        "steam_appid": 4657920,
+        "steam_url": "https://store.steampowered.com/app/4657920/"
+      },
+      "created_at": "2026-12-10T16:53:25.219Z"
+    },
+    {
+      "id": "a3976d0bf313",
+      "category": "release",
+      "tldr": "007 First Light gets a free DLC called You Only Live Once with optional campaign permadeath.",
+      "why_it_matters": "It also adds a roguelite tactical challenge mode and weakness-detecting goggles, so action fans can try a harder, more replayable version of the game at no cost.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "007 First Light",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
+        "published_at": "2026-12-10T14:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
+        "steam_appid": 3768760,
+        "steam_url": "https://store.steampowered.com/app/3768760/"
+      },
+      "created_at": "2026-12-10T16:53:36.813Z"
+    },
     {
       "id": "a8923b7d010e",
       "category": "hardware",
@@ -96,6 +180,23 @@
       "created_at": "2026-12-10T14:09:20.635Z"
     },
     {
+      "id": "d45ffc1b5f60",
+      "category": "hardware",
+      "tldr": "Intel VP appears to confirm Nova Lake's compute tiles will use the newer 18A-P manufacturing process.",
+      "why_it_matters": "The process is said to deliver about 9% better performance at the same power, so PC builders may want to watch Nova Lake's launch timing and benchmarks.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
+        "published_at": "2026-12-10T12:40:05.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T16:53:42.077Z"
+    },
+    {
       "id": "407cd7dcb547",
       "category": "release",
       "tldr": "CONTROL Resonant version 1.5 update is now out, adding Photo Mode and a narrative-focused Story Mode.",
@@ -115,6 +216,44 @@
         "steam_url": "https://store.steampowered.com/app/3669870/"
       },
       "created_at": "2026-12-10T14:09:29.104Z"
+    },
+    {
+      "id": "1c1ae8602d3e",
+      "category": "release",
+      "tldr": "Marathon's Symbiosis update has launched, adding a PvE mode alongside its existing PvP and extraction gameplay.",
+      "why_it_matters": "Marathon is moving from a purely PvPvE extraction shooter toward catering to both PvE and PvP players, so shooter fans may want to check whether the new mode suits them.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
+        "published_at": "2026-12-10T11:52:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-10T16:53:43.645Z"
+    },
+    {
+      "id": "9658f77bdb9e",
+      "category": "release",
+      "tldr": "Report: Star Wars: Knights of the Old Republic Remake has leaked via the Microsoft Store, ahead of The Game Awards.",
+      "why_it_matters": "The leak reportedly includes screenshots and a trailer, so the game is closer to a public reveal. Players wanting details should wait for the official announcement at The Game Awards.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars: Knights of the Old Republic Remake",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
+        "published_at": "2026-12-10T11:04:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T16:53:49.151Z"
     },
     {
       "id": "c99fd562fc67",
@@ -1027,149 +1166,6 @@
         "steam_url": "https://store.steampowered.com/app/3082730/"
       },
       "created_at": "2026-12-09T01:39:31.136Z"
-    },
-    {
-      "id": "19aa23deb4e4",
-      "category": "release",
-      "tldr": "Ragdoll Frog has announced Unrivaled Under The Sun, an anime-inspired beat 'em up RPG for PC.",
-      "why_it_matters": "A new action RPG for PC is announced, but release timing and other details are still unknown. Worth wishlisting if you enjoy beat 'em ups.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Unrivaled Under The Sun",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/anime-inspired-beat-em-up-rpg-unrivaled-under-the-sun-announced-for-pc",
-        "published_at": "2026-12-09T00:48:26.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564180/56ef805df1d783166994d54fcbfae31757400167/header.jpg?t=1796777656",
-        "steam_appid": 5564180,
-        "steam_url": "https://store.steampowered.com/app/5564180/"
-      },
-      "created_at": "2026-12-09T01:39:32.317Z"
-    },
-    {
-      "id": "618cac013784",
-      "category": "release",
-      "tldr": "SOPA: Tale of the Stolen Potato is set to launch on Switch on February 5, 2027.",
-      "why_it_matters": "A narrative adventure with a firm Switch date, published by PM Studios and developed by StudioBando. Worth adding to a wishlist if story-driven games appeal, otherwise safe to skip.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "SOPA: Tale of the Stolen Potato",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/sopa-tale-of-the-stolen-potato-coming-to-switch-on-february-5-2027",
-        "published_at": "2026-12-09T00:22:27.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1935330/header.jpg?t=1774885526",
-        "steam_appid": 1935330,
-        "steam_url": "https://store.steampowered.com/app/1935330/"
-      },
-      "created_at": "2026-12-09T01:39:33.545Z"
-    },
-    {
-      "id": "021589f061b6",
-      "category": "release",
-      "tldr": "Teardown has added a new Rally mode, a destructible racing mode, in a recent update.",
-      "why_it_matters": "Fans of destruction-heavy games may want to try the new racing mode in Teardown. Details on how it plays are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Teardown",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
-        "published_at": "2026-12-08T22:55:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c96bb0c8ede0afc0c350f61c5dacf45720cf438a/header_alt_assets_8.jpg?t=1796734511",
-        "steam_appid": 1167630,
-        "steam_url": "https://store.steampowered.com/app/1167630/"
-      },
-      "created_at": "2026-12-09T01:39:36.931Z"
-    },
-    {
-      "id": "4defdf2f5086",
-      "category": "release",
-      "tldr": "Path of Exile 2 is set to leave early access later this week with its 1.0 patch.",
-      "why_it_matters": "Players who have been waiting for the full release can expect it this week. The summary does not cover specific changes, so details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Path of Exile 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-        "published_at": "2026-12-08T21:46:07.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1796676081",
-        "steam_appid": 2694490,
-        "steam_url": "https://store.steampowered.com/app/2694490/"
-      },
-      "created_at": "2026-12-08T22:12:39.124Z"
-    },
-    {
-      "id": "04726f2a62ec",
-      "category": "release",
-      "tldr": "Guns of Eschaton, an occult Western Soulslike FPS, has launched today.",
-      "why_it_matters": "A shooter-Soulslike with a bleak, apocalyptic Western look is out now, so FPS fans can try it immediately. The article does not yet say how well it plays.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Guns of Eschaton",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now",
-        "published_at": "2026-12-08T21:40:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796735503",
-        "steam_appid": 3734220,
-        "steam_url": "https://store.steampowered.com/app/3734220/"
-      },
-      "created_at": "2026-12-08T22:12:41.456Z"
-    },
-    {
-      "id": "be4c144508ab",
-      "category": "hardware",
-      "tldr": "Sony will stop producing PlayStation discs for new games from January 2028, with publisher orders due by December 2027.",
-      "why_it_matters": "If you buy physical PS5 games, buy the ones you want while discs are still available. Publishers can still release disc games after January 2028 if they order in time.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-        "published_at": "2026-12-08T20:34:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T01:39:41.004Z"
-    },
-    {
-      "id": "d9a345794cb1",
-      "category": "release",
-      "tldr": "Phasmophobia has launched a 42 Edgefield Road rework alongside customisation options and other additions.",
-      "why_it_matters": "Players who enjoy co-op ghost hunting can now experience the reworked Edgefield Road map and new customisation options. Anyone tempted to revisit the game should check what has changed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Phasmophobia",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
-        "published_at": "2026-12-08T20:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg?t=1794312564",
-        "steam_appid": 739630,
-        "steam_url": "https://store.steampowered.com/app/739630/"
-      },
-      "created_at": "2026-12-08T22:12:47.083Z"
     }
   ]
 }
