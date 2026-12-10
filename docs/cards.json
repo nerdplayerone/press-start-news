@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-09T22:29:07.855Z",
+  "generated_at": "2026-12-10T02:02:58.194Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d8fb70e5a093",
+      "category": "release",
+      "tldr": "Pixel art survival horror game Zero Hope has been announced for PC.",
+      "why_it_matters": "A side-scrolling survival horror game from the developer of Night Reverie, worth adding to your wishlist. Release details are not in the summary, so timing is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Zero Hope",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/pixel-art-survival-horror-game-zero-hope-announced-for-pc",
+        "published_at": "2026-12-10T00:55:51.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309720/43556b40777cdd5899f45773c58efbd38f2f5823/header.jpg?t=1796861704",
+        "steam_appid": 5309720,
+        "steam_url": "https://store.steampowered.com/app/5309720/"
+      },
+      "created_at": "2026-12-10T02:02:34.802Z"
+    },
+    {
+      "id": "e3b8df4e644a",
+      "category": "release",
+      "tldr": "Lost and Found: A This Bed We Made Story is now available on PlayStation 5.",
+      "why_it_matters": "PS5 players who missed the game earlier can now pick it up directly. The summary gives no further details, so features and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Lost & Found: A This Bed We Made Story",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/lost-found-a-this-bed-we-made-story-now-available-for-ps5",
+        "published_at": "2026-12-10T00:32:26.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333200/caf57de3c95418c29f8d3bfdc4e22e8bf87b9cd6/header.jpg?t=1786585491",
+        "steam_appid": 4333200,
+        "steam_url": "https://store.steampowered.com/app/4333200/"
+      },
+      "created_at": "2026-12-10T02:02:45.895Z"
+    },
+    {
+      "id": "f95f28162ec1",
+      "category": "release",
+      "tldr": "Kohana: The Northern Cry, a hand-drawn polar action adventure from French studio Souris-Lab, has been announced for PC.",
+      "why_it_matters": "A PC player who enjoys action adventures may want to wishlist it. Further details on gameplay and release timing are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Kohana: The Northern Cry",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/hand-drawn-polar-action-adventure-game-kohana-the-northern-cry-announced-for-pc",
+        "published_at": "2026-12-10T00:30:26.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060110/454810bc665ac577fbb6e5e8dce858bfe85a5f65/header.jpg?t=1796863052",
+        "steam_appid": 5060110,
+        "steam_url": "https://store.steampowered.com/app/5060110/"
+      },
+      "created_at": "2026-12-10T02:02:47.035Z"
+    },
+    {
+      "id": "b3bd3501022d",
+      "category": "industry",
+      "tldr": "City Connection has launched an irem Revival brand website and teased three upcoming games.",
+      "why_it_matters": "Retro-style shooter fans may want to watch this brand, though the three games are not yet named in the summary. Details are still unknown, so no action is needed yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/city-connection-launches-irem-revival-brand-teases-three-upcoming-games",
+        "published_at": "2026-12-09T23:19:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T02:02:49.387Z"
+    },
     {
       "id": "1d998662611c",
       "category": "release",
@@ -1100,82 +1180,6 @@
         "steam_url": "https://store.steampowered.com/app/741510/"
       },
       "created_at": "2026-12-08T19:22:06.523Z"
-    },
-    {
-      "id": "30007e26366b",
-      "category": "hardware",
-      "tldr": "Report: Samsung is reportedly raising DRAM prices by 20 percent, adding to rising hardware costs.",
-      "why_it_matters": "Higher memory prices could make PC upgrades and new builds more expensive, so players may want to plan purchases carefully. The timing and scope of the increase are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
-        "published_at": "2026-12-08T16:31:14.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T19:22:07.890Z"
-    },
-    {
-      "id": "02ed96a4e60a",
-      "category": "release",
-      "tldr": "The Precinct is coming to Switch 2 on December 17, according to the announcement.",
-      "why_it_matters": "Switch 2 owners who like action sandbox police games can now plan to play it from December 17. The summary gives no further detail on content, price or other platforms.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Precinct",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17",
-        "published_at": "2026-12-08T16:02:45.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/490110/header.jpg?t=1790692291",
-        "steam_appid": 490110,
-        "steam_url": "https://store.steampowered.com/app/490110/"
-      },
-      "created_at": "2026-12-08T16:25:28.788Z"
-    },
-    {
-      "id": "13e07ad33a2c",
-      "category": "industry",
-      "tldr": "Warframe's creative director says the game will stay unapologetically weird as it starts a new era.",
-      "why_it_matters": "Players who like Warframe can expect bold, unconventional design choices going forward. Specific changes, features and dates are not covered in this piece, so details remain unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warframe",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-        "published_at": "2026-12-08T15:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
-        "steam_appid": 230410,
-        "steam_url": "https://store.steampowered.com/app/230410/"
-      },
-      "created_at": "2026-12-08T16:25:33.274Z"
-    },
-    {
-      "id": "601a2c774ed9",
-      "category": "industry",
-      "tldr": "Square Enix is reviving its indie publishing arm, Square Enix Collective, for non-Japanese content after three years dormant.",
-      "why_it_matters": "Its first new contract publishing deal is BetaDwarf's action RPG Vaultbreakers, so it is worth keeping an eye on as a sign of what the label backs next.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
-        "published_at": "2026-12-08T14:19:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T16:25:40.116Z"
     }
   ]
 }
