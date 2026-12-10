@@ -1,7 +1,121 @@
 {
-  "generated_at": "2026-12-10T10:57:25.463Z",
+  "generated_at": "2026-12-10T14:10:06.627Z",
   "version": 1,
   "cards": [
+    {
+      "id": "a8923b7d010e",
+      "category": "hardware",
+      "tldr": "Sony's new black PlayStation Portal in Japan has 128 GB of storage, with its purpose still unclear.",
+      "why_it_matters": "Sony has only said the storage is for future functionality, so players should wait for details before deciding whether it matters to them.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/sonys-new-black-playstation-portal-in-japan-now-has-128-gb-of-storage-but-its-not-clear-what-for-yet/",
+        "published_at": "2026-12-10T14:02:04.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T14:09:05.608Z"
+    },
+    {
+      "id": "9ad3dfdbb0f1",
+      "category": "release",
+      "tldr": "Unrivaled Under The Sun, a beat 'em up with RPG elements, has been newly announced.",
+      "why_it_matters": "Players who enjoy action games can wishlist it. The summary suggests fighting skills grow through friendships and unusual training, but release details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Unrivaled Under The Sun",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
+        "published_at": "2026-12-10T13:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564180/56ef805df1d783166994d54fcbfae31757400167/header.jpg?t=1796777656",
+        "steam_appid": 5564180,
+        "steam_url": "https://store.steampowered.com/app/5564180/"
+      },
+      "created_at": "2026-12-10T14:09:10.246Z"
+    },
+    {
+      "id": "a616bd1ae682",
+      "category": "release",
+      "tldr": "Call of Juarez Gunslinger is free to claim on Steam, but only for a limited time.",
+      "why_it_matters": "Players who want the Western shooter for free should claim it before the offer ends on Friday. It is a celebration of Techland's 35th anniversary.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Call of Juarez Gunslinger",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/call-of-juarez-gunslinger-is-free-to-claim-on-steam-but-only-until-friday/",
+        "published_at": "2026-12-10T13:06:38.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+        "steam_appid": 204450,
+        "steam_url": "https://store.steampowered.com/app/204450/"
+      },
+      "created_at": "2026-12-10T14:09:11.561Z"
+    },
+    {
+      "id": "5223275e06d8",
+      "category": "release",
+      "tldr": "Part 2 of the free Gran Turismo 7 Spec IV update launches today, adding seven cars and Family Mode.",
+      "why_it_matters": "Players can now download the update for new cars, the returning Autumn Ring with new layouts, and a driving-learning mode. Fans of racing games should check it out.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Gran Turismo 7",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
+        "published_at": "2026-12-10T13:00:15.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T14:09:19.504Z"
+    },
+    {
+      "id": "aef3a2e56c49",
+      "category": "industry",
+      "tldr": "The Game Awards 2026 is taking place, with live coverage of reveals and announcements as they happen.",
+      "why_it_matters": "A live event with reveals likely, but specific announcements are still unknown from this summary. Check the live coverage for shooter and action game news worth wishlisting.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+        "published_at": "2026-12-10T12:55:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-10T14:09:20.635Z"
+    },
+    {
+      "id": "407cd7dcb547",
+      "category": "release",
+      "tldr": "CONTROL Resonant version 1.5 update is now out, adding Photo Mode and a narrative-focused Story Mode.",
+      "why_it_matters": "Action fans get new ways to play and revisit the game, with Story Mode suited to those wanting less combat. Details beyond the headline features are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "CONTROL Resonant",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/control-resonant-version-1-5-update-now-available-adds-photo-mode-narrative-focused-story-mode-and-more",
+        "published_at": "2026-12-10T12:05:37.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
+        "steam_appid": 3669870,
+        "steam_url": "https://store.steampowered.com/app/3669870/"
+      },
+      "created_at": "2026-12-10T14:09:29.104Z"
+    },
     {
       "id": "c99fd562fc67",
       "category": "release",
@@ -1056,138 +1170,6 @@
         "steam_url": "https://store.steampowered.com/app/739630/"
       },
       "created_at": "2026-12-08T22:12:47.083Z"
-    },
-    {
-      "id": "f09c49378de0",
-      "category": "release",
-      "tldr": "Cairn, a survival-climbing adventure from The Game Bakers, is coming to Xbox Series X|S and Xbox on PC.",
-      "why_it_matters": "Xbox players get access to Cairn in Spring 2027, so it is worth wishlisting if you enjoy unusual climbing adventures.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Cairn",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/08/cairn-is-coming-to-xbox-beautiful-survival-climber-adventure/",
-        "published_at": "2026-12-08T20:00:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header.jpg?t=1796726745",
-        "steam_appid": 1588550,
-        "steam_url": "https://store.steampowered.com/app/1588550/"
-      },
-      "created_at": "2026-12-08T22:12:48.341Z"
-    },
-    {
-      "id": "9751cf3e5a29",
-      "category": "release",
-      "tldr": "Payday: Aces High, a VR heist game, is coming to PS VR2 in early 2027.",
-      "why_it_matters": "PS VR2 owners who enjoy co-op heists get a solo or co-op option arriving early 2027. Players without PS VR2 can ignore it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Payday: Aces High",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
-        "published_at": "2026-12-08T19:54:06.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/payday-aces-high-coming-to-ps-vr2-in-early-2027"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3456660/4d8dca2e8d0c3850edebe5b327041c5b3cf178df/header.jpg?t=1795709628",
-        "steam_appid": 3456660,
-        "steam_url": "https://store.steampowered.com/app/3456660/"
-      },
-      "created_at": "2026-12-08T22:12:49.780Z"
-    },
-    {
-      "id": "c7df633305ed",
-      "category": "release",
-      "tldr": "FlatOut 4: Total Insanity VR is set to launch for PlayStation VR2 on December 15.",
-      "why_it_matters": "Players with PS VR2 get a dated VR off-road racer to add to their library. Shooter fans can skip it, but it is a destruction-racing option for VR owners.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "FlatOut 4: Total Insanity VR",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
-        "published_at": "2026-12-08T19:34:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844750/6fb522dd9b6cb94dbd9312abc74070aacb305974/header.jpg?t=1792780957",
-        "steam_appid": 3844750,
-        "steam_url": "https://store.steampowered.com/app/3844750/"
-      },
-      "created_at": "2026-12-08T22:12:54.119Z"
-    },
-    {
-      "id": "6f4cdc2f5053",
-      "category": "release",
-      "tldr": "Vampire Survivors is coming to Netflix's TV games lineup, streamed from the cloud with phone controls.",
-      "why_it_matters": "The Netflix Edition includes three expansions and supports up to four players, so it may suit a couch co-op session without a console purchase.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Vampire Survivors",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-        "published_at": "2026-12-08T19:23:46.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
-        "steam_appid": 1794680,
-        "steam_url": "https://store.steampowered.com/app/1794680/"
-      },
-      "created_at": "2026-12-08T22:12:55.349Z"
-    },
-    {
-      "id": "495ac526cc4f",
-      "category": "release",
-      "tldr": "METEORA: The Race Against Spacetime is set to launch in spring 2027.",
-      "why_it_matters": "A cosmic survival racing game with a spring 2027 window, so it is one to add to your wishlist. Platforms and price are not covered in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "METEORA: The Race Against Spacetime",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
-        "published_at": "2026-12-08T19:14:07.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-08T22:12:56.462Z"
-    },
-    {
-      "id": "f1b8257c37eb",
-      "category": "industry",
-      "tldr": "Valve has disabled Portal 2's Find a Friend matchmaking, reportedly due to a newly found Source engine exploit.",
-      "why_it_matters": "Players wanting to join friends through Find a Friend in Portal 2 may be unable to do so for now. Still unknown is how long the feature stays disabled.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Portal 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
-        "published_at": "2026-12-08T18:37:04.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
-        "steam_appid": 620,
-        "steam_url": "https://store.steampowered.com/app/620/"
-      },
-      "created_at": "2026-12-08T22:13:03.700Z"
     }
   ]
 }
