@@ -1,7 +1,58 @@
 {
-  "generated_at": "2026-12-11T10:57:39.865Z",
+  "generated_at": "2026-12-11T13:59:40.267Z",
   "version": 1,
   "cards": [
+    {
+      "id": "cf5fa85941b2",
+      "category": "release",
+      "tldr": "Rumour: The Witcher 4's latest trailer reportedly hints at a second cosmic collision of worlds, based on past lore.",
+      "why_it_matters": "Lore speculation only, with no confirmed details yet. Witcher fans may want to watch for official story info before the game's release.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books",
+        "published_at": "2026-12-11T13:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T13:58:53.370Z"
+    },
+    {
+      "id": "27c0b4ff7b50",
+      "category": "release",
+      "tldr": "Crystal Dynamics has revealed The Lord of the Rings: Legolas, a third-person origin story set against a dark lord.",
+      "why_it_matters": "A third-person action game built around Legolas is a new title to watch, though platforms, release date and cast are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Lord of the Rings: Legolas",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
+        "published_at": "2026-12-11T12:30:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T13:58:56.136Z"
+    },
+    {
+      "id": "e01899204a91",
+      "category": "release",
+      "tldr": "The Duskbloods, a FromSoftware multiplayer game, is getting a limited edition Switch 2 console, Collector's Edition and amiibo.",
+      "why_it_matters": "The game is due in March 2027, so fans wanting the bundle should watch for pre-order details. Price, pre-order timing and stock levels are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Duskbloods",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+        "published_at": "2026-12-11T11:53:42.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T13:59:01.143Z"
+    },
     {
       "id": "5bf551b7288d",
       "category": "release",
@@ -77,6 +128,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T04:56:41.813Z"
+    },
+    {
+      "id": "2779102327eb",
+      "category": "release",
+      "tldr": "A Knights of the Old Republic remake trailer confirms a 2027 release and day-one Xbox Game Pass availability.",
+      "why_it_matters": "Players who want a Star Wars RPG can add it to their wishlist now and plan around a 2027 launch on Game Pass, with no purchase needed on day one.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars Knights of the Old Republic Remake",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+        "published_at": "2026-12-11T04:02:53.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T13:59:13.919Z"
     },
     {
       "id": "d6fa7c69639f",
@@ -637,7 +705,12 @@
         "url": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
         "published_at": "2026-12-11T02:35:00.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/"
+        }
+      ],
       "image": null,
       "created_at": "2026-12-11T10:57:20.472Z"
     },
@@ -741,6 +814,48 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T10:57:25.949Z"
+    },
+    {
+      "id": "acc9e1937068",
+      "category": "release",
+      "tldr": "Exodus has a playable demo on Steam, offering one hour of play with a choice of character.",
+      "why_it_matters": "Players who want to try Exodus before buying can now sample an hour on Steam, including selecting which Jun to play as.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Exodus",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
+        "published_at": "2026-12-11T02:09:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
+        "steam_appid": 3230960,
+        "steam_url": "https://store.steampowered.com/app/3230960/"
+      },
+      "created_at": "2026-12-11T13:59:16.963Z"
+    },
+    {
+      "id": "2cab3c8c6e85",
+      "category": "release",
+      "tldr": "Capcom has announced a new Dead Rising game, the first in the series for 10 years.",
+      "why_it_matters": "Fans of zombie action games should note a new entry is coming, though the input gives no release date, platforms or gameplay details yet.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Dead Rising",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
+        "published_at": "2026-12-11T02:04:45.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427190/header.jpg?t=1788393982",
+        "steam_appid": 427190,
+        "steam_url": "https://store.steampowered.com/app/427190/"
+      },
+      "created_at": "2026-12-11T13:59:18.272Z"
     },
     {
       "id": "c75783ea3c1d",
@@ -1032,6 +1147,44 @@
       "created_at": "2026-12-11T02:00:28.970Z"
     },
     {
+      "id": "f70fb3c9e365",
+      "category": "release",
+      "tldr": "The BioShock remasters have been renamed BioShock Legacy Editions and gained new collectibles.",
+      "why_it_matters": "Players wanting BioShock on PC or console may find the updated Legacy Editions worth a look, with extra lore and quality-of-life tweaks. Details on platforms and pricing are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "BioShock",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
+        "published_at": "2026-12-10T23:11:34.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
+        "steam_appid": 4029400,
+        "steam_url": "https://store.steampowered.com/app/4029400/"
+      },
+      "created_at": "2026-12-11T13:59:29.846Z"
+    },
+    {
+      "id": "82cb24d3f055",
+      "category": "release",
+      "tldr": "Original BioShock trilogy receives an update adding collectible lore and quality of life improvements.",
+      "why_it_matters": "If you own any of the three original BioShock games, the update may improve them, but no release details are given. Worth checking your platform store for the update.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/the-original-three-bioshock-games-have-received-a-suspiciously-timed-update-that-adds-in-new-bits-of-collectible-lore-and-quality-of-life-improvements",
+        "published_at": "2026-12-10T19:57:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T13:59:35.196Z"
+    },
+    {
       "id": "f54683b29a7c",
       "category": "industry",
       "tldr": "Arkheron developer Bonfire Studios is attempting a final effort to save the game after announcing its closure.",
@@ -1068,162 +1221,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-10T19:47:59.527Z"
-    },
-    {
-      "id": "d79a509d8e96",
-      "category": "release",
-      "tldr": "Path of Exile 2 is leaving early access, with a release time published for each region.",
-      "why_it_matters": "Players wanting to jump in can check their regional launch time now. It is a free-to-play action RPG, so no purchase is needed to start.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Path of Exile 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
-        "published_at": "2026-12-10T18:37:05.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1796676081",
-        "steam_appid": 2694490,
-        "steam_url": "https://store.steampowered.com/app/2694490/"
-      },
-      "created_at": "2026-12-10T19:48:01.276Z"
-    },
-    {
-      "id": "ab4288bf52aa",
-      "category": "release",
-      "tldr": "Rockstar says it picked Florida for GTA 6 because the state offers a wide range of craziness.",
-      "why_it_matters": "Players wanting a feel for GTA 6's setting can take it as a hint at varied, chaotic locations. Nothing here confirms release timing or platforms.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-        "published_at": "2026-12-10T17:23:13.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T19:48:14.669Z"
-    },
-    {
-      "id": "966875f519d5",
-      "category": "industry",
-      "tldr": "Housemarque's creative director explains why Saros was built without co-op, citing a wish to create something new.",
-      "why_it_matters": "Players wanting co-op should not expect it from Saros, but the studio's next direction is still unknown. Wait for details before assuming future projects will follow the same design.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Saros",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/features/housemarque-explains-why-saros-didnt-get-co-op-we-wanted-to-create-something-new/",
-        "published_at": "2026-12-10T17:09:53.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T19:48:16.563Z"
-    },
-    {
-      "id": "a8f10e6ffba5",
-      "category": "release",
-      "tldr": "Dawn of War 4 has received its first major patch, a week after launch, with fixes and improvements.",
-      "why_it_matters": "Players already in Dawn of War 4 should expect quicker rejoining of multiplayer matches and less input delay. Newcomers may find it a better time to pick up the game.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Warhammer 40,000: Dawn of War 4",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
-        "published_at": "2026-12-10T17:06:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
-        "steam_appid": 2272360,
-        "steam_url": "https://store.steampowered.com/app/2272360/"
-      },
-      "created_at": "2026-12-10T19:48:18.303Z"
-    },
-    {
-      "id": "bcb551e8ddeb",
-      "category": "release",
-      "tldr": "Remedy has released a major update for Control Resonant across PC, PS5 and Xbox Series X/S, plus a Steam demo.",
-      "why_it_matters": "Shooter fans can try the game through a Steam demo, and PS5 owners gain QSSR upscaling, a new Story Mode difficulty and Photo Mode.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Control Resonant",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
-        "published_at": "2026-12-10T15:18:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
-        "steam_appid": 3669870,
-        "steam_url": "https://store.steampowered.com/app/3669870/"
-      },
-      "created_at": "2026-12-10T16:53:21.917Z"
-    },
-    {
-      "id": "61d4e605fd25",
-      "category": "release",
-      "tldr": "Remedy has released a Steam demo for Control Resonant alongside its 1.5 update, which adds new items and photo mode.",
-      "why_it_matters": "If you missed Control Resonant at launch, the demo lets you try its surreal action-RPG before buying. The update also adds items and photo mode for existing players.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Control Resonant",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
-        "published_at": "2026-12-10T15:18:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
-        "steam_appid": 3669870,
-        "steam_url": "https://store.steampowered.com/app/3669870/"
-      },
-      "created_at": "2026-12-10T16:53:23.699Z"
-    },
-    {
-      "id": "1b7934f168d5",
-      "category": "industry",
-      "tldr": "War Fantasy, an upcoming game, is being discussed for blurring the line between military shooters and real-life war.",
-      "why_it_matters": "This is a discussion piece about an upcoming shooter, not a release or dated announcement, so there is nothing to wishlist yet. Platforms, date and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "War Fantasy",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
-        "published_at": "2026-12-10T15:12:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657920/1fdf2641f610b451f1ec29d68f44c99699ba062d/header.jpg?t=1786841789",
-        "steam_appid": 4657920,
-        "steam_url": "https://store.steampowered.com/app/4657920/"
-      },
-      "created_at": "2026-12-10T16:53:25.219Z"
-    },
-    {
-      "id": "a8923b7d010e",
-      "category": "hardware",
-      "tldr": "Sony's new black PlayStation Portal in Japan has 128 GB of storage, with its purpose still unclear.",
-      "why_it_matters": "Sony has only said the storage is for future functionality, so players should wait for details before deciding whether it matters to them.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/sonys-new-black-playstation-portal-in-japan-now-has-128-gb-of-storage-but-its-not-clear-what-for-yet/",
-        "published_at": "2026-12-10T14:02:04.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T14:09:05.608Z"
     }
   ]
 }
