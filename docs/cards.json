@@ -1,7 +1,296 @@
 {
-  "generated_at": "2026-12-10T22:33:28.760Z",
+  "generated_at": "2026-12-11T02:00:49.976Z",
   "version": 1,
   "cards": [
+    {
+      "id": "c75783ea3c1d",
+      "category": "release",
+      "tldr": "Final Fantasy 7 Revelation has a new trailer showing its open world, with release set for April.",
+      "why_it_matters": "Action and RPG fans can note the April window and watch for more footage. The input gives no platform or price details, so those remain unknown for now.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Final Fantasy 7 Revelation",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/final-fantasy-7-revelation-gets-new-trailer-showing-off-the-open-world/",
+        "published_at": "2026-12-11T01:51:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
+        "steam_appid": 4354570,
+        "steam_url": "https://store.steampowered.com/app/4354570/"
+      },
+      "created_at": "2026-12-11T01:59:49.778Z"
+    },
+    {
+      "id": "44972e7b15f2",
+      "category": "release",
+      "tldr": "BioShock Memento Mori and a ground-up remake of the original BioShock were revealed at The Game Awards.",
+      "why_it_matters": "Memento Mori has no release window yet, so wishlist it and watch for dates. The BioShock remake is set for early 2028 on PS5, Xbox Series X/S and Steam.",
+      "relevance": 5,
+      "confidence": "high",
+      "game_name": "BioShock Memento Mori",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
+        "published_at": "2026-12-11T01:48:01.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/bioshock-memento-mori-announced"
+        },
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/bioshock-menento-mori-finally-revealed-at-the-game-awards/"
+        },
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-11T01:59:56.538Z"
+    },
+    {
+      "id": "2ccf7079c841",
+      "category": "release",
+      "tldr": "SHIFT UP and UNBOUND have announced LUFONA: Lior's Nocturne, a puzzle action adventure game.",
+      "why_it_matters": "It is coming to PS5, Xbox Series, Switch 2 and PC, so worth adding to your wishlist. Release date and further details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "LUFONA: Lior's Nocturne",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-puzzle-action-adventure-game-lufona-liors-nocturne-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-11T01:46:53.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924600/b819e082324cce3fb4000a93ce9f15e03b622947/header.jpg?t=1796950805",
+        "steam_appid": 4924600,
+        "steam_url": "https://store.steampowered.com/app/4924600/"
+      },
+      "created_at": "2026-12-11T02:00:00.741Z"
+    },
+    {
+      "id": "8f0d69d8cad8",
+      "category": "release",
+      "tldr": "Kingdom Hearts 4 has a new trailer showing a Haunted Mansion area, and Square Enix says release is late 2027.",
+      "why_it_matters": "A late 2027 window gives action fans time to plan, but the trailer only confirms a Haunted Mansion area, so the rest of the game is still largely unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Kingdom Hearts 4",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/kingdom-hearts-4-gets-a-new-trailer-showing-a-haunted-mansion-area/",
+        "published_at": "2026-12-11T01:46:18.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
+        "steam_appid": 3216600,
+        "steam_url": "https://store.steampowered.com/app/3216600/"
+      },
+      "created_at": "2026-12-11T02:00:01.768Z"
+    },
+    {
+      "id": "823964f62d34",
+      "category": "release",
+      "tldr": "SHIFT UP and UNBOUND have announced a new game called Codename: Rain.",
+      "why_it_matters": "Little else is confirmed yet, so details on genre, platforms and release timing are still unknown. Worth adding to a wishlist watch list for updates.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Codename: Rain",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-codename-rain",
+        "published_at": "2026-12-11T01:45:21.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T02:00:03.199Z"
+    },
+    {
+      "id": "3c559db9e38b",
+      "category": "release",
+      "tldr": "SHIFT UP and UNBOUND have announced Project Sanguis, a new game led by Shinji Mikami.",
+      "why_it_matters": "Mikami is known for survival horror, so horror fans should watch for further details. The summary is brief, so platforms and release timing remain unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Project Sanguis",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-shinji-mikami-led-project-sanguis",
+        "published_at": "2026-12-11T01:44:04.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T02:00:04.494Z"
+    },
+    {
+      "id": "4f2dbc02cdc8",
+      "category": "release",
+      "tldr": "Square Enix released a new Kingdom Hearts IV trailer during The Game Awards 2026 showcase.",
+      "why_it_matters": "Kingdom Hearts IV is a major action release, so keep it on your wishlist. Release date and platforms are still unknown from this coverage.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Kingdom Hearts IV",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/kingdom-hearts-iv-the-game-awards-2026-trailer",
+        "published_at": "2026-12-11T01:42:35.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
+        "steam_appid": 3216600,
+        "steam_url": "https://store.steampowered.com/app/3216600/"
+      },
+      "created_at": "2026-12-11T02:00:05.773Z"
+    },
+    {
+      "id": "eb582eeeadfd",
+      "category": "release",
+      "tldr": "Dead Rising Wreckoning has been announced for 2028, with Frank West returning as the protagonist.",
+      "why_it_matters": "Wishlist it now if you enjoy open-world zombie action, but the input gives no platforms, price or further details, so the wait will be long.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Dead Rising Wreckoning",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/dead-rising-wreckoning-announced-for-2028/",
+        "published_at": "2026-12-11T01:33:45.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T02:00:06.824Z"
+    },
+    {
+      "id": "d97afa03d778",
+      "category": "industry",
+      "tldr": "Manni L Perez won Best Performance at The Game Awards for playing Lucia in Grand Theft Auto 6.",
+      "why_it_matters": "A major award for GTA 6 signals strong acclaim, but the input gives no release date, platforms or gameplay details, so what to expect remains unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+        "published_at": "2026-12-11T01:26:06.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T02:00:09.955Z"
+    },
+    {
+      "id": "ec2ef87a5a27",
+      "category": "release",
+      "tldr": "The Witcher 4 has a new trailer featuring Geralt, and Lady Gaga is confirmed as part of its cast.",
+      "why_it_matters": "The Witcher 4 is set to release in 2028, so it is one to add to your wishlist now. Nothing else about its gameplay or platforms is confirmed yet.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/the-witcher-4-gets-a-trailer-featuring-geralt-and-confirming-that-lady-gaga-stars-in-it/",
+        "published_at": "2026-12-11T01:25:41.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-11T02:00:11.292Z"
+    },
+    {
+      "id": "615f3e9acad4",
+      "category": "release",
+      "tldr": "CD Projekt RED has released a new cinematic trailer for The Witcher IV, titled World on the Brink.",
+      "why_it_matters": "Fans get a fresh look at the game's story and world, though details beyond the trailer are still unknown. Worth keeping on your wishlist while you wait for more information.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "The Witcher IV",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-witcher-iv-world-on-the-brink-cinematic-trailer",
+        "published_at": "2026-12-11T01:22:52.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T02:00:13.074Z"
+    },
+    {
+      "id": "5e9b636b7c49",
+      "category": "release",
+      "tldr": "A BioShock remake has been announced for PS5, Xbox Series and PC, developed by Certain Affinity.",
+      "why_it_matters": "Players who enjoy story-driven shooters can add it to their wishlist. The launch date and other details are not yet clear from this announcement.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "BioShock",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bioshock-remake-announced-for-ps5-xbox-series-and-pc",
+        "published_at": "2026-12-11T01:18:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
+        "steam_appid": 4029400,
+        "steam_url": "https://store.steampowered.com/app/4029400/"
+      },
+      "created_at": "2026-12-11T02:00:14.777Z"
+    },
+    {
+      "id": "416beaf06961",
+      "category": "release",
+      "tldr": "Besiege Together, a four-player co-op version of the medieval destruction simulator Besiege, was revealed at The Game Awards.",
+      "why_it_matters": "Launches in late 2027, so it is one to wishlist now. Platforms, price and final co-op details are not yet announced.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Besiege Together",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+        "published_at": "2026-12-11T00:36:15.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
+        "steam_appid": 3352490,
+        "steam_url": "https://store.steampowered.com/app/3352490/"
+      },
+      "created_at": "2026-12-11T02:00:27.335Z"
+    },
+    {
+      "id": "53db8c6069e6",
+      "category": "release",
+      "tldr": "Besiege Together, a co-op castle-siege action game, has been announced for PC.",
+      "why_it_matters": "Co-op players who enjoy action and siege battles can add it to their wishlist. Release date and price are not yet known from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Besiege Together",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/co-op-castle-siege-game-besiege-together-announced-for-pc",
+        "published_at": "2026-12-11T00:35:41.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
+        "steam_appid": 3352490,
+        "steam_url": "https://store.steampowered.com/app/3352490/"
+      },
+      "created_at": "2026-12-11T02:00:28.970Z"
+    },
     {
       "id": "f54683b29a7c",
       "category": "industry",
@@ -913,269 +1202,6 @@
         "steam_url": "https://store.steampowered.com/app/2716830/"
       },
       "created_at": "2026-12-09T22:28:52.757Z"
-    },
-    {
-      "id": "6bdd3153786c",
-      "category": "release",
-      "tldr": "Astro Bot is joining PlayStation Plus in time for Christmas.",
-      "why_it_matters": "Subscribers gain access to the platformer without buying it, so it is worth checking the PS Plus catalogue. Exact tier and date details are not in this report.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Astro Bot",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
-        "published_at": "2026-12-09T16:31:51.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T16:57:14.324Z"
-    },
-    {
-      "id": "6d42e0158647",
-      "category": "release",
-      "tldr": "PlayStation Plus Game Catalog for December adds Astro Bot, Mass Effect Legendary Edition and Dynasty Warriors: Origins.",
-      "why_it_matters": "Subscribers get three titles at no extra cost this month. Astro Bot and Mass Effect Legendary Edition are worth a look for players wanting a platformer or a sprawling RPG.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-        "published_at": "2026-12-09T16:30:34.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T16:57:15.579Z"
-    },
-    {
-      "id": "dd5c0eba2d95",
-      "category": "industry",
-      "tldr": "Overwatch developers say they still have a large backlog of ideas for new hero abilities after ten years.",
-      "why_it_matters": "Players can expect continued new hero abilities for Overwatch, though the summary gives no specific heroes, dates or changes yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Overwatch",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
-        "published_at": "2026-12-09T15:08:41.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
-        "steam_appid": 2357570,
-        "steam_url": "https://store.steampowered.com/app/2357570/"
-      },
-      "created_at": "2026-12-09T16:57:25.498Z"
-    },
-    {
-      "id": "f74fe7b39d22",
-      "category": "release",
-      "tldr": "New DokeV gameplay will premiere on December 16, with a teaser trailer also released.",
-      "why_it_matters": "Players interested in the open-world action adventure should watch the December 16 showing for the first real look at how it plays. Details beyond the premiere are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "DokeV",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16-teaser-trailer",
-        "published_at": "2026-12-09T14:24:52.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T16:57:26.617Z"
-    },
-    {
-      "id": "3fcf8f4726f6",
-      "category": "industry",
-      "tldr": "Sony has set a December 2027 deadline for publishers to order discs for new PlayStation games.",
-      "why_it_matters": "Players buying physical PlayStation games should know disc orders stop after this deadline, with production ending around January 2028. Digital purchases may become the main option afterwards.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
-        "published_at": "2026-12-09T14:20:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T16:57:27.700Z"
-    },
-    {
-      "id": "eba461d478cc",
-      "category": "release",
-      "tldr": "Assetto Corsa Evo has added a free roam mode with recreated roads in Germany's Eifel region.",
-      "why_it_matters": "Sim racing fans can now drive beyond the Nürburgring Nordschleife on open roads. Not a shooter, but a notable driving update for action-minded players to try.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Assetto Corsa Evo",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
-        "published_at": "2026-12-09T13:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058630/69faf70b7cbaa0f576969a54d04e31dc238fa723/header_alt_assets_8.jpg?t=1796819011",
-        "steam_appid": 3058630,
-        "steam_url": "https://store.steampowered.com/app/3058630/"
-      },
-      "created_at": "2026-12-09T14:00:35.976Z"
-    },
-    {
-      "id": "bc4f4f1ac7f6",
-      "category": "release",
-      "tldr": "Report: Injustice 3 art and screenshots appear to have leaked ahead of a possible reveal at The Game Awards.",
-      "why_it_matters": "Injustice 3 is still unannounced, so no release details are known yet. Fighting game fans can watch for an official reveal, which may not come.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Injustice 3",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
-        "published_at": "2026-12-09T12:54:55.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up"
-        },
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-09T14:00:37.199Z"
-    },
-    {
-      "id": "6e77abfda9c7",
-      "category": "release",
-      "tldr": "Xenoblade Chronicles 3 Nintendo Switch 2 Edition has new content, and a guide explains how to access it.",
-      "why_it_matters": "If you own or plan to buy this edition, the guide shows how to reach the extra material. The summary gives no details of what the new content contains.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Xenoblade Chronicles 3",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
-        "published_at": "2026-12-09T12:13:53.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T14:00:42.301Z"
-    },
-    {
-      "id": "a6c7584431a3",
-      "category": "release",
-      "tldr": "Eurogamer publishes a long interview with Rockstar about how it made GTA 6, prompted by a debate over a backflip.",
-      "why_it_matters": "Offers background on Rockstar's development approach, though the excerpt gives no new release date or features to plan around. Worth a skim if you want the studio's thinking.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
-        "published_at": "2026-12-09T12:02:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T14:00:48.887Z"
-    },
-    {
-      "id": "7760945d9f99",
-      "category": "release",
-      "tldr": "Grand Theft Auto 6 can now be played on Samsung TVs without owning a console.",
-      "why_it_matters": "Players without a console can now try the game through a Samsung TV, which may suit anyone who wants to play without buying new hardware.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
-        "published_at": "2026-12-09T11:33:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T22:28:55.095Z"
-    },
-    {
-      "id": "f54f76039e72",
-      "category": "release",
-      "tldr": "Building Relationships, a game about houses seeking romance, has slipped from 2026 to 2027.",
-      "why_it_matters": "Players wanting this quirky title should keep it on their wishlist, but expect a longer wait. The developer blamed underestimated development work for the delay.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Building Relationships",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
-        "published_at": "2026-12-09T10:57:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2666920/header.jpg?t=1793814142",
-        "steam_appid": 2666920,
-        "steam_url": "https://store.steampowered.com/app/2666920/"
-      },
-      "created_at": "2026-12-09T11:01:46.609Z"
-    },
-    {
-      "id": "5a1f9d4ea3af",
-      "category": "hardware",
-      "tldr": "Report: Nintendo's Switch 2 may use a neural upscaling technology called NDSR to improve game visuals.",
-      "why_it_matters": "Players may see sharper games and better performance on Switch 2 from this upscaling, though Nintendo has not yet announced it, so official details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
-        "published_at": "2026-12-09T10:54:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T11:01:47.810Z"
-    },
-    {
-      "id": "7321279e996f",
-      "category": "release",
-      "tldr": "Ardenfall, a Morrowind-inspired RPG, is set to enter early access in January 2027.",
-      "why_it_matters": "Players wanting a Morrowind-style open RPG now have a dated early access release to watch. Platforms and price are not covered here.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Ardenfall",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
-        "published_at": "2026-12-09T10:30:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154960/e5395b0ab67ba7477771edb19fe1b4427d783b0e/header.jpg?t=1796797698",
-        "steam_appid": 1154960,
-        "steam_url": "https://store.steampowered.com/app/1154960/"
-      },
-      "created_at": "2026-12-09T11:01:49.072Z"
-    },
-    {
-      "id": "ac8d1066fee4",
-      "category": "industry",
-      "tldr": "Sony has set a final deadline for publishers to order new PlayStation game discs.",
-      "why_it_matters": "Players who want physical copies may find fewer new releases on disc after the cutoff. Wait for digital sales or preorder physical copies early if you prefer discs.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/sony-gives-game-publishers-their-final-deadline-date-for-ordering-new-playstation-game-discs/",
-        "published_at": "2026-12-09T10:11:49.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T11:01:50.156Z"
     }
   ]
 }
