@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-11T19:45:40.541Z",
+  "generated_at": "2026-12-11T22:25:30.147Z",
   "version": 1,
   "cards": [
+    {
+      "id": "6e8211aaede0",
+      "category": "release",
+      "tldr": "Gallipoli has added a free Hanna Expedition update, moving the fighting to the flooded Tigris marshes.",
+      "why_it_matters": "Free for existing owners on Xbox Series X|S and PC, so current players can jump in without buying anything new. Worth a look for fans of the war shooter.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Gallipoli",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
+        "published_at": "2026-12-11T20:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065940/3ee3f9540ec1100225c9e3ab2f4028c133b0f226/header.jpg?t=1796723290",
+        "steam_appid": 3065940,
+        "steam_url": "https://store.steampowered.com/app/3065940/"
+      },
+      "created_at": "2026-12-11T22:25:06.247Z"
+    },
+    {
+      "id": "e764a43777df",
+      "category": "release",
+      "tldr": "Resident Evil Requiem is discounted to half price on several platforms for a few more hours.",
+      "why_it_matters": "Players waiting for a sale can pick up the game now at $34.99 before the offer ends at 8:00PM ET. Story DLC is due in March 2027.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Resident Evil Requiem",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+        "published_at": "2026-12-11T20:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+        "steam_appid": 3764200,
+        "steam_url": "https://store.steampowered.com/app/3764200/"
+      },
+      "created_at": "2026-12-11T22:25:08.778Z"
+    },
     {
       "id": "a58e7e8455e6",
       "category": "release",
@@ -737,6 +779,23 @@
       "created_at": "2026-12-11T19:45:00.721Z"
     },
     {
+      "id": "f03c9524de58",
+      "category": "release",
+      "tldr": "Sony and Firesprite have released a new trailer for horror game Until Dawn 2, focusing on Yoona's nightmare.",
+      "why_it_matters": "A story-driven horror sequel with a new trailer, though no release details are given here. Worth adding to a wishlist if you enjoy narrative horror; release timing is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Until Dawn 2",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/until-dawn-2-yoonas-nightmare-trailer",
+        "published_at": "2026-12-11T03:01:13.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T22:25:17.949Z"
+    },
+    {
       "id": "e1a7463606b4",
       "category": "release",
       "tldr": "Sundown, a science-fiction western card duelling game, has been announced for PC.",
@@ -951,6 +1010,10 @@
         {
           "outlet": "PC Gamer",
           "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/"
+        },
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/"
         }
       ],
       "image": null,
@@ -1153,69 +1216,6 @@
         "steam_url": "https://store.steampowered.com/app/3230960/"
       },
       "created_at": "2026-12-11T16:50:23.420Z"
-    },
-    {
-      "id": "2cab3c8c6e85",
-      "category": "release",
-      "tldr": "Capcom has announced a new Dead Rising game, the first in the series for 10 years.",
-      "why_it_matters": "Fans of zombie action games should note a new entry is coming, though the input gives no release date, platforms or gameplay details yet.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Dead Rising",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
-        "published_at": "2026-12-11T02:04:45.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427190/header.jpg?t=1788393982",
-        "steam_appid": 427190,
-        "steam_url": "https://store.steampowered.com/app/427190/"
-      },
-      "created_at": "2026-12-11T13:59:18.272Z"
-    },
-    {
-      "id": "141dcb5c11bc",
-      "category": "release",
-      "tldr": "Deep Silver and 4A Games released a new Metro 2039 trailer during the Game Awards showcase.",
-      "why_it_matters": "A new Metro entry is worth watching for shooter fans. The trailer uses real in-game footage transferred to 35mm film, but release details are not covered here.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Metro 2039",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards",
-        "published_at": "2026-12-11T01:52:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6998fb70f896b0f155061de0b472a8262bd06ef9/header.jpg?t=1796980775",
-        "steam_appid": 2590240,
-        "steam_url": "https://store.steampowered.com/app/2590240/"
-      },
-      "created_at": "2026-12-11T16:50:24.868Z"
-    },
-    {
-      "id": "c75783ea3c1d",
-      "category": "release",
-      "tldr": "Final Fantasy 7 Revelation has a new trailer showing its open world, with release set for April.",
-      "why_it_matters": "Action and RPG fans can note the April window and watch for more footage. The input gives no platform or price details, so those remain unknown for now.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Final Fantasy 7 Revelation",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/final-fantasy-7-revelation-gets-new-trailer-showing-off-the-open-world/",
-        "published_at": "2026-12-11T01:51:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
-        "steam_appid": 4354570,
-        "steam_url": "https://store.steampowered.com/app/4354570/"
-      },
-      "created_at": "2026-12-11T01:59:49.778Z"
     }
   ]
 }
