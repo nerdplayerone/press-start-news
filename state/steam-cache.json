@@ -2716,5 +2716,59 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6998fb70f896b0f155061de0b472a8262bd06ef9/header.jpg?t=1796980775",
       "url": "https://store.steampowered.com/app/2590240/"
     }
+  },
+  "super animal royale": {
+    "at": "2026-12-11T19:45:25.484Z",
+    "match": {
+      "appid": 843380,
+      "name": "Super Animal Royale",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/56bd5baa509441fb10735b4489ba43ce12f71e3c/header_alt_assets_24.jpg?t=1796752112",
+      "url": "https://store.steampowered.com/app/843380/"
+    }
+  },
+  "witchfire": {
+    "at": "2026-12-11T19:45:28.484Z",
+    "match": {
+      "appid": 3156770,
+      "name": "Witchfire",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
+      "url": "https://store.steampowered.com/app/3156770/"
+    }
+  },
+  "forza horizon 6": {
+    "at": "2026-12-11T19:45:31.553Z",
+    "match": {
+      "appid": 2483190,
+      "name": "Forza Horizon 6",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1796963323",
+      "url": "https://store.steampowered.com/app/2483190/"
+    }
+  },
+  "nakwon last paradise": {
+    "at": "2026-12-11T19:45:34.472Z",
+    "match": {
+      "appid": 2582960,
+      "name": "NAKWON: LAST PARADISE",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582960/bc08e9d47d7d2233680aa09e63eacf3b5384f2a5/header.jpg?t=1796958678",
+      "url": "https://store.steampowered.com/app/2582960/"
+    }
+  },
+  "sundown": {
+    "at": "2026-12-11T19:45:37.507Z",
+    "match": {
+      "appid": 4316620,
+      "name": "SUNDOWN",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4316620/96a2412253044df384eb3a579e288da22f5c1106/header.jpg?t=1796948518",
+      "url": "https://store.steampowered.com/app/4316620/"
+    }
+  },
+  "dungeons of dusk": {
+    "at": "2026-12-11T19:45:40.534Z",
+    "match": {
+      "appid": 4176460,
+      "name": "Dungeons of DUSK",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4176460/c25e95a903027c7d2a4cfbe21aa569c31b083ce8/header.jpg?t=1796159021",
+      "url": "https://store.steampowered.com/app/4176460/"
+    }
   }
 }

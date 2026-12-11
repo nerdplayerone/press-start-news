@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-11T16:50:30.676Z",
+  "generated_at": "2026-12-11T19:45:40.541Z",
   "version": 1,
   "cards": [
+    {
+      "id": "a58e7e8455e6",
+      "category": "release",
+      "tldr": "Super Animal Royale is getting a competitive mode shaped by its community tournaments.",
+      "why_it_matters": "Players who enjoy competitive battle royale play may want to watch for the mode's release details, which are not yet confirmed in this piece.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Super Animal Royale",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/",
+        "published_at": "2026-12-11T18:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/56bd5baa509441fb10735b4489ba43ce12f71e3c/header_alt_assets_24.jpg?t=1796752112",
+        "steam_appid": 843380,
+        "steam_url": "https://store.steampowered.com/app/843380/"
+      },
+      "created_at": "2026-12-11T19:44:40.947Z"
+    },
+    {
+      "id": "0d5af0401e85",
+      "category": "release",
+      "tldr": "Witchfire, an RPG shooter after more than three years in early access, is set to launch in February.",
+      "why_it_matters": "A shooter with RPG elements leaving early access is worth a wishlist check. Details on platforms and price are still unknown from this story.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Witchfire",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
+        "published_at": "2026-12-11T17:29:05.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
+        "steam_appid": 3156770,
+        "steam_url": "https://store.steampowered.com/app/3156770/"
+      },
+      "created_at": "2026-12-11T19:44:42.298Z"
+    },
+    {
+      "id": "7e7ae2e9e502",
+      "category": "release",
+      "tldr": "A demo for sci-fi RPG Exodus is now out, and it feels very much like Mass Effect.",
+      "why_it_matters": "If you enjoyed Mass Effect, the Exodus demo is worth trying to see if its style suits you. The full release date and platforms are not yet covered here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Exodus",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
+        "published_at": "2026-12-11T17:25:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
+        "steam_appid": 3230960,
+        "steam_url": "https://store.steampowered.com/app/3230960/"
+      },
+      "created_at": "2026-12-11T19:44:45.780Z"
+    },
+    {
+      "id": "0ae1af5e9bee",
+      "category": "release",
+      "tldr": "From has announced Armored Core Prisoner's Vigil, the seventh mainline entry in the mech combat series.",
+      "why_it_matters": "Set in a sealed, class-divided world with co-op and manual aiming, it is a shooter-adjacent mech game worth wishlisting. Release details are not yet announced.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Armored Core Prisoner's Vigil",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+        "published_at": "2026-12-11T17:09:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
+        "steam_appid": 4413800,
+        "steam_url": "https://store.steampowered.com/app/4413800/"
+      },
+      "created_at": "2026-12-11T19:44:47.153Z"
+    },
     {
       "id": "fb16432e93d2",
       "category": "release",
@@ -18,6 +102,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T16:49:37.562Z"
+    },
+    {
+      "id": "bd627164f22d",
+      "category": "release",
+      "tldr": "Xbox Wire's weekly preview lists new games coming to Xbox consoles, PC and Game Pass for December 14 to 18.",
+      "why_it_matters": "Check the full list for any shooter or action game you want to wishlist or pick up that week, since release dates may still change.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+        "published_at": "2026-12-11T15:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T19:44:53.203Z"
     },
     {
       "id": "c2f18fe7754c",
@@ -223,6 +324,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T13:59:13.919Z"
+    },
+    {
+      "id": "2378e1e29923",
+      "category": "release",
+      "tldr": "Forza Horizon 6 is getting an expansion called Racers Paradise, announced by Xbox Game Studios and Playground Games.",
+      "why_it_matters": "Racing fans wanting more Forza Horizon 6 content have a new expansion to watch for. Release details, price and platforms are still unknown from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Forza Horizon 6",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced",
+        "published_at": "2026-12-11T04:00:55.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1796963323",
+        "steam_appid": 2483190,
+        "steam_url": "https://store.steampowered.com/app/2483190/"
+      },
+      "created_at": "2026-12-11T19:44:57.603Z"
     },
     {
       "id": "d6fa7c69639f",
@@ -592,6 +714,48 @@
         "steam_url": "https://store.steampowered.com/app/3225710/"
       },
       "created_at": "2026-12-11T10:57:03.724Z"
+    },
+    {
+      "id": "e4e788a695b1",
+      "category": "release",
+      "tldr": "A closed beta test for NAKWON: LAST PARADISE is set for March 10 to 14, 2027.",
+      "why_it_matters": "A third-person multiplayer zombie survival game is entering beta testing, so players interested in co-op survival can note the dates. Details on platforms and access requirements are not yet confirmed.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "NAKWON: LAST PARADISE",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/nakwon-last-paradise-beta-test-set-for-march-10-to-14-2027",
+        "published_at": "2026-12-11T03:08:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582960/bc08e9d47d7d2233680aa09e63eacf3b5384f2a5/header.jpg?t=1796958678",
+        "steam_appid": 2582960,
+        "steam_url": "https://store.steampowered.com/app/2582960/"
+      },
+      "created_at": "2026-12-11T19:45:00.721Z"
+    },
+    {
+      "id": "e1a7463606b4",
+      "category": "release",
+      "tldr": "Sundown, a science-fiction western card duelling game, has been announced for PC.",
+      "why_it_matters": "It is a card-based duelling game rather than a shooter or action title, so it suits players who enjoy deckbuilders. Release timing and other details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Sundown",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sci-fi-western-card-dueler-sundown-announced-for-pc",
+        "published_at": "2026-12-11T02:59:03.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4316620/96a2412253044df384eb3a579e288da22f5c1106/header.jpg?t=1796948518",
+        "steam_appid": 4316620,
+        "steam_url": "https://store.steampowered.com/app/4316620/"
+      },
+      "created_at": "2026-12-11T19:45:06.089Z"
     },
     {
       "id": "c42a4528736d",
@@ -1052,172 +1216,6 @@
         "steam_url": "https://store.steampowered.com/app/4354570/"
       },
       "created_at": "2026-12-11T01:59:49.778Z"
-    },
-    {
-      "id": "44972e7b15f2",
-      "category": "release",
-      "tldr": "BioShock Memento Mori and a ground-up remake of the original BioShock were revealed at The Game Awards.",
-      "why_it_matters": "Memento Mori has no release window yet, so wishlist it and watch for dates. The BioShock remake is set for early 2028 on PS5, Xbox Series X/S and Steam.",
-      "relevance": 5,
-      "confidence": "high",
-      "game_name": "BioShock Memento Mori",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
-        "published_at": "2026-12-11T01:48:01.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/bioshock-memento-mori-announced"
-        },
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/bioshock-menento-mori-finally-revealed-at-the-game-awards/"
-        },
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-11T01:59:56.538Z"
-    },
-    {
-      "id": "2ccf7079c841",
-      "category": "release",
-      "tldr": "SHIFT UP and UNBOUND have announced LUFONA: Lior's Nocturne, a puzzle action adventure game.",
-      "why_it_matters": "It is coming to PS5, Xbox Series, Switch 2 and PC, so worth adding to your wishlist. Release date and further details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "LUFONA: Lior's Nocturne",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-puzzle-action-adventure-game-lufona-liors-nocturne-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-11T01:46:53.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924600/b819e082324cce3fb4000a93ce9f15e03b622947/header.jpg?t=1796950805",
-        "steam_appid": 4924600,
-        "steam_url": "https://store.steampowered.com/app/4924600/"
-      },
-      "created_at": "2026-12-11T02:00:00.741Z"
-    },
-    {
-      "id": "8f0d69d8cad8",
-      "category": "release",
-      "tldr": "Kingdom Hearts 4 has a new trailer showing a Haunted Mansion area, and Square Enix says release is late 2027.",
-      "why_it_matters": "A late 2027 window gives action fans time to plan, but the trailer only confirms a Haunted Mansion area, so the rest of the game is still largely unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Kingdom Hearts 4",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/kingdom-hearts-4-gets-a-new-trailer-showing-a-haunted-mansion-area/",
-        "published_at": "2026-12-11T01:46:18.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
-        "steam_appid": 3216600,
-        "steam_url": "https://store.steampowered.com/app/3216600/"
-      },
-      "created_at": "2026-12-11T02:00:01.768Z"
-    },
-    {
-      "id": "823964f62d34",
-      "category": "release",
-      "tldr": "SHIFT UP and UNBOUND have announced a new game called Codename: Rain.",
-      "why_it_matters": "Little else is confirmed yet, so details on genre, platforms and release timing are still unknown. Worth adding to a wishlist watch list for updates.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Codename: Rain",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-codename-rain",
-        "published_at": "2026-12-11T01:45:21.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T02:00:03.199Z"
-    },
-    {
-      "id": "3c559db9e38b",
-      "category": "release",
-      "tldr": "SHIFT UP and UNBOUND have announced Project Sanguis, a new game led by Shinji Mikami.",
-      "why_it_matters": "Mikami is known for survival horror, so horror fans should watch for further details. The summary is brief, so platforms and release timing remain unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Project Sanguis",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-shinji-mikami-led-project-sanguis",
-        "published_at": "2026-12-11T01:44:04.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T02:00:04.494Z"
-    },
-    {
-      "id": "4f2dbc02cdc8",
-      "category": "release",
-      "tldr": "Square Enix released a new Kingdom Hearts IV trailer during The Game Awards 2026 showcase.",
-      "why_it_matters": "Kingdom Hearts IV is a major action release, so keep it on your wishlist. Release date and platforms are still unknown from this coverage.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Kingdom Hearts IV",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/kingdom-hearts-iv-the-game-awards-2026-trailer",
-        "published_at": "2026-12-11T01:42:35.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
-        "steam_appid": 3216600,
-        "steam_url": "https://store.steampowered.com/app/3216600/"
-      },
-      "created_at": "2026-12-11T02:00:05.773Z"
-    },
-    {
-      "id": "eb582eeeadfd",
-      "category": "release",
-      "tldr": "Dead Rising Wreckoning has been announced for 2028, with Frank West returning as the protagonist.",
-      "why_it_matters": "Wishlist it now if you enjoy open-world zombie action, but the input gives no platforms, price or further details, so the wait will be long.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Dead Rising Wreckoning",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/dead-rising-wreckoning-announced-for-2028/",
-        "published_at": "2026-12-11T01:33:45.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T02:00:06.824Z"
-    },
-    {
-      "id": "d97afa03d778",
-      "category": "industry",
-      "tldr": "Manni L Perez won Best Performance at The Game Awards for playing Lucia in Grand Theft Auto 6.",
-      "why_it_matters": "A major award for GTA 6 signals strong acclaim, but the input gives no release date, platforms or gameplay details, so what to expect remains unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto 6",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
-        "published_at": "2026-12-11T01:26:06.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T02:00:09.955Z"
     }
   ]
 }
