@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:57:34.694Z",
+  "generated_at": "2026-12-11T08:10:26.443Z",
   "version": 1,
   "cards": [
     {
@@ -22,6 +22,23 @@
         "steam_url": "https://store.steampowered.com/app/4231510/"
       },
       "created_at": "2026-12-11T04:56:36.470Z"
+    },
+    {
+      "id": "131f141500fd",
+      "category": "industry",
+      "tldr": "Capcom will host a Mega Man Anniversary Special broadcast on December 16.",
+      "why_it_matters": "Expect Mega Man news, possibly including announcements, around the broadcast. Worth keeping an eye on if you follow the series, though details beyond the date are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Mega Man",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16",
+        "published_at": "2026-12-11T04:32:12.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T08:09:34.422Z"
     },
     {
       "id": "c7a7d69c8634",
@@ -80,6 +97,27 @@
       "created_at": "2026-12-11T04:56:52.636Z"
     },
     {
+      "id": "c0b6a026a0c4",
+      "category": "release",
+      "tldr": "Judas, a new game, is set to release in 2027, according to PC Gamer's report.",
+      "why_it_matters": "The story teases a hand-implanted soul that tracks your choices, but the game's platforms and full details are still unknown. Worth a wishlist if you enjoy narrative choice-driven games.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Judas",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
+        "published_at": "2026-12-11T03:45:24.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
+        "steam_appid": 388860,
+        "steam_url": "https://store.steampowered.com/app/388860/"
+      },
+      "created_at": "2026-12-11T08:09:42.181Z"
+    },
+    {
       "id": "ee79b06d81c7",
       "category": "release",
       "tldr": "Until Dawn 2 has a new gameplay trailer ahead of its 28th January arrival on PlayStation 5.",
@@ -112,6 +150,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T04:57:01.521Z"
+    },
+    {
+      "id": "bab3852607b0",
+      "category": "release",
+      "tldr": "ProbablyMonsters has announced Dawnfire, a fantasy action adventure RPG, for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "A new action RPG from ProbablyMonsters is worth adding to your wishlist. Release timing and other details are not yet known from this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Dawnfire",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/fantasy-action-adventure-rpg-dawnfire-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-11T03:42:47.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322830/b86b831cd29d545ec7fb4c593b5f2ce8a0792de4/header.jpg?t=1796960583",
+        "steam_appid": 5322830,
+        "steam_url": "https://store.steampowered.com/app/5322830/"
+      },
+      "created_at": "2026-12-11T08:09:44.000Z"
     },
     {
       "id": "231b1b42f6ed",
@@ -180,6 +239,27 @@
         "steam_url": "https://store.steampowered.com/app/4413800/"
       },
       "created_at": "2026-12-11T04:57:10.135Z"
+    },
+    {
+      "id": "e7717242da80",
+      "category": "release",
+      "tldr": "Judas, Ken Levine's next game, has returned with a new trailer and is set for 2027.",
+      "why_it_matters": "It is a story-driven first-person shooter from the BioShock creator, so shooter fans can add it to their wishlist. Platforms and a precise release date are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Judas",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/",
+        "published_at": "2026-12-11T03:29:42.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
+        "steam_appid": 388860,
+        "steam_url": "https://store.steampowered.com/app/388860/"
+      },
+      "created_at": "2026-12-11T08:09:47.678Z"
     },
     {
       "id": "0bb2db2a1c11",
@@ -252,6 +332,208 @@
         "steam_url": "https://store.steampowered.com/app/3764200/"
       },
       "created_at": "2026-12-11T04:57:17.679Z"
+    },
+    {
+      "id": "0c0bf5b4cfde",
+      "category": "release",
+      "tldr": "Josef Fares has announced a sequel to It Takes Two, with the reveal delivered with plenty of swearing.",
+      "why_it_matters": "A new co-op game from this studio is a title to watch, but the input gives no release date, platforms or details yet, so the rest is still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "It Takes Two",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
+        "published_at": "2026-12-11T03:12:07.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
+        "steam_appid": 1426210,
+        "steam_url": "https://store.steampowered.com/app/1426210/"
+      },
+      "created_at": "2026-12-11T08:09:50.191Z"
+    },
+    {
+      "id": "6d4b7c6ab629",
+      "category": "release",
+      "tldr": "Spyro: A Realm Beyond has a launch date of April 2, 2027, for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "A dated platformer for several platforms, useful for wishlisting on PC or planning around the April 2027 release. Gameplay details are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Spyro: A Realm Beyond",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/spyro-a-realm-beyond-launches-april-2-2027",
+        "published_at": "2026-12-11T02:55:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/09b109726c8458478e4c2f36f3784a9a4c24edac/header.jpg?t=1781623703",
+        "steam_appid": 4245560,
+        "steam_url": "https://store.steampowered.com/app/4245560/"
+      },
+      "created_at": "2026-12-11T08:09:51.192Z"
+    },
+    {
+      "id": "8a6dbc4d23dc",
+      "category": "release",
+      "tldr": "A singleplayer Ready or Not spinoff, Warrants: A Ready or Not Story, is coming in 2027.",
+      "why_it_matters": "Fans of the tactical police shooter now have a 2027 release to note. The summary gives no other details yet, so platforms and price are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Warrants: A Ready or Not Story",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
+        "published_at": "2026-12-11T02:52:08.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669760/7349c01428fb9f2c42ee174eae3d0736920a1f79/header.jpg?t=1796955486",
+        "steam_appid": 5669760,
+        "steam_url": "https://store.steampowered.com/app/5669760/"
+      },
+      "created_at": "2026-12-11T08:09:52.479Z"
+    },
+    {
+      "id": "c030aba2f496",
+      "category": "release",
+      "tldr": "Ragna the Bloodedge from BlazBlue has been announced as a downloadable character for Guilty Gear: Strive.",
+      "why_it_matters": "Fighting game fans who play Guilty Gear: Strive can now look out for this DLC character. Further details such as release timing and price are not covered in this announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Guilty Gear: Strive",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/guilty-gear-strive-dlc-character-ragna-the-bloodedge-from-blazblue-announced",
+        "published_at": "2026-12-11T02:51:49.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1788400087",
+        "steam_appid": 1384160,
+        "steam_url": "https://store.steampowered.com/app/1384160/"
+      },
+      "created_at": "2026-12-11T08:09:57.875Z"
+    },
+    {
+      "id": "0ab18096434f",
+      "category": "release",
+      "tldr": "Turtle Rock Studios has announced Back 4 Blood 2 for PS5, Xbox Series and PC.",
+      "why_it_matters": "A co-op shooter sequel for PlayStation, Xbox and PC is now confirmed. Wishlist it and watch for a release date, as the summary gives no timing yet.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Back 4 Blood 2",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/back-4-blood-2-announced-for-ps5-xbox-series-and-pc",
+        "published_at": "2026-12-11T02:47:42.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T08:09:59.417Z"
+    },
+    {
+      "id": "e89b91663368",
+      "category": "release",
+      "tldr": "Back 4 Blood 2, a follow-up to Turtle Rock's co-op zombie shooter, has been revealed with bigger maps and bosses.",
+      "why_it_matters": "Fans of co-op shooters should keep an eye on it; the summary gives no release date or platforms yet, so wishlisting is the only early step.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Back 4 Blood 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
+        "published_at": "2026-12-11T02:47:13.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T08:10:01.279Z"
+    },
+    {
+      "id": "be3f460bcb94",
+      "category": "release",
+      "tldr": "It Takes Another Two has been announced for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "Publisher Electronic Arts and developer Hazelight have revealed a sequel to It Takes Two. Co-op fans can add it to their wishlist, though launch date and pricing are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "It Takes Another Two",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-11T02:39:53.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/0cb3a8003d45231764f47e95fdc1450f4ca304f6/header.jpg?t=1796956795",
+        "steam_appid": 4377440,
+        "steam_url": "https://store.steampowered.com/app/4377440/"
+      },
+      "created_at": "2026-12-11T08:10:07.896Z"
+    },
+    {
+      "id": "225f8eca130b",
+      "category": "release",
+      "tldr": "Lords of the Fallen II has a set launch date of April 29, 2027.",
+      "why_it_matters": "Action RPG fans who like soulslikes now have a date to plan around. Check the platform list for your console before adding it to your wishlist.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Lords of the Fallen II",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/lords-of-the-fallen-ii-launches-april-29-2027",
+        "published_at": "2026-12-11T02:34:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/a34e3c4d4088e71c7d2cdc5445dc950abd2521db/header.jpg?t=1794917531",
+        "steam_appid": 4767480,
+        "steam_url": "https://store.steampowered.com/app/4767480/"
+      },
+      "created_at": "2026-12-11T08:10:09.375Z"
+    },
+    {
+      "id": "628d6d452c42",
+      "category": "release",
+      "tldr": "A remaster of The Simpsons: Hit & Run is confirmed as real, not cancelled, and due next year.",
+      "why_it_matters": "Fans of the 2003 open-world game can expect it back in 2027, though platforms, price and details are still unknown. Worth adding to a wishlist for now.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Simpsons: Hit & Run",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+        "published_at": "2026-12-11T02:32:12.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
+        "steam_appid": 4231510,
+        "steam_url": "https://store.steampowered.com/app/4231510/"
+      },
+      "created_at": "2026-12-11T08:10:11.097Z"
+    },
+    {
+      "id": "6664081bd6b2",
+      "category": "release",
+      "tldr": "A remake of The Simpsons: Hit & Run has been announced for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "Publisher Activision and developer Beenox are behind it, so players who enjoyed the original can add it to their wishlists. Release dates and prices are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Simpsons: Hit & Run",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-simpsons-hit-run-remake-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-11T02:30:46.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
+        "steam_appid": 4231510,
+        "steam_url": "https://store.steampowered.com/app/4231510/"
+      },
+      "created_at": "2026-12-11T08:10:12.943Z"
     },
     {
       "id": "c75783ea3c1d",
@@ -935,280 +1217,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-10T10:57:11.812Z"
-    },
-    {
-      "id": "2bbeb170cd94",
-      "category": "release",
-      "tldr": "Report: A leaked trailer suggests the Star Wars KOTOR remake is coming to Xbox Game Pass.",
-      "why_it_matters": "The leak suggests the remake is no longer a PS5 exclusive. Players wanting it on Xbox could watch for official confirmation, but the platforms and date are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Star Wars: Knights of the Old Republic",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
-        "published_at": "2026-12-10T10:14:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
-        "steam_appid": 32370,
-        "steam_url": "https://store.steampowered.com/app/32370/"
-      },
-      "created_at": "2026-12-10T10:57:16.002Z"
-    },
-    {
-      "id": "dde5f20664f3",
-      "category": "hardware",
-      "tldr": "Nvidia has launched Reflex 2 in The Finals, claiming up to 74% lower latency.",
-      "why_it_matters": "PC players who enjoy fast shooters can expect lower input lag in The Finals with Reflex 2. More supported games are hoped for, but none are named yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Finals",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
-        "published_at": "2026-12-10T10:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659",
-        "steam_appid": 2073850,
-        "steam_url": "https://store.steampowered.com/app/2073850/"
-      },
-      "created_at": "2026-12-10T10:57:17.300Z"
-    },
-    {
-      "id": "3b2134b8c51c",
-      "category": "hardware",
-      "tldr": "Nvidia has released Reflex 2, its latency-reducing technology, starting with The Finals and expanding to all RTX GPUs.",
-      "why_it_matters": "Players on RTX cards gain access to lower-latency tech, though so far only The Finals supports it. Watch for other games adding support.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Finals",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-        "published_at": "2026-12-10T10:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1796896659",
-        "steam_appid": 2073850,
-        "steam_url": "https://store.steampowered.com/app/2073850/"
-      },
-      "created_at": "2026-12-10T10:57:18.408Z"
-    },
-    {
-      "id": "6ded90fce6f8",
-      "category": "release",
-      "tldr": "Raiden Fighters Remix Collection is set to launch on PC on December 24.",
-      "why_it_matters": "Shoot 'em up fans can note the December 24 PC date for this collection from publisher H2 Interactive and developer MOSS. Details beyond the launch date are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Raiden Fighters Remix Collection",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24",
-        "published_at": "2026-12-10T08:00:44.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/75eb68ba8a3148f641596eea707178ceda1e0786/header.jpg?t=1796891253",
-        "steam_appid": 4942400,
-        "steam_url": "https://store.steampowered.com/app/4942400/"
-      },
-      "created_at": "2026-12-10T19:48:32.450Z"
-    },
-    {
-      "id": "69f1f767f749",
-      "category": "release",
-      "tldr": "A Microsoft Store page for a Knights of the Old Republic remake has appeared, with a trailer and screenshots.",
-      "why_it_matters": "The listing suggests the long-dormant remake may be returning. Players wanting it should watch for an official announcement, as the release details remain unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Star Wars: Knights of the Old Republic Remake",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
-        "published_at": "2026-12-10T06:08:16.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T22:33:24.323Z"
-    },
-    {
-      "id": "0819b25eab06",
-      "category": "release",
-      "tldr": "Silksong: Sea of Sorrow's release date is the subject of a PC Gamer piece, which suggests a likely timing.",
-      "why_it_matters": "The input gives no confirmed date or platforms, so the exact release timing is still unknown. Wishlist only once an official date is announced.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Silksong: Sea of Sorrow",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
-        "published_at": "2026-12-10T03:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T05:02:42.750Z"
-    },
-    {
-      "id": "d8fb70e5a093",
-      "category": "release",
-      "tldr": "Pixel art survival horror game Zero Hope has been announced for PC.",
-      "why_it_matters": "A side-scrolling survival horror game from the developer of Night Reverie, worth adding to your wishlist. Release details are not in the summary, so timing is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Zero Hope",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/pixel-art-survival-horror-game-zero-hope-announced-for-pc",
-        "published_at": "2026-12-10T00:55:51.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309720/43556b40777cdd5899f45773c58efbd38f2f5823/header.jpg?t=1796861704",
-        "steam_appid": 5309720,
-        "steam_url": "https://store.steampowered.com/app/5309720/"
-      },
-      "created_at": "2026-12-10T02:02:34.802Z"
-    },
-    {
-      "id": "e3b8df4e644a",
-      "category": "release",
-      "tldr": "Lost and Found: A This Bed We Made Story is now available on PlayStation 5.",
-      "why_it_matters": "PS5 players who missed the game earlier can now pick it up directly. The summary gives no further details, so features and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Lost & Found: A This Bed We Made Story",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/lost-found-a-this-bed-we-made-story-now-available-for-ps5",
-        "published_at": "2026-12-10T00:32:26.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333200/caf57de3c95418c29f8d3bfdc4e22e8bf87b9cd6/header.jpg?t=1786585491",
-        "steam_appid": 4333200,
-        "steam_url": "https://store.steampowered.com/app/4333200/"
-      },
-      "created_at": "2026-12-10T02:02:45.895Z"
-    },
-    {
-      "id": "f95f28162ec1",
-      "category": "release",
-      "tldr": "Kohana: The Northern Cry, a hand-drawn polar action adventure from French studio Souris-Lab, has been announced for PC.",
-      "why_it_matters": "A PC player who enjoys action adventures may want to wishlist it. Further details on gameplay and release timing are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Kohana: The Northern Cry",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/hand-drawn-polar-action-adventure-game-kohana-the-northern-cry-announced-for-pc",
-        "published_at": "2026-12-10T00:30:26.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060110/454810bc665ac577fbb6e5e8dce858bfe85a5f65/header.jpg?t=1796863052",
-        "steam_appid": 5060110,
-        "steam_url": "https://store.steampowered.com/app/5060110/"
-      },
-      "created_at": "2026-12-10T02:02:47.035Z"
-    },
-    {
-      "id": "b3bd3501022d",
-      "category": "industry",
-      "tldr": "City Connection has launched an irem Revival brand website and teased three upcoming games.",
-      "why_it_matters": "Retro-style shooter fans may want to watch this brand, though the three games are not yet named in the summary. Details are still unknown, so no action is needed yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/city-connection-launches-irem-revival-brand-teases-three-upcoming-games",
-        "published_at": "2026-12-09T23:19:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T02:02:49.387Z"
-    },
-    {
-      "id": "1d998662611c",
-      "category": "release",
-      "tldr": "Substrata, a multiplayer FPS set a nonillion years in the future, has been revealed as upcoming.",
-      "why_it_matters": "A new multiplayer shooter from the developers of several well-regarded games. No release date or platforms are confirmed in this coverage, so watch for those before deciding.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Substrata",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
-        "published_at": "2026-12-09T21:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2817120/9a339801cd5aa4e60abc2e2220ea4631373126f5/header.jpg?t=1796838303",
-        "steam_appid": 2817120,
-        "steam_url": "https://store.steampowered.com/app/2817120/"
-      },
-      "created_at": "2026-12-09T22:28:36.485Z"
-    },
-    {
-      "id": "7ed4497bbe80",
-      "category": "industry",
-      "tldr": "Rumour: GTA 6 Online reportedly will not arrive until summer 2027 at the earliest.",
-      "why_it_matters": "Players wanting multiplayer should not expect GTA 6 Online soon after launch. Still unknown is whether the single-player game ships on the same schedule.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
-        "published_at": "2026-12-09T20:19:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T22:28:39.048Z"
-    },
-    {
-      "id": "a39d276b0e61",
-      "category": "release",
-      "tldr": "Salt and Sacrilege, the third Salt and Sanctuary title, has been announced for PS5 next year.",
-      "why_it_matters": "A 2D Soulslike with parry-heavy combat and a labyrinthine open world, so worth adding to your wishlist if you enjoy action games. Exact release date not yet announced.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Salt and Sacrilege",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
-        "published_at": "2026-12-09T20:00:32.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/be7e5d4b592c38f5e4b3ae6c6972166957ebf790/header.jpg?t=1796835842",
-        "steam_appid": 2784900,
-        "steam_url": "https://store.steampowered.com/app/2784900/"
-      },
-      "created_at": "2026-12-09T22:28:41.409Z"
-    },
-    {
-      "id": "034dcadb12ef",
-      "category": "release",
-      "tldr": "A Twin Peaks video game adaptation inspired by Dino Crisis and Resident Evil is in development.",
-      "why_it_matters": "A retro-inspired survival horror take on Twin Peaks could suit fans of classic Resident Evil-style games. Release details, platforms and dates are still unknown, so watch for an official reveal.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Twin Peaks",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-        "published_at": "2026-12-09T19:12:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T19:25:31.798Z"
     }
   ]
 }
