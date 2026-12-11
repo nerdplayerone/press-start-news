@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-11T13:59:40.267Z",
+  "generated_at": "2026-12-11T16:50:30.676Z",
   "version": 1,
   "cards": [
+    {
+      "id": "fb16432e93d2",
+      "category": "release",
+      "tldr": "BioShock Memento Mori has resurfaced via a short teaser, following earlier reports of trouble and layoffs at Cloud Chamber.",
+      "why_it_matters": "The teaser gives only a brief glimpse, so little is confirmed beyond a possible cold underground city setting. Worth watching for a proper reveal before expecting anything concrete.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "BioShock Memento Mori",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
+        "published_at": "2026-12-11T15:25:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T16:49:37.562Z"
+    },
+    {
+      "id": "c2f18fe7754c",
+      "category": "hardware",
+      "tldr": "Report: DDR5 spot prices have dropped for five weeks, but module prices have not followed.",
+      "why_it_matters": "Players planning PC upgrades should not expect cheaper RAM yet, as AI demand shows no sign of easing. Wait and watch before buying memory.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+        "published_at": "2026-12-11T14:19:27.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T16:49:49.583Z"
+    },
+    {
+      "id": "9cb904596fbd",
+      "category": "industry",
+      "tldr": "GTA 6 dominated The Game Awards, winning eight categories including Game of the Year.",
+      "why_it_matters": "Players who have not yet followed GTA 6 now know it swept the show's top honours. Still unknown from this coverage is the release date, platforms and price.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/blog/podcast/podcast-was-that-the-best-game-awards-yet/",
+        "published_at": "2026-12-11T14:09:30.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-11T16:49:54.596Z"
+    },
     {
       "id": "cf5fa85941b2",
       "category": "release",
@@ -111,6 +167,28 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T08:09:34.422Z"
+    },
+    {
+      "id": "44fea0b06a6c",
+      "category": "release",
+      "tldr": "The Game Awards 2026 brought Xbox announcements including The Simpsons: Hit & Run's return and a Spyro release date.",
+      "why_it_matters": "Spyro fans now have a release date to plan around, and Simpsons: Hit & Run's return is worth a wishlist. Neither story gives details on platforms or prices yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+        "published_at": "2026-12-11T04:20:00.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-11T16:50:06.013Z"
     },
     {
       "id": "c7a7d69c8634",
@@ -816,6 +894,61 @@
       "created_at": "2026-12-11T10:57:25.949Z"
     },
     {
+      "id": "ad7af011ab5b",
+      "category": "release",
+      "tldr": "Shinji Mikami has announced Project Sanguis, one of three projects in development at his new studio.",
+      "why_it_matters": "Mikami directed the original Resident Evil and Resident Evil 4, so this is worth watching. Platforms, release timing and gameplay are still unknown, so wishlist it only once details emerge.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Project Sanguis",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
+        "published_at": "2026-12-11T02:12:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T16:50:18.686Z"
+    },
+    {
+      "id": "62705b5cef77",
+      "category": "release",
+      "tldr": "Clutch, a story-led open-world racing game from former Forza Horizon developers, now has a release date.",
+      "why_it_matters": "Clutch arrives on 8th March on PC, PS5 and Xbox Series S/X. Racing fans wanting a narrative-driven open-world experience may want to wishlist it.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Clutch",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
+        "published_at": "2026-12-11T02:12:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061930/c1d668f5c568850683c01d5e5a7a19d0e1d8bbbb/header.jpg?t=1796992905",
+        "steam_appid": 3061930,
+        "steam_url": "https://store.steampowered.com/app/3061930/"
+      },
+      "created_at": "2026-12-11T16:50:20.524Z"
+    },
+    {
+      "id": "eb77b20d9b76",
+      "category": "release",
+      "tldr": "FromSoftware's The Duskbloods has a release date of 18th March, exclusively on Switch 2.",
+      "why_it_matters": "Switch 2 owners who like action games now have a set date to plan around. Others will need a different console to play it.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Duskbloods",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
+        "published_at": "2026-12-11T02:09:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T16:50:22.291Z"
+    },
+    {
       "id": "acc9e1937068",
       "category": "release",
       "tldr": "Exodus has a playable demo on Steam, offering one hour of play with a choice of character.",
@@ -837,6 +970,27 @@
       "created_at": "2026-12-11T13:59:16.963Z"
     },
     {
+      "id": "5d1ed0b0758b",
+      "category": "release",
+      "tldr": "A playable demo for sci-fi RPG Exodus is now available on PC, PlayStation 5 and Xbox Series X/S.",
+      "why_it_matters": "Players who like Mass Effect-style role-playing can try it before buying. The demo covers the game's planned platforms, so it is worth a look if you own any of them.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Exodus",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
+        "published_at": "2026-12-11T02:08:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
+        "steam_appid": 3230960,
+        "steam_url": "https://store.steampowered.com/app/3230960/"
+      },
+      "created_at": "2026-12-11T16:50:23.420Z"
+    },
+    {
       "id": "2cab3c8c6e85",
       "category": "release",
       "tldr": "Capcom has announced a new Dead Rising game, the first in the series for 10 years.",
@@ -856,6 +1010,27 @@
         "steam_url": "https://store.steampowered.com/app/427190/"
       },
       "created_at": "2026-12-11T13:59:18.272Z"
+    },
+    {
+      "id": "141dcb5c11bc",
+      "category": "release",
+      "tldr": "Deep Silver and 4A Games released a new Metro 2039 trailer during the Game Awards showcase.",
+      "why_it_matters": "A new Metro entry is worth watching for shooter fans. The trailer uses real in-game footage transferred to 35mm film, but release details are not covered here.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Metro 2039",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards",
+        "published_at": "2026-12-11T01:52:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6998fb70f896b0f155061de0b472a8262bd06ef9/header.jpg?t=1796980775",
+        "steam_appid": 2590240,
+        "steam_url": "https://store.steampowered.com/app/2590240/"
+      },
+      "created_at": "2026-12-11T16:50:24.868Z"
     },
     {
       "id": "c75783ea3c1d",
@@ -1043,184 +1218,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T02:00:09.955Z"
-    },
-    {
-      "id": "ec2ef87a5a27",
-      "category": "release",
-      "tldr": "The Witcher 4 has a new trailer featuring Geralt, and Lady Gaga is confirmed as part of its cast.",
-      "why_it_matters": "The Witcher 4 is set to release in 2028, so it is one to add to your wishlist now. Nothing else about its gameplay or platforms is confirmed yet.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/the-witcher-4-gets-a-trailer-featuring-geralt-and-confirming-that-lady-gaga-stars-in-it/",
-        "published_at": "2026-12-11T01:25:41.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-11T02:00:11.292Z"
-    },
-    {
-      "id": "615f3e9acad4",
-      "category": "release",
-      "tldr": "CD Projekt RED has released a new cinematic trailer for The Witcher IV, titled World on the Brink.",
-      "why_it_matters": "Fans get a fresh look at the game's story and world, though details beyond the trailer are still unknown. Worth keeping on your wishlist while you wait for more information.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "The Witcher IV",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/the-witcher-iv-world-on-the-brink-cinematic-trailer",
-        "published_at": "2026-12-11T01:22:52.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T02:00:13.074Z"
-    },
-    {
-      "id": "5e9b636b7c49",
-      "category": "release",
-      "tldr": "A BioShock remake has been announced for PS5, Xbox Series and PC, developed by Certain Affinity.",
-      "why_it_matters": "Players who enjoy story-driven shooters can add it to their wishlist. The launch date and other details are not yet clear from this announcement.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "BioShock",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/bioshock-remake-announced-for-ps5-xbox-series-and-pc",
-        "published_at": "2026-12-11T01:18:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
-        "steam_appid": 4029400,
-        "steam_url": "https://store.steampowered.com/app/4029400/"
-      },
-      "created_at": "2026-12-11T02:00:14.777Z"
-    },
-    {
-      "id": "416beaf06961",
-      "category": "release",
-      "tldr": "Besiege Together, a four-player co-op version of the medieval destruction simulator Besiege, was revealed at The Game Awards.",
-      "why_it_matters": "Launches in late 2027, so it is one to wishlist now. Platforms, price and final co-op details are not yet announced.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Besiege Together",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
-        "published_at": "2026-12-11T00:36:15.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
-        "steam_appid": 3352490,
-        "steam_url": "https://store.steampowered.com/app/3352490/"
-      },
-      "created_at": "2026-12-11T02:00:27.335Z"
-    },
-    {
-      "id": "53db8c6069e6",
-      "category": "release",
-      "tldr": "Besiege Together, a co-op castle-siege action game, has been announced for PC.",
-      "why_it_matters": "Co-op players who enjoy action and siege battles can add it to their wishlist. Release date and price are not yet known from this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Besiege Together",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/co-op-castle-siege-game-besiege-together-announced-for-pc",
-        "published_at": "2026-12-11T00:35:41.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
-        "steam_appid": 3352490,
-        "steam_url": "https://store.steampowered.com/app/3352490/"
-      },
-      "created_at": "2026-12-11T02:00:28.970Z"
-    },
-    {
-      "id": "f70fb3c9e365",
-      "category": "release",
-      "tldr": "The BioShock remasters have been renamed BioShock Legacy Editions and gained new collectibles.",
-      "why_it_matters": "Players wanting BioShock on PC or console may find the updated Legacy Editions worth a look, with extra lore and quality-of-life tweaks. Details on platforms and pricing are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "BioShock",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
-        "published_at": "2026-12-10T23:11:34.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
-        "steam_appid": 4029400,
-        "steam_url": "https://store.steampowered.com/app/4029400/"
-      },
-      "created_at": "2026-12-11T13:59:29.846Z"
-    },
-    {
-      "id": "82cb24d3f055",
-      "category": "release",
-      "tldr": "Original BioShock trilogy receives an update adding collectible lore and quality of life improvements.",
-      "why_it_matters": "If you own any of the three original BioShock games, the update may improve them, but no release details are given. Worth checking your platform store for the update.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/the-original-three-bioshock-games-have-received-a-suspiciously-timed-update-that-adds-in-new-bits-of-collectible-lore-and-quality-of-life-improvements",
-        "published_at": "2026-12-10T19:57:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T13:59:35.196Z"
-    },
-    {
-      "id": "f54683b29a7c",
-      "category": "industry",
-      "tldr": "Arkheron developer Bonfire Studios is attempting a final effort to save the game after announcing its closure.",
-      "why_it_matters": "Player numbers spiked after the closure news, but the details of the rescue effort are still unknown. Watch for an update on whether the game can continue.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Arkheron",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
-        "published_at": "2026-12-10T19:55:01.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
-        "steam_appid": 3333850,
-        "steam_url": "https://store.steampowered.com/app/3333850/"
-      },
-      "created_at": "2026-12-10T22:33:18.481Z"
-    },
-    {
-      "id": "d7dbf0ccfbf0",
-      "category": "release",
-      "tldr": "A free Legacy Edition update for BioShock: The Collection is now available, with the collection renamed.",
-      "why_it_matters": "If you own BioShock: The Collection, install the update to get the renamed version. Details beyond the title are still unknown, so check the publisher's notes for what changed.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "BioShock: The Collection",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
-        "published_at": "2026-12-10T19:09:48.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T19:47:59.527Z"
     }
   ]
 }
