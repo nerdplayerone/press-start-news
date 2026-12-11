@@ -1,7 +1,258 @@
 {
-  "generated_at": "2026-12-11T02:00:49.976Z",
+  "generated_at": "2026-12-11T04:57:34.694Z",
   "version": 1,
   "cards": [
+    {
+      "id": "0d2bddf681f6",
+      "category": "release",
+      "tldr": "Activision has confirmed the developer of a Simpsons: Hit & Run remake and shared before-and-after screenshots.",
+      "why_it_matters": "The remake is set for PC and consoles in Summer 2027, so players can start watching for updates. Further details on the developer and gameplay changes are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Simpsons: Hit & Run",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+        "published_at": "2026-12-11T04:32:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
+        "steam_appid": 4231510,
+        "steam_url": "https://store.steampowered.com/app/4231510/"
+      },
+      "created_at": "2026-12-11T04:56:36.470Z"
+    },
+    {
+      "id": "c7a7d69c8634",
+      "category": "release",
+      "tldr": "Capcom has confirmed a new Phoenix Wright game is in development, led by series creator Shu Takumi.",
+      "why_it_matters": "Nothing about platforms, date or content has been shared yet, so players should wait for an announcement before planning purchases.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Phoenix Wright",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+        "published_at": "2026-12-11T04:15:17.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T04:56:41.813Z"
+    },
+    {
+      "id": "d6fa7c69639f",
+      "category": "release",
+      "tldr": "Star Wars: Knights of the Old Republic Remake has been re-revealed for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "A remake of a well-loved RPG across several platforms, so worth adding to your wishlist. Release date and details beyond the platform list are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Star Wars: Knights of the Old Republic Remake",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-11T03:57:08.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T04:56:49.903Z"
+    },
+    {
+      "id": "2e81bc912668",
+      "category": "release",
+      "tldr": "NetherRealm officially confirmed Injustice 3, a DC superhero fighting game, with an April 2027 release date.",
+      "why_it_matters": "A direct sequel to Injustice 2 from the Mortal Kombat studio, so fighting fans have a firm date to plan around. Platforms and pricing are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Injustice 3",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+        "published_at": "2026-12-11T03:53:53.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-11T04:56:52.636Z"
+    },
+    {
+      "id": "ee79b06d81c7",
+      "category": "release",
+      "tldr": "Until Dawn 2 has a new gameplay trailer ahead of its 28th January arrival on PlayStation 5.",
+      "why_it_matters": "A PS5 horror release with a fixed January date gives players a clear buying window. Worth watching the trailer to judge whether its tropical horror suits you.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Until Dawn 2",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
+        "published_at": "2026-12-11T03:43:40.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T04:56:59.429Z"
+    },
+    {
+      "id": "ec1a78ff0271",
+      "category": "release",
+      "tldr": "Capcom has shared a new trailer for its Resident Evil Code Veronica remake, showing more of the game.",
+      "why_it_matters": "A survival horror remake of a well-loved classic, due next year, so worth adding to your wishlist. The trailer offers a first look at more of the game.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Resident Evil Code Veronica",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/capcom-shares-new-resident-evil-veronica-trailer-showing-more-of-the-code-veronica-remake/",
+        "published_at": "2026-12-11T03:42:56.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T04:57:01.521Z"
+    },
+    {
+      "id": "231b1b42f6ed",
+      "category": "release",
+      "tldr": "Crossfire, a narrative-driven cinematic tactical action adventure, is set to launch in 2027 on PlayStation 5 and Xbox Series.",
+      "why_it_matters": "A dated 2027 launch means little to act on yet. Players who enjoy tactical action could add it to a wishlist, but platforms beyond the two named are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Crossfire",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/crossfire-launches-in-2027",
+        "published_at": "2026-12-11T03:40:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4687500/34be6a0dca64984114ef8094a8cb33c9e5fea53f/header.jpg?t=1796960896",
+        "steam_appid": 4687500,
+        "steam_url": "https://store.steampowered.com/app/4687500/"
+      },
+      "created_at": "2026-12-11T04:57:02.540Z"
+    },
+    {
+      "id": "f84f54e518d6",
+      "category": "release",
+      "tldr": "ATLUS has teased the protagonist's appearance for Persona 6 during The Game Awards 2026.",
+      "why_it_matters": "A teaser shows the lead's look only, so release details are still unknown. Worth watching for a fuller reveal before deciding whether to wishlist.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Persona 6",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased",
+        "published_at": "2026-12-11T03:33:54.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/persona-6-game-awards-2026"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649560/96402e10ba89cccb7906eecd235d7d812f8f9eb0/header.jpg?t=1781799583",
+        "steam_appid": 2649560,
+        "steam_url": "https://store.steampowered.com/app/2649560/"
+      },
+      "created_at": "2026-12-11T04:57:09.131Z"
+    },
+    {
+      "id": "3f898bf5dea2",
+      "category": "release",
+      "tldr": "FromSoftware has announced Armored Core Prisoner's Vigil, a single-player title, during The Game Awards 2026.",
+      "why_it_matters": "Players who enjoy mech action can add it to their wishlist, though the 2027 timing means waiting for release details. Platforms and price are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Armored Core Prisoner's Vigil",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+        "published_at": "2026-12-11T03:31:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
+        "steam_appid": 4413800,
+        "steam_url": "https://store.steampowered.com/app/4413800/"
+      },
+      "created_at": "2026-12-11T04:57:10.135Z"
+    },
+    {
+      "id": "0bb2db2a1c11",
+      "category": "release",
+      "tldr": "Judas, a single-player narrative first-person shooter, will launch in 2027 on PlayStation 5, Xbox Series and PC.",
+      "why_it_matters": "A story-driven FPS from a known source is worth adding to your wishlist. Exact release date and details are not yet confirmed.",
+      "relevance": 5,
+      "confidence": "low",
+      "game_name": "Judas",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/judas-launches-in-2027",
+        "published_at": "2026-12-11T03:26:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
+        "steam_appid": 388860,
+        "steam_url": "https://store.steampowered.com/app/388860/"
+      },
+      "created_at": "2026-12-11T04:57:14.992Z"
+    },
+    {
+      "id": "4e3cb48ce909",
+      "category": "release",
+      "tldr": "FromSoftware and Bandai Namco have announced Armored Core: Prisoner's Vigil for PS5, Xbox Series and PC.",
+      "why_it_matters": "Shooter and action fans should watch for release details, as the sequel is billed as the largest series entry with co-op. Launch date and price are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Armored Core: Prisoner's Vigil",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
+        "published_at": "2026-12-11T03:22:15.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/"
+        },
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
+        "steam_appid": 4413800,
+        "steam_url": "https://store.steampowered.com/app/4413800/"
+      },
+      "created_at": "2026-12-11T04:57:16.654Z"
+    },
+    {
+      "id": "7c09ba193066",
+      "category": "release",
+      "tldr": "Capcom is making an animated anthology series based on Resident Evil, and new Requiem DLC is also coming.",
+      "why_it_matters": "Fans of the series have a new animated show and Requiem expansion to watch for. Release dates and platforms are still unknown, so wait for official details before planning.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Resident Evil Requiem",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
+        "published_at": "2026-12-11T03:15:56.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+        "steam_appid": 3764200,
+        "steam_url": "https://store.steampowered.com/app/3764200/"
+      },
+      "created_at": "2026-12-11T04:57:17.679Z"
+    },
     {
       "id": "c75783ea3c1d",
       "category": "release",
@@ -958,250 +1209,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-09T19:25:31.798Z"
-    },
-    {
-      "id": "b91ddf5049c9",
-      "category": "industry",
-      "tldr": "Day of the Devs: The Game Awards 2026 Edition showed 21 games, including seven world premieres.",
-      "why_it_matters": "A roundup of many titles, so check the full list for shooters or action games worth wishlisting. Specific names and details are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
-        "published_at": "2026-12-09T17:58:09.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T19:25:40.313Z"
-    },
-    {
-      "id": "010b346e3889",
-      "category": "release",
-      "tldr": "Salt and Sacrilege has been announced for PS5, Xbox Series, Switch 2, Switch and PC.",
-      "why_it_matters": "Ska Studios and Devoured Studios are behind it, and it is the third entry in the series. Check the platforms if you want it on your preferred console or PC.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Salt and Sacrilege",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-        "published_at": "2026-12-09T17:57:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784900/be7e5d4b592c38f5e4b3ae6c6972166957ebf790/header.jpg?t=1796835842",
-        "steam_appid": 2784900,
-        "steam_url": "https://store.steampowered.com/app/2784900/"
-      },
-      "created_at": "2026-12-09T19:25:41.679Z"
-    },
-    {
-      "id": "bc79c29e04d6",
-      "category": "release",
-      "tldr": "Rhythm adventure game MR. RECORDS has a launch date of March 25, 2027.",
-      "why_it_matters": "It is due for PlayStation 5, Xbox Series, Switch 2 and PC, so a player who likes rhythm adventures can add it to their wishlist now.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "MR. RECORDS",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/mr-records-launches-march-25-2027",
-        "published_at": "2026-12-09T17:55:58.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3053470/ea19571dd209290bf2429b93d28564d0de2cb616/header.jpg?t=1796838837",
-        "steam_appid": 3053470,
-        "steam_url": "https://store.steampowered.com/app/3053470/"
-      },
-      "created_at": "2026-12-09T19:25:45.163Z"
-    },
-    {
-      "id": "0201e63f8cf4",
-      "category": "release",
-      "tldr": "Midnight Horde launches in Early Access on PC via Steam on February 15, 2027.",
-      "why_it_matters": "A roguelite action game with a dated PC Early Access launch, so wishlist it if you enjoy fast action runs. Full scope and price are still unknown from this summary.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Midnight Horde",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027",
-        "published_at": "2026-12-09T17:51:03.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/864170/e894509c1117117aba51b89c9b187a315b773de1/header.jpg?t=1796840615",
-        "steam_appid": 864170,
-        "steam_url": "https://store.steampowered.com/app/864170/"
-      },
-      "created_at": "2026-12-09T19:25:47.791Z"
-    },
-    {
-      "id": "eb1a97100de2",
-      "category": "release",
-      "tldr": "Dogs vs. Robots, a chaotic online co-op game, has been announced for PC.",
-      "why_it_matters": "A new co-op game from Tender Claws is coming to PC, so it is worth adding to your wishlist. Release date and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Dogs vs. Robots",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc",
-        "published_at": "2026-12-09T17:37:22.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493330/51ade0c96db38480f9ef55d88d55e0dd7ecfad66/header.jpg?t=1796840535",
-        "steam_appid": 5493330,
-        "steam_url": "https://store.steampowered.com/app/5493330/"
-      },
-      "created_at": "2026-12-09T19:25:56.370Z"
-    },
-    {
-      "id": "145b92143164",
-      "category": "release",
-      "tldr": "Demi and the Fractured Dream has a set launch date of February 11, 2027.",
-      "why_it_matters": "A dated action adventure from a known release calendar is worth adding to your wishlist. Check the platform list and trailers before deciding on a purchase.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Demi and the Fractured Dream",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/demi-and-the-fractured-dream-launches-february-11-2027",
-        "published_at": "2026-12-09T17:25:41.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725710/e2d7133adcb26a70c9648cf7a83c67a0bfc2f4d1/header.jpg?t=1796842920",
-        "steam_appid": 1725710,
-        "steam_url": "https://store.steampowered.com/app/1725710/"
-      },
-      "created_at": "2026-12-09T19:26:02.761Z"
-    },
-    {
-      "id": "fa15ff3be660",
-      "category": "release",
-      "tldr": "Machinarium 2, a hand-drawn adventure game sequel, is set to launch in 2027 for PC.",
-      "why_it_matters": "A puzzle adventure rather than a shooter or action game, so it suits fans of the original and of hand-drawn indie titles. Watch the wishlist and storefront pages for details.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Machinarium 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027",
-        "published_at": "2026-12-09T17:22:52.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1619280/18dc88dc16572e54aec9b105768bdf44138ea592/header.jpg?t=1796837224",
-        "steam_appid": 1619280,
-        "steam_url": "https://store.steampowered.com/app/1619280/"
-      },
-      "created_at": "2026-12-09T19:26:05.250Z"
-    },
-    {
-      "id": "1e3d407a3055",
-      "category": "release",
-      "tldr": "Twin Peaks: The Game has been announced for PS5, Xbox Series, Switch 2 and PC.",
-      "why_it_matters": "Players who enjoy retro-style adventure games can add it to their wishlist. Release date and pricing are still unknown from this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Twin Peaks: The Game",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-09T17:19:35.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3886550/35f076edb997c68080197f2219a2d020ae491e78/header.jpg?t=1796842685",
-        "steam_appid": 3886550,
-        "steam_url": "https://store.steampowered.com/app/3886550/"
-      },
-      "created_at": "2026-12-09T19:26:06.439Z"
-    },
-    {
-      "id": "5179362804b2",
-      "category": "hardware",
-      "tldr": "A 3D-printed foot-operated mouse called the FreeStep has been shown off for players with mobility issues.",
-      "why_it_matters": "Players with limited hand use may want to watch this accessibility device. Details on availability and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/",
-        "published_at": "2026-12-09T17:14:17.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-09T19:26:08.745Z"
-    },
-    {
-      "id": "56aafa61dbac",
-      "category": "release",
-      "tldr": "Monster Chef, a roguelite hack-and-slash management game, is set to launch on PC via Steam in Q3 2027.",
-      "why_it_matters": "A PC release is confirmed for Q3 2027, so it is one to add to your wishlist. Further details on price and features are not yet known.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Monster Chef",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/monster-chef-launches-in-q3-2027",
-        "published_at": "2026-12-09T17:10:52.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3063720/0aa274635fb6de9b50c7594e4df0b4a9026723e2/header.jpg?t=1796835659",
-        "steam_appid": 3063720,
-        "steam_url": "https://store.steampowered.com/app/3063720/"
-      },
-      "created_at": "2026-12-09T22:28:46.598Z"
-    },
-    {
-      "id": "17e1c0d123e0",
-      "category": "release",
-      "tldr": "ustwo games has announced Hoot, a new owl adventure game for consoles and PC.",
-      "why_it_matters": "Players who enjoyed Monument Valley or Alba may want to wishlist Hoot. Release date and details are not yet known from this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Hoot",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/ustwo-games-announces-owl-adventure-game-hoot-for-consoles-pc",
-        "published_at": "2026-12-09T17:04:55.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4536860/eb4ad2f170dff1159aa745751ad2206563faaeb2/header.jpg?t=1796835671",
-        "steam_appid": 4536860,
-        "steam_url": "https://store.steampowered.com/app/4536860/"
-      },
-      "created_at": "2026-12-09T22:28:50.440Z"
-    },
-    {
-      "id": "d5615b0d52fc",
-      "category": "release",
-      "tldr": "Don't Fret, a first-person psychological horror game, is now available on Xbox Series X|S.",
-      "why_it_matters": "A roughly 10-hour survival horror campaign with musical puzzles and a guitar protagonist, a fresh take for horror fans. Worth a look if you enjoy unusual, story-driven horror.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Don't Fret",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
-        "published_at": "2026-12-09T17:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796840995",
-        "steam_appid": 2716830,
-        "steam_url": "https://store.steampowered.com/app/2716830/"
-      },
-      "created_at": "2026-12-09T22:28:52.757Z"
     }
   ]
 }

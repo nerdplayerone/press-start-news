@@ -2557,5 +2557,53 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
       "url": "https://store.steampowered.com/app/3352490/"
     }
+  },
+  "simpsons hit and run": {
+    "at": "2026-12-11T04:57:21.132Z",
+    "match": {
+      "appid": 4231510,
+      "name": "The Simpsons™: Hit & Run",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
+      "url": "https://store.steampowered.com/app/4231510/"
+    }
+  },
+  "phoenix wright": {
+    "at": "2026-12-11T04:57:22.631Z",
+    "match": null
+  },
+  "until dawn 2": {
+    "at": "2026-12-11T04:57:24.137Z",
+    "match": null
+  },
+  "resident evil code veronica": {
+    "at": "2026-12-11T04:57:25.628Z",
+    "match": null
+  },
+  "crossfire": {
+    "at": "2026-12-11T04:57:28.610Z",
+    "match": {
+      "appid": 4687500,
+      "name": "Crossfire",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4687500/34be6a0dca64984114ef8094a8cb33c9e5fea53f/header.jpg?t=1796960896",
+      "url": "https://store.steampowered.com/app/4687500/"
+    }
+  },
+  "armored core prisoner s vigil": {
+    "at": "2026-12-11T04:57:31.632Z",
+    "match": {
+      "appid": 4413800,
+      "name": "ARMORED CORE PRISONER'S VIGIL",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
+      "url": "https://store.steampowered.com/app/4413800/"
+    }
+  },
+  "judas": {
+    "at": "2026-12-11T04:57:34.685Z",
+    "match": {
+      "appid": 388860,
+      "name": "Judas",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
+      "url": "https://store.steampowered.com/app/388860/"
+    }
   }
 }
