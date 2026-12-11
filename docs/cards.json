@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-11T08:10:26.443Z",
+  "generated_at": "2026-12-11T10:57:39.865Z",
   "version": 1,
   "cards": [
+    {
+      "id": "5bf551b7288d",
+      "category": "release",
+      "tldr": "A remaster of The Simpsons: Hit & Run has been officially announced by Activision at The Game Awards.",
+      "why_it_matters": "Fans of the original driving and action game can now watch for details, though platforms and a release date are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Simpsons: Hit & Run",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+        "published_at": "2026-12-11T08:34:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
+        "steam_appid": 4231510,
+        "steam_url": "https://store.steampowered.com/app/4231510/"
+      },
+      "created_at": "2026-12-11T10:56:47.322Z"
+    },
     {
       "id": "0d2bddf681f6",
       "category": "release",
@@ -194,6 +215,36 @@
       "created_at": "2026-12-11T04:57:02.540Z"
     },
     {
+      "id": "d0e3a782fe49",
+      "category": "release",
+      "tldr": "Resident Evil Veronica, a remake of Code Veronica, has been given an autumn 2027 release date.",
+      "why_it_matters": "Fans of survival horror can add it to their wishlist now. Platforms are listed as PlayStation 5 and Xbox Series, with the full launch details still to be confirmed.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Resident Evil Veronica",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
+        "published_at": "2026-12-11T03:38:06.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026"
+        },
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339",
+        "steam_appid": 4824610,
+        "steam_url": "https://store.steampowered.com/app/4824610/"
+      },
+      "created_at": "2026-12-11T10:56:57.385Z"
+    },
+    {
       "id": "f84f54e518d6",
       "category": "release",
       "tldr": "ATLUS has teased the protagonist's appearance for Persona 6 during The Game Awards 2026.",
@@ -218,6 +269,27 @@
         "steam_url": "https://store.steampowered.com/app/2649560/"
       },
       "created_at": "2026-12-11T04:57:09.131Z"
+    },
+    {
+      "id": "a850452dd3d1",
+      "category": "release",
+      "tldr": "Nekome: Nazi Hunter, a single-player third-person action game, is set to launch in early 2027.",
+      "why_it_matters": "Action fans can add it to their wishlist now. Full platform details and pricing are not covered in this summary, so check those before buying.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Nekome: Nazi Hunter",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/nekome-nazi-hunter-launches-in-early-2027",
+        "published_at": "2026-12-11T03:31:22.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200110/e83850231b28a06bb57543b802b299d71871d350/header.jpg?t=1796959857",
+        "steam_appid": 4200110,
+        "steam_url": "https://store.steampowered.com/app/4200110/"
+      },
+      "created_at": "2026-12-11T10:57:02.229Z"
     },
     {
       "id": "3f898bf5dea2",
@@ -355,6 +427,65 @@
       "created_at": "2026-12-11T08:09:50.191Z"
     },
     {
+      "id": "ddbddb9882de",
+      "category": "release",
+      "tldr": "Rundisc and Focus Entertainment revealed The Fall of Sil Myrrha, a puzzle-adventure set in the Chants of Sennaar universe.",
+      "why_it_matters": "A new puzzle-adventure from the Chants of Sennaar studio, with four playable characters. Not an action or shooter game, so worth a wishlist only if puzzle-adventures appeal to you.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Fall of Sil Myrrha",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/",
+        "published_at": "2026-12-11T03:08:48.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/d9e541370e687c33160180a99a9cca03143a0402/header.jpg?t=1796975521",
+        "steam_appid": 3225710,
+        "steam_url": "https://store.steampowered.com/app/3225710/"
+      },
+      "created_at": "2026-12-11T10:57:03.724Z"
+    },
+    {
+      "id": "c42a4528736d",
+      "category": "release",
+      "tldr": "Spyro: A Realm Beyond, an open world sequel from Toys For Bob, has a release date of 2 April 2027.",
+      "why_it_matters": "It launches on Xbox Series X/S, PS5, PC and Nintendo Switch 2, so players on any of these can plan to check it out. Pre-orders include a chonky Spyro skin.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Spyro: A Realm Beyond",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+        "published_at": "2026-12-11T02:56:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/09b109726c8458478e4c2f36f3784a9a4c24edac/header.jpg?t=1781623703",
+        "steam_appid": 4245560,
+        "steam_url": "https://store.steampowered.com/app/4245560/"
+      },
+      "created_at": "2026-12-11T10:57:05.648Z"
+    },
+    {
+      "id": "611769082fde",
+      "category": "release",
+      "tldr": "Back 4 Blood 2 was officially unveiled at The Game Awards 2026, with a release date of 27 May.",
+      "why_it_matters": "A co-op shooter from the Left 4 Dead successor's studio is now dated for PC, PS5 and Xbox Series X/S. Worth wishlisting and watching the trailer for gameplay details.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Back 4 Blood 2",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
+        "published_at": "2026-12-11T02:55:40.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T10:57:06.657Z"
+    },
+    {
       "id": "6d4b7c6ab629",
       "category": "release",
       "tldr": "Spyro: A Realm Beyond has a launch date of April 2, 2027, for PS5, Xbox Series, Switch 2 and PC.",
@@ -452,6 +583,27 @@
       "created_at": "2026-12-11T08:10:01.279Z"
     },
     {
+      "id": "5dcfb6a9f7ff",
+      "category": "release",
+      "tldr": "A new trailer for Tomb Raider: Legacy of Atlantis, focused on gameplay, was shown at The Game Awards.",
+      "why_it_matters": "The trailer previews gameplay across several locations, so fans of the series can look out for it. Release details are not covered in the story.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Tomb Raider: Legacy of Atlantis",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
+        "published_at": "2026-12-11T02:47:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1796957654",
+        "steam_appid": 3558670,
+        "steam_url": "https://store.steampowered.com/app/3558670/"
+      },
+      "created_at": "2026-12-11T10:57:13.624Z"
+    },
+    {
       "id": "be3f460bcb94",
       "category": "release",
       "tldr": "It Takes Another Two has been announced for PS5, Xbox Series, Switch 2 and PC.",
@@ -473,6 +625,23 @@
       "created_at": "2026-12-11T08:10:07.896Z"
     },
     {
+      "id": "d9462ce07cef",
+      "category": "release",
+      "tldr": "The Witcher 4 showed a new cinematic trailer at The Game Awards 2026, focusing on its characters.",
+      "why_it_matters": "Players wanting a fresh look at The Witcher 4 now have a trailer to watch, though no release date or platforms are confirmed in this coverage.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
+        "published_at": "2026-12-11T02:35:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T10:57:20.472Z"
+    },
+    {
       "id": "225f8eca130b",
       "category": "release",
       "tldr": "Lords of the Fallen II has a set launch date of April 29, 2027.",
@@ -492,6 +661,27 @@
         "steam_url": "https://store.steampowered.com/app/4767480/"
       },
       "created_at": "2026-12-11T08:10:09.375Z"
+    },
+    {
+      "id": "8050178630a0",
+      "category": "release",
+      "tldr": "Tomb Raider: Legacy of Atlantis reveals a new present-day storyline linking Lara's earliest adventure to her future.",
+      "why_it_matters": "Players who enjoyed the previewed Peru tombs and Greece reveal can expect a narrative connection to Tomb Raider: Catalyst. Details of the story itself are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Tomb Raider: Legacy of Atlantis",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/10/tomb-raider-legacy-of-atlantis-narrative-layer/",
+        "published_at": "2026-12-11T02:32:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1796957654",
+        "steam_appid": 3558670,
+        "steam_url": "https://store.steampowered.com/app/3558670/"
+      },
+      "created_at": "2026-12-11T10:57:24.865Z"
     },
     {
       "id": "628d6d452c42",
@@ -534,6 +724,23 @@
         "steam_url": "https://store.steampowered.com/app/4231510/"
       },
       "created_at": "2026-12-11T08:10:12.943Z"
+    },
+    {
+      "id": "ed5c5108c287",
+      "category": "release",
+      "tldr": "Crystal Dynamics, developer of Marvel's Avengers, has announced a Lord of the Rings: Legolas game.",
+      "why_it_matters": "Details on platforms, release timing and gameplay are not yet confirmed, so there is nothing to act on yet. Worth adding to your watchlist if you enjoy action adventures.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Lord of the Rings: Legolas",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+        "published_at": "2026-12-11T02:25:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-11T10:57:25.949Z"
     },
     {
       "id": "c75783ea3c1d",
@@ -1017,206 +1224,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-10T14:09:05.608Z"
-    },
-    {
-      "id": "9ad3dfdbb0f1",
-      "category": "release",
-      "tldr": "Unrivaled Under The Sun, a beat 'em up with RPG elements, has been newly announced.",
-      "why_it_matters": "Players who enjoy action games can wishlist it. The summary suggests fighting skills grow through friendships and unusual training, but release details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Unrivaled Under The Sun",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
-        "published_at": "2026-12-10T13:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564180/56ef805df1d783166994d54fcbfae31757400167/header.jpg?t=1796777656",
-        "steam_appid": 5564180,
-        "steam_url": "https://store.steampowered.com/app/5564180/"
-      },
-      "created_at": "2026-12-10T14:09:10.246Z"
-    },
-    {
-      "id": "a616bd1ae682",
-      "category": "release",
-      "tldr": "Call of Juarez Gunslinger is free to claim on Steam, but only for a limited time.",
-      "why_it_matters": "Players who want the Western shooter for free should claim it before the offer ends on Friday. It is a celebration of Techland's 35th anniversary.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Call of Juarez Gunslinger",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/call-of-juarez-gunslinger-is-free-to-claim-on-steam-but-only-until-friday/",
-        "published_at": "2026-12-10T13:06:38.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
-        "steam_appid": 204450,
-        "steam_url": "https://store.steampowered.com/app/204450/"
-      },
-      "created_at": "2026-12-10T14:09:11.561Z"
-    },
-    {
-      "id": "5223275e06d8",
-      "category": "release",
-      "tldr": "Part 2 of the free Gran Turismo 7 Spec IV update launches today, adding seven cars and Family Mode.",
-      "why_it_matters": "Players can now download the update for new cars, the returning Autumn Ring with new layouts, and a driving-learning mode. Fans of racing games should check it out.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Gran Turismo 7",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
-        "published_at": "2026-12-10T13:00:15.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T14:09:19.504Z"
-    },
-    {
-      "id": "aef3a2e56c49",
-      "category": "industry",
-      "tldr": "The Game Awards 2026 is taking place, with live coverage of reveals and announcements as they happen.",
-      "why_it_matters": "A live event with reveals likely, but specific announcements are still unknown from this summary. Check the live coverage for shooter and action game news worth wishlisting.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-        "published_at": "2026-12-10T12:55:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T14:09:20.635Z"
-    },
-    {
-      "id": "d45ffc1b5f60",
-      "category": "hardware",
-      "tldr": "Intel VP appears to confirm Nova Lake's compute tiles will use the newer 18A-P manufacturing process.",
-      "why_it_matters": "The process is said to deliver about 9% better performance at the same power, so PC builders may want to watch Nova Lake's launch timing and benchmarks.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
-        "published_at": "2026-12-10T12:40:05.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T16:53:42.077Z"
-    },
-    {
-      "id": "407cd7dcb547",
-      "category": "release",
-      "tldr": "CONTROL Resonant version 1.5 update is now out, adding Photo Mode and a narrative-focused Story Mode.",
-      "why_it_matters": "Action fans get new ways to play and revisit the game, with Story Mode suited to those wanting less combat. Details beyond the headline features are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "CONTROL Resonant",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/control-resonant-version-1-5-update-now-available-adds-photo-mode-narrative-focused-story-mode-and-more",
-        "published_at": "2026-12-10T12:05:37.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
-        "steam_appid": 3669870,
-        "steam_url": "https://store.steampowered.com/app/3669870/"
-      },
-      "created_at": "2026-12-10T14:09:29.104Z"
-    },
-    {
-      "id": "d8255ad1a490",
-      "category": "release",
-      "tldr": "IO Interactive has released a free DLC called You Only Live Once for 007 First Light.",
-      "why_it_matters": "Players who already own 007 First Light can download the free expansion now. The summary gives no details on content, so what it adds is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "007 First Light",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/007-first-light-free-dlc-you-only-live-once-now-available",
-        "published_at": "2026-12-10T12:00:24.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
-        "steam_appid": 3768760,
-        "steam_url": "https://store.steampowered.com/app/3768760/"
-      },
-      "created_at": "2026-12-10T22:33:22.685Z"
-    },
-    {
-      "id": "1c1ae8602d3e",
-      "category": "release",
-      "tldr": "Marathon's Symbiosis update has launched, adding a PvE mode alongside its existing PvP and extraction gameplay.",
-      "why_it_matters": "Marathon is moving from a purely PvPvE extraction shooter toward catering to both PvE and PvP players, so shooter fans may want to check whether the new mode suits them.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
-        "published_at": "2026-12-10T11:52:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-10T16:53:43.645Z"
-    },
-    {
-      "id": "9658f77bdb9e",
-      "category": "release",
-      "tldr": "Report: Star Wars: Knights of the Old Republic Remake has leaked via the Microsoft Store, ahead of The Game Awards.",
-      "why_it_matters": "The leak reportedly includes screenshots and a trailer, so the game is closer to a public reveal. Players wanting details should wait for the official announcement at The Game Awards.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars: Knights of the Old Republic Remake",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
-        "published_at": "2026-12-10T11:04:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T16:53:49.151Z"
-    },
-    {
-      "id": "c99fd562fc67",
-      "category": "release",
-      "tldr": "Report: GTA 6's online mode may not launch until summer 2027 or later, according to a new claim.",
-      "why_it_matters": "A PC port is also rumoured for early 2027, so PC players may get the game before its online mode. Still unknown: confirmed dates for both.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
-        "published_at": "2026-12-10T10:47:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-10T10:57:11.812Z"
     }
   ]
 }

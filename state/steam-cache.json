@@ -2645,5 +2645,45 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/0cb3a8003d45231764f47e95fdc1450f4ca304f6/header.jpg?t=1796956795",
       "url": "https://store.steampowered.com/app/4377440/"
     }
+  },
+  "resident evil veronica": {
+    "at": "2026-12-11T10:57:29.303Z",
+    "match": {
+      "appid": 4824610,
+      "name": "Resident Evil Veronica",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339",
+      "url": "https://store.steampowered.com/app/4824610/"
+    }
+  },
+  "nekome nazi hunter": {
+    "at": "2026-12-11T10:57:32.344Z",
+    "match": {
+      "appid": 4200110,
+      "name": "Nekome: Nazi Hunter ",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200110/e83850231b28a06bb57543b802b299d71871d350/header.jpg?t=1796959857",
+      "url": "https://store.steampowered.com/app/4200110/"
+    }
+  },
+  "fall of sil myrrha": {
+    "at": "2026-12-11T10:57:35.317Z",
+    "match": {
+      "appid": 3225710,
+      "name": "The Fall of Sil Myrrha",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/d9e541370e687c33160180a99a9cca03143a0402/header.jpg?t=1796975521",
+      "url": "https://store.steampowered.com/app/3225710/"
+    }
+  },
+  "tomb raider legacy of atlantis": {
+    "at": "2026-12-11T10:57:38.327Z",
+    "match": {
+      "appid": 3558670,
+      "name": "Tomb Raider: Legacy of Atlantis",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1796957654",
+      "url": "https://store.steampowered.com/app/3558670/"
+    }
+  },
+  "lord of the rings legolas": {
+    "at": "2026-12-11T10:57:39.855Z",
+    "match": null
   }
 }
