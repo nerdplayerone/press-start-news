@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:57:05.465Z",
+  "generated_at": "2026-12-12T10:35:46.438Z",
   "version": 1,
   "cards": [
     {
@@ -289,6 +289,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T13:59:01.143Z"
+    },
+    {
+      "id": "5a13de85564d",
+      "category": "hardware",
+      "tldr": "A limited edition Nintendo Switch 2 themed after The Duskbloods will launch on the same day as the game.",
+      "why_it_matters": "Fans of FromSoftware's PvPvE multiplayer game can look out for a themed console, an amiibo and a Collector's Edition. Check the launch details before deciding whether to buy.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Duskbloods",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+        "published_at": "2026-12-11T09:39:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-12T10:35:24.127Z"
     },
     {
       "id": "5bf551b7288d",
@@ -1199,23 +1216,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T10:57:25.949Z"
-    },
-    {
-      "id": "ad7af011ab5b",
-      "category": "release",
-      "tldr": "Shinji Mikami has announced Project Sanguis, one of three projects in development at his new studio.",
-      "why_it_matters": "Mikami directed the original Resident Evil and Resident Evil 4, so this is worth watching. Platforms, release timing and gameplay are still unknown, so wishlist it only once details emerge.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Project Sanguis",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
-        "published_at": "2026-12-11T02:12:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T16:50:18.686Z"
     }
   ]
 }
