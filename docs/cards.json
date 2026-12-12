@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-12T16:25:43.225Z",
+  "generated_at": "2026-12-12T19:32:49.509Z",
   "version": 1,
   "cards": [
+    {
+      "id": "85c08334d1fc",
+      "category": "release",
+      "tldr": "Crimson Desert's latest update raises the Honorary Greymane hire limit from 30 to 100.",
+      "why_it_matters": "The update also lets NPCs attend your wedding, so fans of the open-world action game have new reasons to return. The source gives no further detail on other changes.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Crimson Desert",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+        "published_at": "2026-12-12T18:20:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-12T19:32:26.361Z"
+    },
+    {
+      "id": "7c8b7eb0b223",
+      "category": "industry",
+      "tldr": "Exodus developer Archetype hopes its game can match BioWare, the Mass Effect studio that has closed.",
+      "why_it_matters": "Exodus is pitched as a spiritual successor to Mass Effect, so action and RPG fans may want to watch it, though the summary offers no release details.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Exodus",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+        "published_at": "2026-12-12T18:00:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
+        "steam_appid": 3230960,
+        "steam_url": "https://store.steampowered.com/app/3230960/"
+      },
+      "created_at": "2026-12-12T19:32:29.223Z"
+    },
+    {
+      "id": "4cbaa855f545",
+      "category": "release",
+      "tldr": "Bungie outline upcoming PvP modes and shell customisation for Marathon, including a March update.",
+      "why_it_matters": "Players who like Marathon's shooter combat can expect new PvP modes and more ways to personalise shells, with the March update the key date to watch.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+        "published_at": "2026-12-12T17:11:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-12T19:32:39.104Z"
+    },
     {
       "id": "84083be0ebdf",
       "category": "industry",
@@ -1152,74 +1211,6 @@
         "steam_url": "https://store.steampowered.com/app/4377440/"
       },
       "created_at": "2026-12-11T08:10:07.896Z"
-    },
-    {
-      "id": "d9462ce07cef",
-      "category": "release",
-      "tldr": "The Witcher 4 showed a new cinematic trailer at The Game Awards 2026, focusing on its characters.",
-      "why_it_matters": "Players wanting a fresh look at The Witcher 4 now have a trailer to watch, though no release date or platforms are confirmed in this coverage.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
-        "published_at": "2026-12-11T02:35:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/"
-        },
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-11T10:57:20.472Z"
-    },
-    {
-      "id": "225f8eca130b",
-      "category": "release",
-      "tldr": "Lords of the Fallen II has a set launch date of April 29, 2027.",
-      "why_it_matters": "Action RPG fans who like soulslikes now have a date to plan around. Check the platform list for your console before adding it to your wishlist.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Lords of the Fallen II",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/lords-of-the-fallen-ii-launches-april-29-2027",
-        "published_at": "2026-12-11T02:34:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767480/a34e3c4d4088e71c7d2cdc5445dc950abd2521db/header.jpg?t=1794917531",
-        "steam_appid": 4767480,
-        "steam_url": "https://store.steampowered.com/app/4767480/"
-      },
-      "created_at": "2026-12-11T08:10:09.375Z"
-    },
-    {
-      "id": "8050178630a0",
-      "category": "release",
-      "tldr": "Tomb Raider: Legacy of Atlantis reveals a new present-day storyline linking Lara's earliest adventure to her future.",
-      "why_it_matters": "Players who enjoyed the previewed Peru tombs and Greece reveal can expect a narrative connection to Tomb Raider: Catalyst. Details of the story itself are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Tomb Raider: Legacy of Atlantis",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/10/tomb-raider-legacy-of-atlantis-narrative-layer/",
-        "published_at": "2026-12-11T02:32:39.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1796957654",
-        "steam_appid": 3558670,
-        "steam_url": "https://store.steampowered.com/app/3558670/"
-      },
-      "created_at": "2026-12-11T10:57:24.865Z"
     }
   ]
 }
