@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-12T01:57:37.587Z",
+  "generated_at": "2026-12-12T04:47:58.800Z",
   "version": 1,
   "cards": [
+    {
+      "id": "83226b48db82",
+      "category": "release",
+      "tldr": "Until Dawn 2 showcase revealed its composer and soundtrack details, plus new gameplay and a cast panel.",
+      "why_it_matters": "Players wanting the horror sequel's atmosphere can note the title track and soundtrack details now. Release timing and platforms are still unknown from this story.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Until Dawn 2",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+        "published_at": "2026-12-12T04:08:37.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-12T04:47:48.948Z"
+    },
     {
       "id": "a12fdb65fe39",
       "category": "release",
@@ -1199,23 +1216,6 @@
         "steam_url": "https://store.steampowered.com/app/3061930/"
       },
       "created_at": "2026-12-11T16:50:20.524Z"
-    },
-    {
-      "id": "eb77b20d9b76",
-      "category": "release",
-      "tldr": "FromSoftware's The Duskbloods has a release date of 18th March, exclusively on Switch 2.",
-      "why_it_matters": "Switch 2 owners who like action games now have a set date to plan around. Others will need a different console to play it.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Duskbloods",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
-        "published_at": "2026-12-11T02:09:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T16:50:22.291Z"
     }
   ]
 }
