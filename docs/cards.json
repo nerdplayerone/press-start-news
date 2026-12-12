@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-11T22:25:30.147Z",
+  "generated_at": "2026-12-12T01:57:37.587Z",
   "version": 1,
   "cards": [
+    {
+      "id": "a12fdb65fe39",
+      "category": "release",
+      "tldr": "A BioShock remake is said to fully realise Rapture, scenes the original scaled back on.",
+      "why_it_matters": "Fans of the original may want to revisit it, but the source gives no release date, platforms or price yet, so wishlist decisions must wait.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "BioShock",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+        "published_at": "2026-12-11T22:48:52.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
+        "steam_appid": 4029400,
+        "steam_url": "https://store.steampowered.com/app/4029400/"
+      },
+      "created_at": "2026-12-12T01:57:21.824Z"
+    },
     {
       "id": "6e8211aaede0",
       "category": "release",
@@ -737,6 +758,27 @@
       "created_at": "2026-12-11T08:09:50.191Z"
     },
     {
+      "id": "171f329e06b6",
+      "category": "release",
+      "tldr": "Snail has released a new trailer and screenshots for For the Stars, an intergalactic open universe survival game.",
+      "why_it_matters": "Players who enjoy survival games can add For the Stars to their wishlist, though the input gives no release date or platforms yet, so details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "For the Stars",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
+        "published_at": "2026-12-11T03:09:49.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/header.jpg?t=1796958692",
+        "steam_appid": 1415230,
+        "steam_url": "https://store.steampowered.com/app/1415230/"
+      },
+      "created_at": "2026-12-12T01:57:27.443Z"
+    },
+    {
       "id": "ddbddb9882de",
       "category": "release",
       "tldr": "Rundisc and Focus Entertainment revealed The Fall of Sil Myrrha, a puzzle-adventure set in the Chants of Sennaar universe.",
@@ -1174,48 +1216,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T16:50:22.291Z"
-    },
-    {
-      "id": "acc9e1937068",
-      "category": "release",
-      "tldr": "Exodus has a playable demo on Steam, offering one hour of play with a choice of character.",
-      "why_it_matters": "Players who want to try Exodus before buying can now sample an hour on Steam, including selecting which Jun to play as.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Exodus",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
-        "published_at": "2026-12-11T02:09:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
-        "steam_appid": 3230960,
-        "steam_url": "https://store.steampowered.com/app/3230960/"
-      },
-      "created_at": "2026-12-11T13:59:16.963Z"
-    },
-    {
-      "id": "5d1ed0b0758b",
-      "category": "release",
-      "tldr": "A playable demo for sci-fi RPG Exodus is now available on PC, PlayStation 5 and Xbox Series X/S.",
-      "why_it_matters": "Players who like Mass Effect-style role-playing can try it before buying. The demo covers the game's planned platforms, so it is worth a look if you own any of them.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Exodus",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
-        "published_at": "2026-12-11T02:08:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
-        "steam_appid": 3230960,
-        "steam_url": "https://store.steampowered.com/app/3230960/"
-      },
-      "created_at": "2026-12-11T16:50:23.420Z"
     }
   ]
 }
