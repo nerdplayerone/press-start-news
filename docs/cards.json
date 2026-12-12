@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-12T10:35:46.438Z",
+  "generated_at": "2026-12-12T13:42:03.452Z",
   "version": 1,
   "cards": [
+    {
+      "id": "01b3a89da0eb",
+      "category": "release",
+      "tldr": "Subnautica 2 is reviewed by Rock Paper Shotgun, which praises its depth and mystery despite familiar elements.",
+      "why_it_matters": "A reviewed sequel to a well-known underwater survival game, useful for deciding whether to wishlist or wait. The summary gives no release date or platforms, so those remain unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Subnautica 2",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+        "published_at": "2026-12-12T12:00:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
+        "steam_appid": 1962700,
+        "steam_url": "https://store.steampowered.com/app/1962700/"
+      },
+      "created_at": "2026-12-12T13:41:47.768Z"
+    },
+    {
+      "id": "3685a2e2dccf",
+      "category": "industry",
+      "tldr": "007 First Light has sold more than 5 million copies.",
+      "why_it_matters": "A strong sales milestone suggests more Bond-style action games from IO Interactive may follow. Shooter fans may want to check whether it suits them.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "007 First Light",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+        "published_at": "2026-12-12T11:04:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
+        "steam_appid": 3768760,
+        "steam_url": "https://store.steampowered.com/app/3768760/"
+      },
+      "created_at": "2026-12-12T13:41:50.124Z"
+    },
     {
       "id": "83226b48db82",
       "category": "release",
@@ -1178,44 +1220,6 @@
         "steam_url": "https://store.steampowered.com/app/4231510/"
       },
       "created_at": "2026-12-11T08:10:11.097Z"
-    },
-    {
-      "id": "6664081bd6b2",
-      "category": "release",
-      "tldr": "A remake of The Simpsons: Hit & Run has been announced for PS5, Xbox Series, Switch 2 and PC.",
-      "why_it_matters": "Publisher Activision and developer Beenox are behind it, so players who enjoyed the original can add it to their wishlists. Release dates and prices are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Simpsons: Hit & Run",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/the-simpsons-hit-run-remake-announced-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-11T02:30:46.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
-        "steam_appid": 4231510,
-        "steam_url": "https://store.steampowered.com/app/4231510/"
-      },
-      "created_at": "2026-12-11T08:10:12.943Z"
-    },
-    {
-      "id": "ed5c5108c287",
-      "category": "release",
-      "tldr": "Crystal Dynamics, developer of Marvel's Avengers, has announced a Lord of the Rings: Legolas game.",
-      "why_it_matters": "Details on platforms, release timing and gameplay are not yet confirmed, so there is nothing to act on yet. Worth adding to your watchlist if you enjoy action adventures.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Lord of the Rings: Legolas",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
-        "published_at": "2026-12-11T02:25:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T10:57:25.949Z"
     }
   ]
 }
