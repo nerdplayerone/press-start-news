@@ -2788,5 +2788,14 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/header.jpg?t=1796958692",
       "url": "https://store.steampowered.com/app/1415230/"
     }
+  },
+  "wandering sword": {
+    "at": "2026-12-12T07:57:05.458Z",
+    "match": {
+      "appid": 1876890,
+      "name": "Wandering Sword",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876890/44686407cf63ce1c05c9fe3bd07e0df55307bd01/header.jpg?t=1774667199",
+      "url": "https://store.steampowered.com/app/1876890/"
+    }
   }
 }

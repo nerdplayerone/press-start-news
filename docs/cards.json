@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:47:58.800Z",
+  "generated_at": "2026-12-12T07:57:05.465Z",
   "version": 1,
   "cards": [
     {
@@ -348,6 +348,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T08:09:34.422Z"
+    },
+    {
+      "id": "44fe933a8eaf",
+      "category": "release",
+      "tldr": "Wandering Sword's release on PS5, Xbox Series, Switch 2 and Switch has been delayed to March 18, 2027.",
+      "why_it_matters": "If you were planning to play it soon, you now have until March 2027. The summary is cut off, so the reason for the delay is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Wandering Sword",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027",
+        "published_at": "2026-12-11T04:30:03.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876890/44686407cf63ce1c05c9fe3bd07e0df55307bd01/header.jpg?t=1774667199",
+        "steam_appid": 1876890,
+        "steam_url": "https://store.steampowered.com/app/1876890/"
+      },
+      "created_at": "2026-12-12T07:57:02.644Z"
     },
     {
       "id": "44fea0b06a6c",
@@ -1195,27 +1216,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T16:50:18.686Z"
-    },
-    {
-      "id": "62705b5cef77",
-      "category": "release",
-      "tldr": "Clutch, a story-led open-world racing game from former Forza Horizon developers, now has a release date.",
-      "why_it_matters": "Clutch arrives on 8th March on PC, PS5 and Xbox Series S/X. Racing fans wanting a narrative-driven open-world experience may want to wishlist it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Clutch",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
-        "published_at": "2026-12-11T02:12:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3061930/c1d668f5c568850683c01d5e5a7a19d0e1d8bbbb/header.jpg?t=1796992905",
-        "steam_appid": 3061930,
-        "steam_url": "https://store.steampowered.com/app/3061930/"
-      },
-      "created_at": "2026-12-11T16:50:20.524Z"
     }
   ]
 }
