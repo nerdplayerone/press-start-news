@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-12T13:42:03.452Z",
+  "generated_at": "2026-12-12T16:25:43.225Z",
   "version": 1,
   "cards": [
+    {
+      "id": "84083be0ebdf",
+      "category": "industry",
+      "tldr": "BioShock remake developers asked Ken Levine what he wished he had done better in the original.",
+      "why_it_matters": "The remake team used Levine's own answers as a starting point, so players may see fixes to the original's weak spots. Specific changes are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "BioShock",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+        "published_at": "2026-12-12T13:43:24.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
+        "steam_appid": 4029400,
+        "steam_url": "https://store.steampowered.com/app/4029400/"
+      },
+      "created_at": "2026-12-12T16:25:31.727Z"
+    },
     {
       "id": "01b3a89da0eb",
       "category": "release",
@@ -1199,27 +1220,6 @@
         "steam_url": "https://store.steampowered.com/app/3558670/"
       },
       "created_at": "2026-12-11T10:57:24.865Z"
-    },
-    {
-      "id": "628d6d452c42",
-      "category": "release",
-      "tldr": "A remaster of The Simpsons: Hit & Run is confirmed as real, not cancelled, and due next year.",
-      "why_it_matters": "Fans of the 2003 open-world game can expect it back in 2027, though platforms, price and details are still unknown. Worth adding to a wishlist for now.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Simpsons: Hit & Run",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-        "published_at": "2026-12-11T02:32:12.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
-        "steam_appid": 4231510,
-        "steam_url": "https://store.steampowered.com/app/4231510/"
-      },
-      "created_at": "2026-12-11T08:10:11.097Z"
     }
   ]
 }
