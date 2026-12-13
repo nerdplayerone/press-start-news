@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-12T22:30:02.877Z",
+  "generated_at": "2026-12-13T02:00:22.219Z",
   "version": 1,
   "cards": [
+    {
+      "id": "ceb389884584",
+      "category": "release",
+      "tldr": "The Witcher 4's narrative director says the Witcher books remain the core reference for the game's story.",
+      "why_it_matters": "Fans of the series can expect faithfulness to Andrzej Sapkowski's books, though the summary offers no release date or gameplay details yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+        "published_at": "2026-12-13T01:41:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-13T02:00:03.388Z"
+    },
+    {
+      "id": "607295409676",
+      "category": "release",
+      "tldr": "The Witcher 4 will reportedly borrow character-building and interactive cutscene ideas from Cyberpunk 2077.",
+      "why_it_matters": "Players can expect more varied ways to play Ciri, but details are still unknown, so no action is needed yet beyond keeping an eye on it.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+        "published_at": "2026-12-12T23:15:23.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-13T02:00:05.153Z"
+    },
+    {
+      "id": "1f45e8f068fe",
+      "category": "release",
+      "tldr": "Firefight, the classic Halo co-op mode, is returning as a free update to Halo: Campaign Evolved.",
+      "why_it_matters": "Players of Halo: Campaign Evolved get a free new co-op mode with new maps and challenges. Worth a look if you enjoy wave-based shooter play with friends.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Halo: Campaign Evolved",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+        "published_at": "2026-12-12T22:36:14.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg?t=1786379031",
+        "steam_appid": 2806050,
+        "steam_url": "https://store.steampowered.com/app/2806050/"
+      },
+      "created_at": "2026-12-13T02:00:09.781Z"
+    },
     {
       "id": "85c08334d1fc",
       "category": "release",
@@ -1152,65 +1207,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T08:09:59.417Z"
-    },
-    {
-      "id": "e89b91663368",
-      "category": "release",
-      "tldr": "Back 4 Blood 2, a follow-up to Turtle Rock's co-op zombie shooter, has been revealed with bigger maps and bosses.",
-      "why_it_matters": "Fans of co-op shooters should keep an eye on it; the summary gives no release date or platforms yet, so wishlisting is the only early step.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Back 4 Blood 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
-        "published_at": "2026-12-11T02:47:13.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T08:10:01.279Z"
-    },
-    {
-      "id": "5dcfb6a9f7ff",
-      "category": "release",
-      "tldr": "A new trailer for Tomb Raider: Legacy of Atlantis, focused on gameplay, was shown at The Game Awards.",
-      "why_it_matters": "The trailer previews gameplay across several locations, so fans of the series can look out for it. Release details are not covered in the story.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Tomb Raider: Legacy of Atlantis",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
-        "published_at": "2026-12-11T02:47:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1796957654",
-        "steam_appid": 3558670,
-        "steam_url": "https://store.steampowered.com/app/3558670/"
-      },
-      "created_at": "2026-12-11T10:57:13.624Z"
-    },
-    {
-      "id": "be3f460bcb94",
-      "category": "release",
-      "tldr": "It Takes Another Two has been announced for PS5, Xbox Series, Switch 2 and PC.",
-      "why_it_matters": "Publisher Electronic Arts and developer Hazelight have revealed a sequel to It Takes Two. Co-op fans can add it to their wishlist, though launch date and pricing are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "It Takes Another Two",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-11T02:39:53.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/0cb3a8003d45231764f47e95fdc1450f4ca304f6/header.jpg?t=1796956795",
-        "steam_appid": 4377440,
-        "steam_url": "https://store.steampowered.com/app/4377440/"
-      },
-      "created_at": "2026-12-11T08:10:07.896Z"
     }
   ]
 }
