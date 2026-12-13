@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-13T10:43:05.904Z",
+  "generated_at": "2026-12-13T13:44:33.459Z",
   "version": 1,
   "cards": [
+    {
+      "id": "77c411ba2a96",
+      "category": "release",
+      "tldr": "Phasmophobia's final 2026 update is out, reworking 42 Edgefield Road and returning Krampus for the Winter's Jest event.",
+      "why_it_matters": "Players can jump back in to see the reworked Edgefield Road map and the festive Krampus content. The summary does not say how large the map changes are.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Phasmophobia",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+        "published_at": "2026-12-13T12:00:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg?t=1794312564",
+        "steam_appid": 739630,
+        "steam_url": "https://store.steampowered.com/app/739630/"
+      },
+      "created_at": "2026-12-13T13:44:23.030Z"
+    },
+    {
+      "id": "a3a1122f087f",
+      "category": "industry",
+      "tldr": "The Witcher 4 passed 1 million wishlists within a day of its new trailer at The Game Awards.",
+      "why_it_matters": "Strong early interest suggests the game is highly anticipated, but no release date or platforms are given in this story, so wishlisting now is the only action to take.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+        "published_at": "2026-12-13T11:29:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-13T13:44:26.206Z"
+    },
     {
       "id": "ceb389884584",
       "category": "release",
@@ -1169,44 +1207,6 @@
         "steam_url": "https://store.steampowered.com/app/5669760/"
       },
       "created_at": "2026-12-11T08:09:52.479Z"
-    },
-    {
-      "id": "c030aba2f496",
-      "category": "release",
-      "tldr": "Ragna the Bloodedge from BlazBlue has been announced as a downloadable character for Guilty Gear: Strive.",
-      "why_it_matters": "Fighting game fans who play Guilty Gear: Strive can now look out for this DLC character. Further details such as release timing and price are not covered in this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Guilty Gear: Strive",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/guilty-gear-strive-dlc-character-ragna-the-bloodedge-from-blazblue-announced",
-        "published_at": "2026-12-11T02:51:49.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1788400087",
-        "steam_appid": 1384160,
-        "steam_url": "https://store.steampowered.com/app/1384160/"
-      },
-      "created_at": "2026-12-11T08:09:57.875Z"
-    },
-    {
-      "id": "0ab18096434f",
-      "category": "release",
-      "tldr": "Turtle Rock Studios has announced Back 4 Blood 2 for PS5, Xbox Series and PC.",
-      "why_it_matters": "A co-op shooter sequel for PlayStation, Xbox and PC is now confirmed. Wishlist it and watch for a release date, as the summary gives no timing yet.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Back 4 Blood 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/back-4-blood-2-announced-for-ps5-xbox-series-and-pc",
-        "published_at": "2026-12-11T02:47:42.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T08:09:59.417Z"
     }
   ]
 }
