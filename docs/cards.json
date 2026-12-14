@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-13T22:26:34.675Z",
+  "generated_at": "2026-12-14T02:00:44.369Z",
   "version": 1,
   "cards": [
+    {
+      "id": "f3e130ce11a1",
+      "category": "release",
+      "tldr": "Roger Craig Smith will voice Batman in Injustice 3, and reportedly in Rocksteady's next Arkham game.",
+      "why_it_matters": "The Arkham casting is still a report, not confirmed, so wait for an official announcement before assuming it. Injustice 3 is the firm news for fighting game fans.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Injustice 3",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+        "published_at": "2026-12-13T22:58:37.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-14T02:00:37.285Z"
+    },
+    {
+      "id": "4e9c6182beac",
+      "category": "release",
+      "tldr": "CD Projekt Red says Lady Gaga's inclusion in The Witcher 4 was kept as a studio secret.",
+      "why_it_matters": "Players gain no playable details yet, so there is nothing to wishlist or act on. Watch for further Witcher 4 information, as the reveal gives no release date or platform.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
+        "published_at": "2026-12-13T22:58:21.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-14T02:00:39.000Z"
+    },
     {
       "id": "8e012132dee1",
       "category": "industry",
@@ -1161,48 +1195,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T22:25:17.949Z"
-    },
-    {
-      "id": "e1a7463606b4",
-      "category": "release",
-      "tldr": "Sundown, a science-fiction western card duelling game, has been announced for PC.",
-      "why_it_matters": "It is a card-based duelling game rather than a shooter or action title, so it suits players who enjoy deckbuilders. Release timing and other details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Sundown",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/sci-fi-western-card-dueler-sundown-announced-for-pc",
-        "published_at": "2026-12-11T02:59:03.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4316620/96a2412253044df384eb3a579e288da22f5c1106/header.jpg?t=1796948518",
-        "steam_appid": 4316620,
-        "steam_url": "https://store.steampowered.com/app/4316620/"
-      },
-      "created_at": "2026-12-11T19:45:06.089Z"
-    },
-    {
-      "id": "c42a4528736d",
-      "category": "release",
-      "tldr": "Spyro: A Realm Beyond, an open world sequel from Toys For Bob, has a release date of 2 April 2027.",
-      "why_it_matters": "It launches on Xbox Series X/S, PS5, PC and Nintendo Switch 2, so players on any of these can plan to check it out. Pre-orders include a chonky Spyro skin.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Spyro: A Realm Beyond",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
-        "published_at": "2026-12-11T02:56:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245560/09b109726c8458478e4c2f36f3784a9a4c24edac/header.jpg?t=1781623703",
-        "steam_appid": 4245560,
-        "steam_url": "https://store.steampowered.com/app/4245560/"
-      },
-      "created_at": "2026-12-11T10:57:05.648Z"
     }
   ]
 }
