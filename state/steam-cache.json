@@ -2810,5 +2810,23 @@
   "batman arkham": {
     "at": "2026-12-13T16:23:16.255Z",
     "match": null
+  },
+  "dusk": {
+    "at": "2026-12-14T19:28:53.403Z",
+    "match": {
+      "appid": 519860,
+      "name": "DUSK",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/20283611e9d427c4bfb5c5d23772c988df74a147/header.jpg?t=1796891865",
+      "url": "https://store.steampowered.com/app/519860/"
+    }
+  },
+  "invincible": {
+    "at": "2026-12-14T19:28:56.435Z",
+    "match": {
+      "appid": 731040,
+      "name": "The Invincible",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/header.jpg?t=1796731268",
+      "url": "https://store.steampowered.com/app/731040/"
+    }
   }
 }

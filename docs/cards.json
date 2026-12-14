@@ -1,7 +1,231 @@
 {
-  "generated_at": "2026-12-14T02:00:44.369Z",
+  "generated_at": "2026-12-14T19:28:56.441Z",
   "version": 1,
   "cards": [
+    {
+      "id": "b5ca61ddbf5b",
+      "category": "industry",
+      "tldr": "Saber Interactive's chief says he hopes the Knights of the Old Republic remake becomes the biggest remake ever.",
+      "why_it_matters": "It is an aspiration, not a release detail, so no date, platform or features are known yet. Wishlist it only if you want to follow the project closely.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Star Wars: Knights of the Old Republic",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+        "published_at": "2026-12-14T18:42:09.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
+        "steam_appid": 32370,
+        "steam_url": "https://store.steampowered.com/app/32370/"
+      },
+      "created_at": "2026-12-14T19:28:06.039Z"
+    },
+    {
+      "id": "81e9fc90b18c",
+      "category": "hardware",
+      "tldr": "A Steam Frame owner used Gemini to troubleshoot 6 GHz wireless connection problems.",
+      "why_it_matters": "Players with Steam Frame wireless issues may find AI-assisted troubleshooting helpful, though the input gives no fix details or wider impact yet, so check the full article before acting.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/vr-hardware/steam-frame-owner-uses-gemini-to-fix-6-ghz-wireless-connection-issues-hardware-writer-forced-to-admit-ai-can-be-useful-sometimes-once-again/",
+        "published_at": "2026-12-14T17:59:07.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-14T19:28:11.897Z"
+    },
+    {
+      "id": "a051a371b9cc",
+      "category": "release",
+      "tldr": "Dusk, the retro-style boomer shooter, is getting a co-op mode nearly ten years after launch.",
+      "why_it_matters": "Players who love fast retro shooters can now play Dusk with a friend. Details on how the co-op works are still unknown, so check the release notes before diving in.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Dusk",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
+        "published_at": "2026-12-14T17:59:05.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/20283611e9d427c4bfb5c5d23772c988df74a147/header.jpg?t=1796891865",
+        "steam_appid": 519860,
+        "steam_url": "https://store.steampowered.com/app/519860/"
+      },
+      "created_at": "2026-12-14T19:28:13.389Z"
+    },
+    {
+      "id": "ef89e379be87",
+      "category": "industry",
+      "tldr": "GZDoom, a long-standing Doom source port, has been archived, a year after a modding split led to the UZDoom fork.",
+      "why_it_matters": "Players of Doom mods should check that their favourite mods still work with UZDoom, the fork that has become the main alternative. The source port's future support is still unclear.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
+        "published_at": "2026-12-14T16:30:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-14T19:28:25.072Z"
+    },
+    {
+      "id": "517546c28167",
+      "category": "release",
+      "tldr": "Team Cherry's free Silksong expansion Sea of Sorrow adds a sea-based side journey with climbs, hook-versus-needle duels and pirate bugs.",
+      "why_it_matters": "Silksong players can try it at no cost. The review calls it experimental rather than just bigger, so it is worth checking out for a fresh take on the game.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Hollow Knight: Silksong",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/sea-of-sorrow-is-an-excitingly-unorthodox-side-voyage-for-hollow-knight-silksong-despite-serving-the-tyranny-of-fishing-minigames",
+        "published_at": "2026-12-14T16:02:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+        "steam_appid": 1030300,
+        "steam_url": "https://store.steampowered.com/app/1030300/"
+      },
+      "created_at": "2026-12-14T19:28:28.573Z"
+    },
+    {
+      "id": "1cccdefa3428",
+      "category": "release",
+      "tldr": "Jennifer Hale is returning to voice Bastila Shan in the upcoming Knights of the Old Republic remake.",
+      "why_it_matters": "Fans of the original RPG get a familiar voice back, but release details are not in this announcement, so keep an eye out for a date before wishlisting.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars: Knights of the Old Republic",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
+        "published_at": "2026-12-14T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
+        "steam_appid": 32370,
+        "steam_url": "https://store.steampowered.com/app/32370/"
+      },
+      "created_at": "2026-12-14T19:28:31.331Z"
+    },
+    {
+      "id": "8b48ea3dd419",
+      "category": "industry",
+      "tldr": "The Witcher 4 director discusses keeping a Lady Gaga reveal secret before The Game Awards.",
+      "why_it_matters": "The interview covers the reveal and open-world development, but no release date or platform details are given here, so the practical outlook for players is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/",
+        "published_at": "2026-12-14T15:45:11.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-14T19:28:33.081Z"
+    },
+    {
+      "id": "a7e187f39a0c",
+      "category": "release",
+      "tldr": "Xbox Game Studios and Playground Games released a 15-minute gameplay video of the Forza Horizon 6 expansion Racers Paradise.",
+      "why_it_matters": "Players who own Forza Horizon 6 can watch the footage to judge whether the expansion is worth buying. Details beyond the video are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Forza Horizon 6",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-15-minutes-of-gameplay",
+        "published_at": "2026-12-14T15:19:31.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1796963323",
+        "steam_appid": 2483190,
+        "steam_url": "https://store.steampowered.com/app/2483190/"
+      },
+      "created_at": "2026-12-14T19:28:36.174Z"
+    },
+    {
+      "id": "cf83bd2e47bd",
+      "category": "release",
+      "tldr": "The Invincible, a philosophical science-fiction adventure, is now available on Nintendo Switch.",
+      "why_it_matters": "Switch owners who like thoughtful sci-fi adventures can now buy it on the console. Other platforms and extra details are not covered in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Invincible",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-invincible-now-available-for-switch",
+        "published_at": "2026-12-14T14:56:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/header.jpg?t=1796731268",
+        "steam_appid": 731040,
+        "steam_url": "https://store.steampowered.com/app/731040/"
+      },
+      "created_at": "2026-12-14T19:28:42.342Z"
+    },
+    {
+      "id": "2319fe0edfb9",
+      "category": "industry",
+      "tldr": "Remedy explains why its games feel so different, and how Control and Control Resonant connect.",
+      "why_it_matters": "Useful context if you're following Control Resonant, but the summary gives no release date or platforms, so there's nothing to act on yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Control Resonant",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
+        "published_at": "2026-12-14T14:26:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
+        "steam_appid": 3669870,
+        "steam_url": "https://store.steampowered.com/app/3669870/"
+      },
+      "created_at": "2026-12-14T19:28:46.823Z"
+    },
+    {
+      "id": "0c4e46692e5f",
+      "category": "release",
+      "tldr": "Larian Studios will show over an hour of live Divinity gameplay at PAX East 2027.",
+      "why_it_matters": "Divinity is a major RPG, so this is worth tracking, though the reveal is in August and the sources give no details on platforms or release date yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Divinity",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027",
+        "published_at": "2026-12-14T14:05:36.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/"
+        },
+        {
+          "outlet": "VGC",
+          "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-14T19:28:50.707Z"
+    },
     {
       "id": "f3e130ce11a1",
       "category": "release",
@@ -959,242 +1183,6 @@
         "steam_url": "https://store.steampowered.com/app/2649560/"
       },
       "created_at": "2026-12-11T04:57:09.131Z"
-    },
-    {
-      "id": "a850452dd3d1",
-      "category": "release",
-      "tldr": "Nekome: Nazi Hunter, a single-player third-person action game, is set to launch in early 2027.",
-      "why_it_matters": "Action fans can add it to their wishlist now. Full platform details and pricing are not covered in this summary, so check those before buying.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Nekome: Nazi Hunter",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/nekome-nazi-hunter-launches-in-early-2027",
-        "published_at": "2026-12-11T03:31:22.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4200110/e83850231b28a06bb57543b802b299d71871d350/header.jpg?t=1796959857",
-        "steam_appid": 4200110,
-        "steam_url": "https://store.steampowered.com/app/4200110/"
-      },
-      "created_at": "2026-12-11T10:57:02.229Z"
-    },
-    {
-      "id": "3f898bf5dea2",
-      "category": "release",
-      "tldr": "FromSoftware has announced Armored Core Prisoner's Vigil, a single-player title, during The Game Awards 2026.",
-      "why_it_matters": "Players who enjoy mech action can add it to their wishlist, though the 2027 timing means waiting for release details. Platforms and price are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Armored Core Prisoner's Vigil",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
-        "published_at": "2026-12-11T03:31:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
-        "steam_appid": 4413800,
-        "steam_url": "https://store.steampowered.com/app/4413800/"
-      },
-      "created_at": "2026-12-11T04:57:10.135Z"
-    },
-    {
-      "id": "e7717242da80",
-      "category": "release",
-      "tldr": "Judas, Ken Levine's next game, has returned with a new trailer and is set for 2027.",
-      "why_it_matters": "It is a story-driven first-person shooter from the BioShock creator, so shooter fans can add it to their wishlist. Platforms and a precise release date are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Judas",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/",
-        "published_at": "2026-12-11T03:29:42.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
-        "steam_appid": 388860,
-        "steam_url": "https://store.steampowered.com/app/388860/"
-      },
-      "created_at": "2026-12-11T08:09:47.678Z"
-    },
-    {
-      "id": "0bb2db2a1c11",
-      "category": "release",
-      "tldr": "Judas, a single-player narrative first-person shooter, will launch in 2027 on PlayStation 5, Xbox Series and PC.",
-      "why_it_matters": "A story-driven FPS from a known source is worth adding to your wishlist. Exact release date and details are not yet confirmed.",
-      "relevance": 5,
-      "confidence": "low",
-      "game_name": "Judas",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/judas-launches-in-2027",
-        "published_at": "2026-12-11T03:26:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
-        "steam_appid": 388860,
-        "steam_url": "https://store.steampowered.com/app/388860/"
-      },
-      "created_at": "2026-12-11T04:57:14.992Z"
-    },
-    {
-      "id": "4e3cb48ce909",
-      "category": "release",
-      "tldr": "FromSoftware and Bandai Namco have announced Armored Core: Prisoner's Vigil for PS5, Xbox Series and PC.",
-      "why_it_matters": "Shooter and action fans should watch for release details, as the sequel is billed as the largest series entry with co-op. Launch date and price are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Armored Core: Prisoner's Vigil",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
-        "published_at": "2026-12-11T03:22:15.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/"
-        },
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
-        "steam_appid": 4413800,
-        "steam_url": "https://store.steampowered.com/app/4413800/"
-      },
-      "created_at": "2026-12-11T04:57:16.654Z"
-    },
-    {
-      "id": "7c09ba193066",
-      "category": "release",
-      "tldr": "Capcom is making an animated anthology series based on Resident Evil, and new Requiem DLC is also coming.",
-      "why_it_matters": "Fans of the series have a new animated show and Requiem expansion to watch for. Release dates and platforms are still unknown, so wait for official details before planning.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Resident Evil Requiem",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
-        "published_at": "2026-12-11T03:15:56.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-        "steam_appid": 3764200,
-        "steam_url": "https://store.steampowered.com/app/3764200/"
-      },
-      "created_at": "2026-12-11T04:57:17.679Z"
-    },
-    {
-      "id": "0c0bf5b4cfde",
-      "category": "release",
-      "tldr": "Josef Fares has announced a sequel to It Takes Two, with the reveal delivered with plenty of swearing.",
-      "why_it_matters": "A new co-op game from this studio is a title to watch, but the input gives no release date, platforms or details yet, so the rest is still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "It Takes Two",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
-        "published_at": "2026-12-11T03:12:07.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
-        "steam_appid": 1426210,
-        "steam_url": "https://store.steampowered.com/app/1426210/"
-      },
-      "created_at": "2026-12-11T08:09:50.191Z"
-    },
-    {
-      "id": "171f329e06b6",
-      "category": "release",
-      "tldr": "Snail has released a new trailer and screenshots for For the Stars, an intergalactic open universe survival game.",
-      "why_it_matters": "Players who enjoy survival games can add For the Stars to their wishlist, though the input gives no release date or platforms yet, so details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "For the Stars",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
-        "published_at": "2026-12-11T03:09:49.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415230/header.jpg?t=1796958692",
-        "steam_appid": 1415230,
-        "steam_url": "https://store.steampowered.com/app/1415230/"
-      },
-      "created_at": "2026-12-12T01:57:27.443Z"
-    },
-    {
-      "id": "ddbddb9882de",
-      "category": "release",
-      "tldr": "Rundisc and Focus Entertainment revealed The Fall of Sil Myrrha, a puzzle-adventure set in the Chants of Sennaar universe.",
-      "why_it_matters": "A new puzzle-adventure from the Chants of Sennaar studio, with four playable characters. Not an action or shooter game, so worth a wishlist only if puzzle-adventures appeal to you.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Fall of Sil Myrrha",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/",
-        "published_at": "2026-12-11T03:08:48.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/d9e541370e687c33160180a99a9cca03143a0402/header.jpg?t=1796975521",
-        "steam_appid": 3225710,
-        "steam_url": "https://store.steampowered.com/app/3225710/"
-      },
-      "created_at": "2026-12-11T10:57:03.724Z"
-    },
-    {
-      "id": "e4e788a695b1",
-      "category": "release",
-      "tldr": "A closed beta test for NAKWON: LAST PARADISE is set for March 10 to 14, 2027.",
-      "why_it_matters": "A third-person multiplayer zombie survival game is entering beta testing, so players interested in co-op survival can note the dates. Details on platforms and access requirements are not yet confirmed.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "NAKWON: LAST PARADISE",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/nakwon-last-paradise-beta-test-set-for-march-10-to-14-2027",
-        "published_at": "2026-12-11T03:08:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582960/bc08e9d47d7d2233680aa09e63eacf3b5384f2a5/header.jpg?t=1796958678",
-        "steam_appid": 2582960,
-        "steam_url": "https://store.steampowered.com/app/2582960/"
-      },
-      "created_at": "2026-12-11T19:45:00.721Z"
-    },
-    {
-      "id": "f03c9524de58",
-      "category": "release",
-      "tldr": "Sony and Firesprite have released a new trailer for horror game Until Dawn 2, focusing on Yoona's nightmare.",
-      "why_it_matters": "A story-driven horror sequel with a new trailer, though no release details are given here. Worth adding to a wishlist if you enjoy narrative horror; release timing is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Until Dawn 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/until-dawn-2-yoonas-nightmare-trailer",
-        "published_at": "2026-12-11T03:01:13.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T22:25:17.949Z"
     }
   ]
 }
