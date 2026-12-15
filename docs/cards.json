@@ -1,7 +1,176 @@
 {
-  "generated_at": "2026-12-14T19:28:56.441Z",
+  "generated_at": "2026-12-15T15:28:43.771Z",
   "version": 1,
   "cards": [
+    {
+      "id": "89a795abb75e",
+      "category": "release",
+      "tldr": "Co-op platformer Whisk has a release date of February 18, 2027, across several consoles and PC.",
+      "why_it_matters": "A co-op platformer is an easy pick for playing with a friend, so it is worth adding to your wishlist. Other details, such as price and content, are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Whisk",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/co-op-platformer-whisk-launches-february-18-2027-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+        "published_at": "2026-12-15T15:04:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3602270/edd832ae5f2af222310445064f80e8dfae3694c6/header.jpg?t=1797345643",
+        "steam_appid": 3602270,
+        "steam_url": "https://store.steampowered.com/app/3602270/"
+      },
+      "created_at": "2026-12-15T15:27:45.359Z"
+    },
+    {
+      "id": "4cf5539ed3b3",
+      "category": "release",
+      "tldr": "Robot party brawler Crushed Nuts has been announced and is now available on several platforms.",
+      "why_it_matters": "Players who enjoy couch-style party brawlers can try it now, though the input gives no details on gameplay, price or modes.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Crushed Nuts",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/robot-party-brawler-crushed-nuts-announced-for-ps5-xbox-series-xbox-one-switch-and-pc-now-available",
+        "published_at": "2026-12-15T14:49:11.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431310/dfdb4da568b07a7ebad7554ac4b937deee69fcfd/header.jpg?t=1797333126",
+        "steam_appid": 3431310,
+        "steam_url": "https://store.steampowered.com/app/3431310/"
+      },
+      "created_at": "2026-12-15T15:27:51.068Z"
+    },
+    {
+      "id": "0358b77df3df",
+      "category": "release",
+      "tldr": "007 First Light is free to stream on Amazon Luna for all Prime subscribers.",
+      "why_it_matters": "Prime members can play it at no extra cost, so it's worth trying if you have Luna access. The article doesn't say how long it stays available.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "007 First Light",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/",
+        "published_at": "2026-12-15T14:47:58.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
+        "steam_appid": 3768760,
+        "steam_url": "https://store.steampowered.com/app/3768760/"
+      },
+      "created_at": "2026-12-15T15:27:52.053Z"
+    },
+    {
+      "id": "45c77c909071",
+      "category": "release",
+      "tldr": "Crawlers is a mech game where you build a munitions factory on your walker while fending off space bug hordes.",
+      "why_it_matters": "Fans of factory automation and bullet-heavy action should add it to their wishlist. No release date or platforms are confirmed yet.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Crawlers",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/build-a-weapons-factory-on-a-mechs-back-to-fend-off-hordes-of-space-bugs-in-crawlers-a-game-of-frenzied-optimisation",
+        "published_at": "2026-12-15T14:45:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-15T15:27:53.008Z"
+    },
+    {
+      "id": "127a3e9476dd",
+      "category": "release",
+      "tldr": "Clear River Games has released a new trailer for its 2027 re-release of the action RPG Terranigma.",
+      "why_it_matters": "A 2027 re-release of this action RPG is now confirmed, so players interested in it can add it to their wishlist. Platforms and pricing are still unknown from this story.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Terranigma",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/terranigma-new-arrangements-trailer",
+        "published_at": "2026-12-15T14:36:44.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193690/63da8fd5fade5c90ce08726099bff431ce4ec351/header.jpg?t=1796812600",
+        "steam_appid": 4193690,
+        "steam_url": "https://store.steampowered.com/app/4193690/"
+      },
+      "created_at": "2026-12-15T15:27:54.385Z"
+    },
+    {
+      "id": "341424ecb127",
+      "category": "release",
+      "tldr": "Ciri will headline The Witcher 4, replacing Geralt as the lead for a new trilogy.",
+      "why_it_matters": "Players wanting Geralt should know he is not fully gone; the developers say his story has ended in a way, but details of his role remain unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
+        "published_at": "2026-12-15T14:16:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-15T15:28:04.900Z"
+    },
+    {
+      "id": "c9efc730a559",
+      "category": "release",
+      "tldr": "Nintendo will host a Metroid Ravenous Direct presentation on 7 January 2027.",
+      "why_it_matters": "A dedicated Metroid showcase signals new information is coming. Shooter and action fans should watch for release details, though the full contents are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Metroid Ravenous",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
+        "published_at": "2026-12-15T14:03:01.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-15T15:28:12.900Z"
+    },
+    {
+      "id": "981d552ca50e",
+      "category": "release",
+      "tldr": "A 15-minute Nintendo Direct focused on Metroid Ravenous is set for early next month.",
+      "why_it_matters": "Metroid fans should watch for the Direct, which may bring new details on Ravenous. Exact date and platforms are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Metroid Ravenous",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month/",
+        "published_at": "2026-12-15T13:53:49.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-15T15:28:15.476Z"
+    },
+    {
+      "id": "235b9bea349f",
+      "category": "hardware",
+      "tldr": "Report: Lenovo's Legion Go Gen 2 may get Intel's top-end mobile chip, with pricing still unclear.",
+      "why_it_matters": "If the chip is confirmed, the handheld could gain performance, but the expected price rise is the main unknown. Wait for official pricing before deciding.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+        "published_at": "2026-12-15T12:37:35.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-15T15:28:21.939Z"
+    },
     {
       "id": "b5ca61ddbf5b",
       "category": "industry",
@@ -991,198 +1160,6 @@
         "steam_url": "https://store.steampowered.com/app/2483190/"
       },
       "created_at": "2026-12-11T19:44:57.603Z"
-    },
-    {
-      "id": "d6fa7c69639f",
-      "category": "release",
-      "tldr": "Star Wars: Knights of the Old Republic Remake has been re-revealed for PS5, Xbox Series, Switch 2 and PC.",
-      "why_it_matters": "A remake of a well-loved RPG across several platforms, so worth adding to your wishlist. Release date and details beyond the platform list are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Star Wars: Knights of the Old Republic Remake",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-11T03:57:08.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T04:56:49.903Z"
-    },
-    {
-      "id": "2e81bc912668",
-      "category": "release",
-      "tldr": "NetherRealm officially confirmed Injustice 3, a DC superhero fighting game, with an April 2027 release date.",
-      "why_it_matters": "A direct sequel to Injustice 2 from the Mortal Kombat studio, so fighting fans have a firm date to plan around. Platforms and pricing are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Injustice 3",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
-        "published_at": "2026-12-11T03:53:53.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-11T04:56:52.636Z"
-    },
-    {
-      "id": "c0b6a026a0c4",
-      "category": "release",
-      "tldr": "Judas, a new game, is set to release in 2027, according to PC Gamer's report.",
-      "why_it_matters": "The story teases a hand-implanted soul that tracks your choices, but the game's platforms and full details are still unknown. Worth a wishlist if you enjoy narrative choice-driven games.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Judas",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
-        "published_at": "2026-12-11T03:45:24.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
-        "steam_appid": 388860,
-        "steam_url": "https://store.steampowered.com/app/388860/"
-      },
-      "created_at": "2026-12-11T08:09:42.181Z"
-    },
-    {
-      "id": "ee79b06d81c7",
-      "category": "release",
-      "tldr": "Until Dawn 2 has a new gameplay trailer ahead of its 28th January arrival on PlayStation 5.",
-      "why_it_matters": "A PS5 horror release with a fixed January date gives players a clear buying window. Worth watching the trailer to judge whether its tropical horror suits you.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Until Dawn 2",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
-        "published_at": "2026-12-11T03:43:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T04:56:59.429Z"
-    },
-    {
-      "id": "ec1a78ff0271",
-      "category": "release",
-      "tldr": "Capcom has shared a new trailer for its Resident Evil Code Veronica remake, showing more of the game.",
-      "why_it_matters": "A survival horror remake of a well-loved classic, due next year, so worth adding to your wishlist. The trailer offers a first look at more of the game.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Resident Evil Code Veronica",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/capcom-shares-new-resident-evil-veronica-trailer-showing-more-of-the-code-veronica-remake/",
-        "published_at": "2026-12-11T03:42:56.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T04:57:01.521Z"
-    },
-    {
-      "id": "bab3852607b0",
-      "category": "release",
-      "tldr": "ProbablyMonsters has announced Dawnfire, a fantasy action adventure RPG, for PS5, Xbox Series, Switch 2 and PC.",
-      "why_it_matters": "A new action RPG from ProbablyMonsters is worth adding to your wishlist. Release timing and other details are not yet known from this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Dawnfire",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/fantasy-action-adventure-rpg-dawnfire-announced-for-ps5-xbox-series-switch-2-and-pc",
-        "published_at": "2026-12-11T03:42:47.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322830/b86b831cd29d545ec7fb4c593b5f2ce8a0792de4/header.jpg?t=1796960583",
-        "steam_appid": 5322830,
-        "steam_url": "https://store.steampowered.com/app/5322830/"
-      },
-      "created_at": "2026-12-11T08:09:44.000Z"
-    },
-    {
-      "id": "231b1b42f6ed",
-      "category": "release",
-      "tldr": "Crossfire, a narrative-driven cinematic tactical action adventure, is set to launch in 2027 on PlayStation 5 and Xbox Series.",
-      "why_it_matters": "A dated 2027 launch means little to act on yet. Players who enjoy tactical action could add it to a wishlist, but platforms beyond the two named are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Crossfire",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/crossfire-launches-in-2027",
-        "published_at": "2026-12-11T03:40:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4687500/34be6a0dca64984114ef8094a8cb33c9e5fea53f/header.jpg?t=1796960896",
-        "steam_appid": 4687500,
-        "steam_url": "https://store.steampowered.com/app/4687500/"
-      },
-      "created_at": "2026-12-11T04:57:02.540Z"
-    },
-    {
-      "id": "d0e3a782fe49",
-      "category": "release",
-      "tldr": "Resident Evil Veronica, a remake of Code Veronica, has been given an autumn 2027 release date.",
-      "why_it_matters": "Fans of survival horror can add it to their wishlist now. Platforms are listed as PlayStation 5 and Xbox Series, with the full launch details still to be confirmed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Resident Evil Veronica",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
-        "published_at": "2026-12-11T03:38:06.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026"
-        },
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339",
-        "steam_appid": 4824610,
-        "steam_url": "https://store.steampowered.com/app/4824610/"
-      },
-      "created_at": "2026-12-11T10:56:57.385Z"
-    },
-    {
-      "id": "f84f54e518d6",
-      "category": "release",
-      "tldr": "ATLUS has teased the protagonist's appearance for Persona 6 during The Game Awards 2026.",
-      "why_it_matters": "A teaser shows the lead's look only, so release details are still unknown. Worth watching for a fuller reveal before deciding whether to wishlist.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Persona 6",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased",
-        "published_at": "2026-12-11T03:33:54.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/persona-6-game-awards-2026"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2649560/96402e10ba89cccb7906eecd235d7d812f8f9eb0/header.jpg?t=1781799583",
-        "steam_appid": 2649560,
-        "steam_url": "https://store.steampowered.com/app/2649560/"
-      },
-      "created_at": "2026-12-11T04:57:09.131Z"
     }
   ]
 }
