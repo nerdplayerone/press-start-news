@@ -2863,5 +2863,54 @@
   "metroid ravenous": {
     "at": "2026-12-15T15:28:43.765Z",
     "match": null
+  },
+  "iron saga vs": {
+    "at": "2026-12-16T08:39:57.763Z",
+    "match": {
+      "appid": 2463800,
+      "name": "Iron Saga VS",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2463800/7774331213eaa683d223a3cb36297d0c23297973/header.jpg?t=1786335117",
+      "url": "https://store.steampowered.com/app/2463800/"
+    }
+  },
+  "pragmata": {
+    "at": "2026-12-16T08:40:00.731Z",
+    "match": {
+      "appid": 3357650,
+      "name": "PRAGMATA",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "url": "https://store.steampowered.com/app/3357650/"
+    }
+  },
+  "skinface": {
+    "at": "2026-12-16T08:40:03.747Z",
+    "match": {
+      "appid": 4475520,
+      "name": "SKINFACE",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475520/ffbf41ddae77944065d9b9f4c874951bdfebc5cb/header.jpg?t=1797264139",
+      "url": "https://store.steampowered.com/app/4475520/"
+    }
+  },
+  "splitgate 2": {
+    "at": "2026-12-16T08:40:05.262Z",
+    "match": null
+  },
+  "half grip": {
+    "at": "2026-12-16T08:40:08.245Z",
+    "match": {
+      "appid": 4163270,
+      "name": "Half Grip",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163270/685a8d0b597f94086c47ae232ddac87e6d12d2fc/header.jpg?t=1797345633",
+      "url": "https://store.steampowered.com/app/4163270/"
+    }
+  },
+  "aliens fireteam elite 2": {
+    "at": "2026-12-16T08:40:11.266Z",
+    "match": {
+      "appid": 3448650,
+      "name": "Aliens: Fireteam Elite 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448650/9b3d808b5a39c572dc13ced8024e8085bd306805/header.jpg?t=1789664423",
+      "url": "https://store.steampowered.com/app/3448650/"
+    }
   }
 }

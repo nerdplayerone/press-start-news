@@ -1,7 +1,188 @@
 {
-  "generated_at": "2026-12-15T15:28:43.771Z",
+  "generated_at": "2026-12-16T08:40:11.273Z",
   "version": 1,
   "cards": [
+    {
+      "id": "44bb4614da3c",
+      "category": "release",
+      "tldr": "Iron Saga VS launches on PlayStation 5 on December 18.",
+      "why_it_matters": "Mecha fighting fans on PS5 can now get the game from that date. Players who want a new mecha fighter should note the launch and decide whether to buy it.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Iron Saga VS",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/iron-saga-vs-for-ps5-launches-december-18",
+        "published_at": "2026-12-16T07:31:38.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2463800/7774331213eaa683d223a3cb36297d0c23297973/header.jpg?t=1786335117",
+        "steam_appid": 2463800,
+        "steam_url": "https://store.steampowered.com/app/2463800/"
+      },
+      "created_at": "2026-12-16T08:39:16.813Z"
+    },
+    {
+      "id": "df68f971f4ad",
+      "category": "industry",
+      "tldr": "PRAGMATA has passed three million units sold, according to Capcom.",
+      "why_it_matters": "Strong sales suggest a sequel or further content could follow, though nothing is announced. Players who missed the sci-fi hacking action game may want to check it out.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "PRAGMATA",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
+        "published_at": "2026-12-16T02:30:56.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+        "steam_appid": 3357650,
+        "steam_url": "https://store.steampowered.com/app/3357650/"
+      },
+      "created_at": "2026-12-16T08:39:19.573Z"
+    },
+    {
+      "id": "901474b15c05",
+      "category": "release",
+      "tldr": "SKINFACE, a horror-thriller stealth game about a faceless hitman, has a release date set for next month.",
+      "why_it_matters": "Stealth fans wanting something unusual can note it for their wishlist. The story gives no platforms or price, so check the store page once those are announced.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "SKINFACE",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month",
+        "published_at": "2026-12-15T22:53:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475520/ffbf41ddae77944065d9b9f4c874951bdfebc5cb/header.jpg?t=1797264139",
+        "steam_appid": 4475520,
+        "steam_url": "https://store.steampowered.com/app/4475520/"
+      },
+      "created_at": "2026-12-16T08:39:27.322Z"
+    },
+    {
+      "id": "6bb7864ccda0",
+      "category": "industry",
+      "tldr": "1047 Games founders discuss what went wrong with Splitgate 2 and say matchmaking is returning to Splitgate.",
+      "why_it_matters": "Matchmaking returning to Splitgate and Arena Reloaded is practical news for shooter fans. Timing and details are still unknown, and new projects across several genres are only being prototyped.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Splitgate 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+        "published_at": "2026-12-15T22:25:04.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-16T08:39:29.372Z"
+    },
+    {
+      "id": "8e93883ec826",
+      "category": "release",
+      "tldr": "Half Grip is a roguelike racer shooter hybrid where you control driving, shooting and gears with one hand.",
+      "why_it_matters": "A fresh take on racing for shooter fans who want something different. Worth adding to your wishlist if you enjoy roguelikes and combat driving. Release details are not covered here.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Half Grip",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/half-grip-is-a-roguelike-racer-shooter-hybrid-that-only-lets-you-use-one-hand-to-drive-shoot-and-flip-off-your-competitors",
+        "published_at": "2026-12-15T21:47:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163270/685a8d0b597f94086c47ae232ddac87e6d12d2fc/header.jpg?t=1797345633",
+        "steam_appid": 4163270,
+        "steam_url": "https://store.steampowered.com/app/4163270/"
+      },
+      "created_at": "2026-12-16T08:39:30.421Z"
+    },
+    {
+      "id": "7d94eea86cfe",
+      "category": "release",
+      "tldr": "Aliens: Fireteam Elite 2 is coming to Switch 2 on March 9, 2027, with physical editions.",
+      "why_it_matters": "Switch 2 owners who like co-op third-person shooters now have a dated release to plan for. The summary is cut short, so pricing and physical edition details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Aliens: Fireteam Elite 2",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
+        "published_at": "2026-12-15T18:13:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448650/9b3d808b5a39c572dc13ced8024e8085bd306805/header.jpg?t=1789664423",
+        "steam_appid": 3448650,
+        "steam_url": "https://store.steampowered.com/app/3448650/"
+      },
+      "created_at": "2026-12-16T08:39:37.766Z"
+    },
+    {
+      "id": "cd24a697fc25",
+      "category": "industry",
+      "tldr": "Subnautica 2's creative director says he kept a backup story plan in case early access went badly.",
+      "why_it_matters": "Shows the developers planned for a shortened story if needed, so the finished game may differ from early plans. Worth watching the early access progress before buying in.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Subnautica 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
+        "published_at": "2026-12-15T17:50:41.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
+        "steam_appid": 1962700,
+        "steam_url": "https://store.steampowered.com/app/1962700/"
+      },
+      "created_at": "2026-12-16T08:39:39.045Z"
+    },
+    {
+      "id": "0862f5544cd1",
+      "category": "release",
+      "tldr": "Vampire Survivors will receive a Final Update expansion in February 2027, crossing over with Terraria.",
+      "why_it_matters": "A Terraria collab DLC is the main news, so fans of either game may want to keep an eye out. Details beyond the crossover and date are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Vampire Survivors",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
+        "published_at": "2026-12-15T17:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+        "steam_appid": 1794680,
+        "steam_url": "https://store.steampowered.com/app/1794680/"
+      },
+      "created_at": "2026-12-16T08:39:44.847Z"
+    },
+    {
+      "id": "411d78a2d704",
+      "category": "hardware",
+      "tldr": "Report: several generations of AMD Radeon GPUs have a vBIOS vulnerability, but only some cards will receive a fix.",
+      "why_it_matters": "Owners of older Radeon cards may get no fix, so check whether your model is covered. RX 7000-series cards can receive a firmware update.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
+        "published_at": "2026-12-15T16:45:47.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-16T08:39:55.119Z"
+    },
     {
       "id": "89a795abb75e",
       "category": "release",
@@ -986,180 +1167,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-11T13:59:01.143Z"
-    },
-    {
-      "id": "5a13de85564d",
-      "category": "hardware",
-      "tldr": "A limited edition Nintendo Switch 2 themed after The Duskbloods will launch on the same day as the game.",
-      "why_it_matters": "Fans of FromSoftware's PvPvE multiplayer game can look out for a themed console, an amiibo and a Collector's Edition. Check the launch details before deciding whether to buy.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Duskbloods",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-        "published_at": "2026-12-11T09:39:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-12T10:35:24.127Z"
-    },
-    {
-      "id": "5bf551b7288d",
-      "category": "release",
-      "tldr": "A remaster of The Simpsons: Hit & Run has been officially announced by Activision at The Game Awards.",
-      "why_it_matters": "Fans of the original driving and action game can now watch for details, though platforms and a release date are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Simpsons: Hit & Run",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
-        "published_at": "2026-12-11T08:34:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
-        "steam_appid": 4231510,
-        "steam_url": "https://store.steampowered.com/app/4231510/"
-      },
-      "created_at": "2026-12-11T10:56:47.322Z"
-    },
-    {
-      "id": "0d2bddf681f6",
-      "category": "release",
-      "tldr": "Activision has confirmed the developer of a Simpsons: Hit & Run remake and shared before-and-after screenshots.",
-      "why_it_matters": "The remake is set for PC and consoles in Summer 2027, so players can start watching for updates. Further details on the developer and gameplay changes are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Simpsons: Hit & Run",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
-        "published_at": "2026-12-11T04:32:17.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
-        "steam_appid": 4231510,
-        "steam_url": "https://store.steampowered.com/app/4231510/"
-      },
-      "created_at": "2026-12-11T04:56:36.470Z"
-    },
-    {
-      "id": "131f141500fd",
-      "category": "industry",
-      "tldr": "Capcom will host a Mega Man Anniversary Special broadcast on December 16.",
-      "why_it_matters": "Expect Mega Man news, possibly including announcements, around the broadcast. Worth keeping an eye on if you follow the series, though details beyond the date are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Mega Man",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16",
-        "published_at": "2026-12-11T04:32:12.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T08:09:34.422Z"
-    },
-    {
-      "id": "44fe933a8eaf",
-      "category": "release",
-      "tldr": "Wandering Sword's release on PS5, Xbox Series, Switch 2 and Switch has been delayed to March 18, 2027.",
-      "why_it_matters": "If you were planning to play it soon, you now have until March 2027. The summary is cut off, so the reason for the delay is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Wandering Sword",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027",
-        "published_at": "2026-12-11T04:30:03.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876890/44686407cf63ce1c05c9fe3bd07e0df55307bd01/header.jpg?t=1774667199",
-        "steam_appid": 1876890,
-        "steam_url": "https://store.steampowered.com/app/1876890/"
-      },
-      "created_at": "2026-12-12T07:57:02.644Z"
-    },
-    {
-      "id": "44fea0b06a6c",
-      "category": "release",
-      "tldr": "The Game Awards 2026 brought Xbox announcements including The Simpsons: Hit & Run's return and a Spyro release date.",
-      "why_it_matters": "Spyro fans now have a release date to plan around, and Simpsons: Hit & Run's return is worth a wishlist. Neither story gives details on platforms or prices yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
-        "published_at": "2026-12-11T04:20:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-11T16:50:06.013Z"
-    },
-    {
-      "id": "c7a7d69c8634",
-      "category": "release",
-      "tldr": "Capcom has confirmed a new Phoenix Wright game is in development, led by series creator Shu Takumi.",
-      "why_it_matters": "Nothing about platforms, date or content has been shared yet, so players should wait for an announcement before planning purchases.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Phoenix Wright",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
-        "published_at": "2026-12-11T04:15:17.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T04:56:41.813Z"
-    },
-    {
-      "id": "2779102327eb",
-      "category": "release",
-      "tldr": "A Knights of the Old Republic remake trailer confirms a 2027 release and day-one Xbox Game Pass availability.",
-      "why_it_matters": "Players who want a Star Wars RPG can add it to their wishlist now and plan around a 2027 launch on Game Pass, with no purchase needed on day one.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars Knights of the Old Republic Remake",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
-        "published_at": "2026-12-11T04:02:53.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T13:59:13.919Z"
-    },
-    {
-      "id": "2378e1e29923",
-      "category": "release",
-      "tldr": "Forza Horizon 6 is getting an expansion called Racers Paradise, announced by Xbox Game Studios and Playground Games.",
-      "why_it_matters": "Racing fans wanting more Forza Horizon 6 content have a new expansion to watch for. Release details, price and platforms are still unknown from this announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Forza Horizon 6",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced",
-        "published_at": "2026-12-11T04:00:55.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1796963323",
-        "steam_appid": 2483190,
-        "steam_url": "https://store.steampowered.com/app/2483190/"
-      },
-      "created_at": "2026-12-11T19:44:57.603Z"
     }
   ]
 }
