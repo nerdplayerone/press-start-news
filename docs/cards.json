@@ -1,7 +1,194 @@
 {
-  "generated_at": "2026-12-16T08:40:11.273Z",
+  "generated_at": "2026-12-16T19:30:09.448Z",
   "version": 1,
   "cards": [
+    {
+      "id": "3acaf92d95ff",
+      "category": "release",
+      "tldr": "Bungie has announced a free Starter Edition of Marathon, launching next year as an easy entry point for newcomers.",
+      "why_it_matters": "Shooter fans can try Marathon without paying upfront, but the exact launch date and what the free version includes are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
+        "published_at": "2026-12-16T18:35:18.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-16T19:29:29.510Z"
+    },
+    {
+      "id": "64eee19fd4bc",
+      "category": "industry",
+      "tldr": "PC Gamer interviews Big Walk's Jake Strasser about making the magazine's 2026 Game of the Year.",
+      "why_it_matters": "An interview about the game's development, including the origin of the nubbins and House House's future plans. Nothing yet confirms a release or price for players to act on.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Big Walk",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
+        "published_at": "2026-12-16T18:28:38.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+        "steam_appid": 1478500,
+        "steam_url": "https://store.steampowered.com/app/1478500/"
+      },
+      "created_at": "2026-12-16T19:29:34.175Z"
+    },
+    {
+      "id": "1425216ccfe9",
+      "category": "release",
+      "tldr": "Marathon's Symbiosis update is praised by PC Gamer as a strong step for Bungie's new shooter.",
+      "why_it_matters": "Marathon had a rocky first year but this update has improved it, so shooter fans may want to revisit it. Details of the changes are not included here.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/",
+        "published_at": "2026-12-16T18:01:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-16T19:29:36.059Z"
+    },
+    {
+      "id": "e214825fc66a",
+      "category": "hardware",
+      "tldr": "Over 50 million smartphones are forecast to use refurbished memory in 2027, according to a report.",
+      "why_it_matters": "Refurbished memory reaching phones could ease the chip supply squeeze for PC parts, but the input gives no detail on whether PC gamers will see lower prices or better availability.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/",
+        "published_at": "2026-12-16T17:26:19.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-16T19:29:46.023Z"
+    },
+    {
+      "id": "cfaa36bfd52d",
+      "category": "release",
+      "tldr": "Squadron 42, the single-player Star Citizen spin-off, has finally received a release date after more than a decade.",
+      "why_it_matters": "A date is now set, but the article suggests the game is showing its age, so players may want to temper expectations before buying.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Squadron 42",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+        "published_at": "2026-12-16T16:56:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/bb659b93138f2881c155b84c8896463acc041e9f/header.jpg?t=1797439929",
+        "steam_appid": 4045720,
+        "steam_url": "https://store.steampowered.com/app/4045720/"
+      },
+      "created_at": "2026-12-16T19:29:51.838Z"
+    },
+    {
+      "id": "3fc69bd7276d",
+      "category": "hardware",
+      "tldr": "Rumour: Nvidia may bring back its Shield Android TV box, based on recently discovered codenames.",
+      "why_it_matters": "Still unknown whether a new Shield is real or when it might launch. Players wanting a capable streaming box may wish to watch for confirmation before buying.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
+        "published_at": "2026-12-16T16:11:55.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-16T19:29:53.687Z"
+    },
+    {
+      "id": "cc01371fd5c9",
+      "category": "release",
+      "tldr": "The Witcher 4 director defends its magic schools despite author Andrzej Sapkowski calling them unworthy of development.",
+      "why_it_matters": "Players who follow The Witcher should expect the schools to stay in the game, though the input gives no details on how they will work.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
+        "published_at": "2026-12-16T16:05:42.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-16T19:29:54.774Z"
+    },
+    {
+      "id": "13459750c6a5",
+      "category": "release",
+      "tldr": "Squadron 42, the single-player campaign set in the Star Citizen universe, now has a launch date of June 30, 2027.",
+      "why_it_matters": "A dated release gives players something concrete to plan around, though PC Gamer notes the date may slip, so treat it as provisional until it holds.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Squadron 42",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027",
+        "published_at": "2026-12-16T16:04:56.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/bb659b93138f2881c155b84c8896463acc041e9f/header.jpg?t=1797439929",
+        "steam_appid": 4045720,
+        "steam_url": "https://store.steampowered.com/app/4045720/"
+      },
+      "created_at": "2026-12-16T19:29:59.999Z"
+    },
+    {
+      "id": "0afd168e50a6",
+      "category": "release",
+      "tldr": "Demi and the Fractured Dream, a Zelda-style adventure, has a February release date and a demo available.",
+      "why_it_matters": "Players wanting a 3D Zelda-like adventure in a new setting can try the demo now and plan a purchase for February.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Demi and the Fractured Dream",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
+        "published_at": "2026-12-16T16:04:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725710/e2d7133adcb26a70c9648cf7a83c67a0bfc2f4d1/header.jpg?t=1796842920",
+        "steam_appid": 1725710,
+        "steam_url": "https://store.steampowered.com/app/1725710/"
+      },
+      "created_at": "2026-12-16T19:30:01.658Z"
+    },
     {
       "id": "44bb4614da3c",
       "category": "release",
@@ -1001,172 +1188,6 @@
         "steam_url": "https://store.steampowered.com/app/3156770/"
       },
       "created_at": "2026-12-11T19:44:42.298Z"
-    },
-    {
-      "id": "7e7ae2e9e502",
-      "category": "release",
-      "tldr": "A demo for sci-fi RPG Exodus is now out, and it feels very much like Mass Effect.",
-      "why_it_matters": "If you enjoyed Mass Effect, the Exodus demo is worth trying to see if its style suits you. The full release date and platforms are not yet covered here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Exodus",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
-        "published_at": "2026-12-11T17:25:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
-        "steam_appid": 3230960,
-        "steam_url": "https://store.steampowered.com/app/3230960/"
-      },
-      "created_at": "2026-12-11T19:44:45.780Z"
-    },
-    {
-      "id": "0ae1af5e9bee",
-      "category": "release",
-      "tldr": "From has announced Armored Core Prisoner's Vigil, the seventh mainline entry in the mech combat series.",
-      "why_it_matters": "Set in a sealed, class-divided world with co-op and manual aiming, it is a shooter-adjacent mech game worth wishlisting. Release details are not yet announced.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Armored Core Prisoner's Vigil",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
-        "published_at": "2026-12-11T17:09:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1796959493",
-        "steam_appid": 4413800,
-        "steam_url": "https://store.steampowered.com/app/4413800/"
-      },
-      "created_at": "2026-12-11T19:44:47.153Z"
-    },
-    {
-      "id": "fb16432e93d2",
-      "category": "release",
-      "tldr": "BioShock Memento Mori has resurfaced via a short teaser, following earlier reports of trouble and layoffs at Cloud Chamber.",
-      "why_it_matters": "The teaser gives only a brief glimpse, so little is confirmed beyond a possible cold underground city setting. Worth watching for a proper reveal before expecting anything concrete.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "BioShock Memento Mori",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
-        "published_at": "2026-12-11T15:25:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T16:49:37.562Z"
-    },
-    {
-      "id": "bd627164f22d",
-      "category": "release",
-      "tldr": "Xbox Wire's weekly preview lists new games coming to Xbox consoles, PC and Game Pass for December 14 to 18.",
-      "why_it_matters": "Check the full list for any shooter or action game you want to wishlist or pick up that week, since release dates may still change.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
-        "published_at": "2026-12-11T15:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T19:44:53.203Z"
-    },
-    {
-      "id": "c2f18fe7754c",
-      "category": "hardware",
-      "tldr": "Report: DDR5 spot prices have dropped for five weeks, but module prices have not followed.",
-      "why_it_matters": "Players planning PC upgrades should not expect cheaper RAM yet, as AI demand shows no sign of easing. Wait and watch before buying memory.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-        "published_at": "2026-12-11T14:19:27.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T16:49:49.583Z"
-    },
-    {
-      "id": "9cb904596fbd",
-      "category": "industry",
-      "tldr": "GTA 6 dominated The Game Awards, winning eight categories including Game of the Year.",
-      "why_it_matters": "Players who have not yet followed GTA 6 now know it swept the show's top honours. Still unknown from this coverage is the release date, platforms and price.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/blog/podcast/podcast-was-that-the-best-game-awards-yet/",
-        "published_at": "2026-12-11T14:09:30.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-11T16:49:54.596Z"
-    },
-    {
-      "id": "cf5fa85941b2",
-      "category": "release",
-      "tldr": "Rumour: The Witcher 4's latest trailer reportedly hints at a second cosmic collision of worlds, based on past lore.",
-      "why_it_matters": "Lore speculation only, with no confirmed details yet. Witcher fans may want to watch for official story info before the game's release.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/the-witcher-4s-second-great-cosmic-collision-of-worlds-could-mean-far-more-than-just-strange-new-monsters-to-fight-judging-by-past-games-lore-books",
-        "published_at": "2026-12-11T13:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T13:58:53.370Z"
-    },
-    {
-      "id": "27c0b4ff7b50",
-      "category": "release",
-      "tldr": "Crystal Dynamics has revealed The Lord of the Rings: Legolas, a third-person origin story set against a dark lord.",
-      "why_it_matters": "A third-person action game built around Legolas is a new title to watch, though platforms, release date and cast are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Lord of the Rings: Legolas",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
-        "published_at": "2026-12-11T12:30:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T13:58:56.136Z"
-    },
-    {
-      "id": "e01899204a91",
-      "category": "release",
-      "tldr": "The Duskbloods, a FromSoftware multiplayer game, is getting a limited edition Switch 2 console, Collector's Edition and amiibo.",
-      "why_it_matters": "The game is due in March 2027, so fans wanting the bundle should watch for pre-order details. Price, pre-order timing and stock levels are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Duskbloods",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
-        "published_at": "2026-12-11T11:53:42.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-11T13:59:01.143Z"
     }
   ]
 }
