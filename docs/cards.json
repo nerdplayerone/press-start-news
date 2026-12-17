@@ -1,7 +1,223 @@
 {
-  "generated_at": "2026-12-17T09:58:50.945Z",
+  "generated_at": "2026-12-17T17:57:52.015Z",
   "version": 1,
   "cards": [
+    {
+      "id": "6a91644df0f5",
+      "category": "release",
+      "tldr": "Sword Hero is an open world fantasy RPG inspired by Gothic, set on a weather-beaten island contested by three factions.",
+      "why_it_matters": "Fans of Gothic-style RPGs should note it, with its day-night NPC routines, lockpicking and directional combat. Release details are not yet clear from this coverage.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Sword Hero",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+        "published_at": "2026-12-17T17:45:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739080/f34c257c6bd2793ce06a01537a89e8c37b393451/header.jpg?t=1758573293",
+        "steam_appid": 1739080,
+        "steam_url": "https://store.steampowered.com/app/1739080/"
+      },
+      "created_at": "2026-12-17T17:56:52.148Z"
+    },
+    {
+      "id": "b030f8e5653c",
+      "category": "release",
+      "tldr": "SEGA and RGG Studio held a late-night style show recapping their upcoming action-adventure game, Stranger Than Heaven.",
+      "why_it_matters": "Players interested in Stranger Than Heaven can expect more details ahead of release, though the summary does not confirm dates, platforms or price yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "STRANGER THAN HEAVEN",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/",
+        "published_at": "2026-12-17T17:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
+        "steam_appid": 4260840,
+        "steam_url": "https://store.steampowered.com/app/4260840/"
+      },
+      "created_at": "2026-12-17T17:56:55.825Z"
+    },
+    {
+      "id": "9510b843d472",
+      "category": "release",
+      "tldr": "Injustice 3 was revealed at The Game Awards 2026, with NetherRealm's Ed Boon showing the first official look.",
+      "why_it_matters": "A new DC fighter from NetherRealm is on the way, but no release date or platforms are confirmed yet, so keep it on your radar for now.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Injustice 3",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+        "published_at": "2026-12-17T17:27:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T17:56:57.131Z"
+    },
+    {
+      "id": "66e8a63d03af",
+      "category": "release",
+      "tldr": "A Stranger Than Heaven demo is out now on consoles, but PC players must wait for launch.",
+      "why_it_matters": "PC players cannot try the demo yet, so wishlist or wait until the full game launches on 15 January if you want to play it.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Stranger Than Heaven",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+        "published_at": "2026-12-17T17:09:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
+        "steam_appid": 4260840,
+        "steam_url": "https://store.steampowered.com/app/4260840/"
+      },
+      "created_at": "2026-12-17T17:56:58.276Z"
+    },
+    {
+      "id": "bb0bfe1799c0",
+      "category": "release",
+      "tldr": "Six Bethesda DLC packs, including Starfield and RAGE expansions, arrive on Xbox Game Pass today.",
+      "why_it_matters": "Game Pass subscribers get extra content for games they may already own, with no extra cost mentioned. Worth checking if you have a Starfield or RAGE save to return to.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+        "published_at": "2026-12-17T17:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T17:57:02.096Z"
+    },
+    {
+      "id": "014a986395c3",
+      "category": "hardware",
+      "tldr": "Over $200 million in stolen Nvidia chips were recovered from two trucks in California.",
+      "why_it_matters": "Mainly a supply-chain story for the hardware world. Nothing here confirms any effect on GPU prices or availability for players, so the practical impact is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
+        "published_at": "2026-12-17T16:02:45.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T17:57:11.712Z"
+    },
+    {
+      "id": "fcb4b5770b3a",
+      "category": "industry",
+      "tldr": "Report: Thief VR developer Maze Theory has entered administration after earning £100,000 instead of expected £2 million.",
+      "why_it_matters": "The studio's business and assets were sold for £40,000 to a company with the same name. Players should be aware that future support for Thief VR is still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Thief VR",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+        "published_at": "2026-12-17T15:29:46.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T17:57:16.994Z"
+    },
+    {
+      "id": "f5a083140e6b",
+      "category": "release",
+      "tldr": "Overcooked's creators have a new co-op game called Stage Fright, which a journalist previewed after a meeting.",
+      "why_it_matters": "A new co-op title from the Overcooked team may suit players who enjoy shared play, but release details are not in this report, so watch for an official announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Stage Fright",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
+        "published_at": "2026-12-17T15:22:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3260750/header.jpg?t=1788970696",
+        "steam_appid": 3260750,
+        "steam_url": "https://store.steampowered.com/app/3260750/"
+      },
+      "created_at": "2026-12-17T17:57:18.456Z"
+    },
+    {
+      "id": "f2257cb86cbb",
+      "category": "release",
+      "tldr": "A Prologue Demo for Stranger Than Heaven is now available on PS5 and Xbox Series.",
+      "why_it_matters": "Players can try the opening of this 50-year action adventure saga before buying. The summary is cut short, so details beyond the demo's availability are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Stranger Than Heaven",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
+        "published_at": "2026-12-17T14:22:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
+        "steam_appid": 4260840,
+        "steam_url": "https://store.steampowered.com/app/4260840/"
+      },
+      "created_at": "2026-12-17T17:57:24.305Z"
+    },
+    {
+      "id": "cdad6681a0d4",
+      "category": "release",
+      "tldr": "ArtPlay and 505 Games have released the first episode of an ArtPlay Presents video series on Bloodstained: The Scarlet Engagement.",
+      "why_it_matters": "The episode focuses on story and characters, so it is worth a watch if you follow the game. Summary is cut short, so further details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Bloodstained: The Scarlet Engagement",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
+        "published_at": "2026-12-17T14:15:22.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883810/36b70fed3793bbbbffbaf2ab82727a80d8a545ca/header.jpg?t=1793290778",
+        "steam_appid": 1883810,
+        "steam_url": "https://store.steampowered.com/app/1883810/"
+      },
+      "created_at": "2026-12-17T17:57:25.452Z"
+    },
+    {
+      "id": "2c9025bcbfd4",
+      "category": "industry",
+      "tldr": "GTA VI posted the biggest video game launch in US history by dollar sales, per Circana data.",
+      "why_it_matters": "Confirms the game's commercial success, but the sources give no new details on content, updates or future releases, so there is nothing new to act on yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto VI",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+        "published_at": "2026-12-17T14:00:00.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-17T17:57:36.271Z"
+    },
     {
       "id": "3a9a5773fc52",
       "category": "release",
@@ -973,218 +1189,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-14T19:28:33.081Z"
-    },
-    {
-      "id": "a7e187f39a0c",
-      "category": "release",
-      "tldr": "Xbox Game Studios and Playground Games released a 15-minute gameplay video of the Forza Horizon 6 expansion Racers Paradise.",
-      "why_it_matters": "Players who own Forza Horizon 6 can watch the footage to judge whether the expansion is worth buying. Details beyond the video are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Forza Horizon 6",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-15-minutes-of-gameplay",
-        "published_at": "2026-12-14T15:19:31.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1796963323",
-        "steam_appid": 2483190,
-        "steam_url": "https://store.steampowered.com/app/2483190/"
-      },
-      "created_at": "2026-12-14T19:28:36.174Z"
-    },
-    {
-      "id": "cf83bd2e47bd",
-      "category": "release",
-      "tldr": "The Invincible, a philosophical science-fiction adventure, is now available on Nintendo Switch.",
-      "why_it_matters": "Switch owners who like thoughtful sci-fi adventures can now buy it on the console. Other platforms and extra details are not covered in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Invincible",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/the-invincible-now-available-for-switch",
-        "published_at": "2026-12-14T14:56:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/header.jpg?t=1796731268",
-        "steam_appid": 731040,
-        "steam_url": "https://store.steampowered.com/app/731040/"
-      },
-      "created_at": "2026-12-14T19:28:42.342Z"
-    },
-    {
-      "id": "2319fe0edfb9",
-      "category": "industry",
-      "tldr": "Remedy explains why its games feel so different, and how Control and Control Resonant connect.",
-      "why_it_matters": "Useful context if you're following Control Resonant, but the summary gives no release date or platforms, so there's nothing to act on yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Control Resonant",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
-        "published_at": "2026-12-14T14:26:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/271c9614ad653c3224d8d91759b384801cb9dde7/header_alt_assets_0.jpg?t=1796906878",
-        "steam_appid": 3669870,
-        "steam_url": "https://store.steampowered.com/app/3669870/"
-      },
-      "created_at": "2026-12-14T19:28:46.823Z"
-    },
-    {
-      "id": "0c4e46692e5f",
-      "category": "release",
-      "tldr": "Larian Studios will show over an hour of live Divinity gameplay at PAX East 2027.",
-      "why_it_matters": "Divinity is a major RPG, so this is worth tracking, though the reveal is in August and the sources give no details on platforms or release date yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Divinity",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027",
-        "published_at": "2026-12-14T14:05:36.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/"
-        },
-        {
-          "outlet": "VGC",
-          "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-14T19:28:50.707Z"
-    },
-    {
-      "id": "f3e130ce11a1",
-      "category": "release",
-      "tldr": "Roger Craig Smith will voice Batman in Injustice 3, and reportedly in Rocksteady's next Arkham game.",
-      "why_it_matters": "The Arkham casting is still a report, not confirmed, so wait for an official announcement before assuming it. Injustice 3 is the firm news for fighting game fans.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Injustice 3",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
-        "published_at": "2026-12-13T22:58:37.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-14T02:00:37.285Z"
-    },
-    {
-      "id": "4e9c6182beac",
-      "category": "release",
-      "tldr": "CD Projekt Red says Lady Gaga's inclusion in The Witcher 4 was kept as a studio secret.",
-      "why_it_matters": "Players gain no playable details yet, so there is nothing to wishlist or act on. Watch for further Witcher 4 information, as the reveal gives no release date or platform.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
-        "published_at": "2026-12-13T22:58:21.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-14T02:00:39.000Z"
-    },
-    {
-      "id": "8e012132dee1",
-      "category": "industry",
-      "tldr": "Rumour: Roger Craig Smith, newly confirmed as Batman in Injustice 3, will reportedly voice Batman in Rocksteady's next Arkham game.",
-      "why_it_matters": "Still unconfirmed, so nothing to act on yet. Worth keeping an eye on for Rocksteady's next Arkham announcement, which the report does not date.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Batman: Arkham",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
-        "published_at": "2026-12-13T15:46:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-13T16:23:05.074Z"
-    },
-    {
-      "id": "205610bbd653",
-      "category": "industry",
-      "tldr": "GZDoom's GitHub page has been archived, one year after a community split that saw UZDoom take over.",
-      "why_it_matters": "Players of Doom mods should switch to UZDoom for updates and support, as GZDoom is no longer actively developed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-        "published_at": "2026-12-13T14:15:48.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-13T16:23:11.763Z"
-    },
-    {
-      "id": "77c411ba2a96",
-      "category": "release",
-      "tldr": "Phasmophobia's final 2026 update is out, reworking 42 Edgefield Road and returning Krampus for the Winter's Jest event.",
-      "why_it_matters": "Players can jump back in to see the reworked Edgefield Road map and the festive Krampus content. The summary does not say how large the map changes are.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Phasmophobia",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-        "published_at": "2026-12-13T12:00:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg?t=1794312564",
-        "steam_appid": 739630,
-        "steam_url": "https://store.steampowered.com/app/739630/"
-      },
-      "created_at": "2026-12-13T13:44:23.030Z"
-    },
-    {
-      "id": "a3a1122f087f",
-      "category": "industry",
-      "tldr": "The Witcher 4 passed 1 million wishlists within a day of its new trailer at The Game Awards.",
-      "why_it_matters": "Strong early interest suggests the game is highly anticipated, but no release date or platforms are given in this story, so wishlisting now is the only action to take.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-        "published_at": "2026-12-13T11:29:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-13T13:44:26.206Z"
-    },
-    {
-      "id": "ceb389884584",
-      "category": "release",
-      "tldr": "The Witcher 4's narrative director says the Witcher books remain the core reference for the game's story.",
-      "why_it_matters": "Fans of the series can expect faithfulness to Andrzej Sapkowski's books, though the summary offers no release date or gameplay details yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-        "published_at": "2026-12-13T01:41:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-13T02:00:03.388Z"
     }
   ]
 }

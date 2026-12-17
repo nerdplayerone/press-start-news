@@ -49,7 +49,7 @@
     "match": null
   },
   "grand theft auto 6": {
-    "at": "2026-11-14T21:23:33.748Z",
+    "at": "2026-12-17T17:57:52.009Z",
     "match": null
   },
   "super meat boy": {
@@ -2965,6 +2965,37 @@
       "name": "Splitgate",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/677620/header.jpg?t=1663343172",
       "url": "https://store.steampowered.com/app/677620/"
+    }
+  },
+  "sword hero": {
+    "at": "2026-12-17T17:57:43.052Z",
+    "match": {
+      "appid": 1739080,
+      "name": "Sword Hero",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739080/f34c257c6bd2793ce06a01537a89e8c37b393451/header.jpg?t=1758573293",
+      "url": "https://store.steampowered.com/app/1739080/"
+    }
+  },
+  "thief vr": {
+    "at": "2026-12-17T17:57:44.504Z",
+    "match": null
+  },
+  "stage fright": {
+    "at": "2026-12-17T17:57:47.537Z",
+    "match": {
+      "appid": 3260750,
+      "name": "Stage Fright",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3260750/header.jpg?t=1788970696",
+      "url": "https://store.steampowered.com/app/3260750/"
+    }
+  },
+  "bloodstained the scarlet engagement": {
+    "at": "2026-12-17T17:57:50.473Z",
+    "match": {
+      "appid": 1883810,
+      "name": "Bloodstained: The Scarlet Engagement",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883810/36b70fed3793bbbbffbaf2ab82727a80d8a545ca/header.jpg?t=1793290778",
+      "url": "https://store.steampowered.com/app/1883810/"
     }
   }
 }
