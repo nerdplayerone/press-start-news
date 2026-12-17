@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-16T19:30:09.448Z",
+  "generated_at": "2026-12-17T01:49:00.745Z",
   "version": 1,
   "cards": [
+    {
+      "id": "edf42c79c275",
+      "category": "release",
+      "tldr": "Mega Man: Dual Override has a launch date of April 23, 2027, on PS5 and PS4.",
+      "why_it_matters": "Action fans can add it to their wishlist now. The summaries also name Xbox Series and Switch 2 versions, so check your platform before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Mega Man: Dual Override",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+        "published_at": "2026-12-16T22:31:16.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg?t=1797466971",
+        "steam_appid": 4223290,
+        "steam_url": "https://store.steampowered.com/app/4223290/"
+      },
+      "created_at": "2026-12-17T01:48:13.931Z"
+    },
+    {
+      "id": "88a7312cd15e",
+      "category": "release",
+      "tldr": "Marathon is getting a free Starter Edition, slated to go live in March 2027 alongside the Evolved update.",
+      "why_it_matters": "Players can try the game without paying in March, so it is worth a look if the free version suits you. Pricing and platforms are not covered here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+        "published_at": "2026-12-16T20:25:45.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-17T01:48:25.216Z"
+    },
     {
       "id": "3acaf92d95ff",
       "category": "release",
@@ -188,6 +235,78 @@
         "steam_url": "https://store.steampowered.com/app/1725710/"
       },
       "created_at": "2026-12-16T19:30:01.658Z"
+    },
+    {
+      "id": "f716fb640c53",
+      "category": "release",
+      "tldr": "ReVamp, a roguelite tower defence game, is coming to PlayStation 5, Switch 2 and Switch.",
+      "why_it_matters": "Players on those three platforms can now plan to try it. Release timing and pricing are still unknown from this summary, so check back before buying.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "ReVamp",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/revamp-adds-ps5-switch-2-and-switch-versions",
+        "published_at": "2026-12-16T15:32:08.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295000/3d46949c47d132561d825f992738f357826e6e3c/header.jpg?t=1797323453",
+        "steam_appid": 3295000,
+        "steam_url": "https://store.steampowered.com/app/3295000/"
+      },
+      "created_at": "2026-12-17T01:48:28.030Z"
+    },
+    {
+      "id": "5d8b0c53792d",
+      "category": "release",
+      "tldr": "DokeV, an open-world action adventure, is set to launch in 2028 on PS5, Xbox Series and PC.",
+      "why_it_matters": "A gameplay trailer is out, so players who like open-world action can start tracking it now. Full details beyond the trailer and launch window are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "DokeV",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
+        "published_at": "2026-12-16T14:00:42.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T01:48:37.391Z"
+    },
+    {
+      "id": "29613040017f",
+      "category": "hardware",
+      "tldr": "Panic cuts the Playdate handheld's price from $229 to $199 and restocks it in the US.",
+      "why_it_matters": "A cheaper, back-in-stock Playdate makes the quirky crank handheld easier to buy for players wanting a niche portable. Worth considering now if you have been waiting.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+        "published_at": "2026-12-16T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T01:48:39.954Z"
+    },
+    {
+      "id": "c254963383a2",
+      "category": "hardware",
+      "tldr": "Report: Keychron Launcher downloads from 5 to 9 December may not have been genuine, according to the story.",
+      "why_it_matters": "If you installed Keychron Launcher, Keychron Assist or QMK Toolbox in that window, check the download source before trusting it. Details of the affected files are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/",
+        "published_at": "2026-12-16T11:52:09.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T01:48:52.568Z"
     },
     {
       "id": "44bb4614da3c",
@@ -1066,128 +1185,6 @@
         "steam_url": "https://store.steampowered.com/app/3768760/"
       },
       "created_at": "2026-12-12T13:41:50.124Z"
-    },
-    {
-      "id": "83226b48db82",
-      "category": "release",
-      "tldr": "Until Dawn 2 showcase revealed its composer and soundtrack details, plus new gameplay and a cast panel.",
-      "why_it_matters": "Players wanting the horror sequel's atmosphere can note the title track and soundtrack details now. Release timing and platforms are still unknown from this story.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Until Dawn 2",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
-        "published_at": "2026-12-12T04:08:37.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-12T04:47:48.948Z"
-    },
-    {
-      "id": "a12fdb65fe39",
-      "category": "release",
-      "tldr": "A BioShock remake is said to fully realise Rapture, scenes the original scaled back on.",
-      "why_it_matters": "Fans of the original may want to revisit it, but the source gives no release date, platforms or price yet, so wishlist decisions must wait.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "BioShock",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-        "published_at": "2026-12-11T22:48:52.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
-        "steam_appid": 4029400,
-        "steam_url": "https://store.steampowered.com/app/4029400/"
-      },
-      "created_at": "2026-12-12T01:57:21.824Z"
-    },
-    {
-      "id": "6e8211aaede0",
-      "category": "release",
-      "tldr": "Gallipoli has added a free Hanna Expedition update, moving the fighting to the flooded Tigris marshes.",
-      "why_it_matters": "Free for existing owners on Xbox Series X|S and PC, so current players can jump in without buying anything new. Worth a look for fans of the war shooter.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Gallipoli",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
-        "published_at": "2026-12-11T20:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065940/3ee3f9540ec1100225c9e3ab2f4028c133b0f226/header.jpg?t=1796723290",
-        "steam_appid": 3065940,
-        "steam_url": "https://store.steampowered.com/app/3065940/"
-      },
-      "created_at": "2026-12-11T22:25:06.247Z"
-    },
-    {
-      "id": "e764a43777df",
-      "category": "release",
-      "tldr": "Resident Evil Requiem is discounted to half price on several platforms for a few more hours.",
-      "why_it_matters": "Players waiting for a sale can pick up the game now at $34.99 before the offer ends at 8:00PM ET. Story DLC is due in March 2027.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Resident Evil Requiem",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-        "published_at": "2026-12-11T20:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-        "steam_appid": 3764200,
-        "steam_url": "https://store.steampowered.com/app/3764200/"
-      },
-      "created_at": "2026-12-11T22:25:08.778Z"
-    },
-    {
-      "id": "a58e7e8455e6",
-      "category": "release",
-      "tldr": "Super Animal Royale is getting a competitive mode shaped by its community tournaments.",
-      "why_it_matters": "Players who enjoy competitive battle royale play may want to watch for the mode's release details, which are not yet confirmed in this piece.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Super Animal Royale",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/",
-        "published_at": "2026-12-11T18:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843380/56bd5baa509441fb10735b4489ba43ce12f71e3c/header_alt_assets_24.jpg?t=1796752112",
-        "steam_appid": 843380,
-        "steam_url": "https://store.steampowered.com/app/843380/"
-      },
-      "created_at": "2026-12-11T19:44:40.947Z"
-    },
-    {
-      "id": "0d5af0401e85",
-      "category": "release",
-      "tldr": "Witchfire, an RPG shooter after more than three years in early access, is set to launch in February.",
-      "why_it_matters": "A shooter with RPG elements leaving early access is worth a wishlist check. Details on platforms and price are still unknown from this story.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Witchfire",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
-        "published_at": "2026-12-11T17:29:05.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-        "steam_appid": 3156770,
-        "steam_url": "https://store.steampowered.com/app/3156770/"
-      },
-      "created_at": "2026-12-11T19:44:42.298Z"
     }
   ]
 }

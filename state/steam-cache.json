@@ -238,11 +238,11 @@
     }
   },
   "mega man dual override": {
-    "at": "2026-11-16T04:51:15.297Z",
+    "at": "2026-12-17T01:48:57.733Z",
     "match": {
       "appid": 4223290,
       "name": "Mega Man: Dual Override",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/08af2430e76e5a61a26f5678348f5e1ace2c4b2b/header.jpg?t=1792127306",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg?t=1797466971",
       "url": "https://store.steampowered.com/app/4223290/"
     }
   },
@@ -2929,6 +2929,15 @@
       "name": "Squadron 42",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/bb659b93138f2881c155b84c8896463acc041e9f/header.jpg?t=1797439929",
       "url": "https://store.steampowered.com/app/4045720/"
+    }
+  },
+  "revamp": {
+    "at": "2026-12-17T01:49:00.740Z",
+    "match": {
+      "appid": 3295000,
+      "name": "ReVamp",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295000/3d46949c47d132561d825f992738f357826e6e3c/header.jpg?t=1797323453",
+      "url": "https://store.steampowered.com/app/3295000/"
     }
   }
 }
