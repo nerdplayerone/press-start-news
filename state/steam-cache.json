@@ -171,7 +171,7 @@
     "match": null
   },
   "gta 6": {
-    "at": "2026-11-15T10:00:54.760Z",
+    "at": "2026-12-17T22:11:05.367Z",
     "match": null
   },
   "dune awakening": {
@@ -2997,5 +2997,22 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883810/36b70fed3793bbbbffbaf2ab82727a80d8a545ca/header.jpg?t=1793290778",
       "url": "https://store.steampowered.com/app/1883810/"
     }
+  },
+  "conscript": {
+    "at": "2026-12-17T22:11:06.772Z",
+    "match": null
+  },
+  "toxic crusaders": {
+    "at": "2026-12-17T22:11:09.747Z",
+    "match": {
+      "appid": 2303850,
+      "name": "Toxic Crusaders",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303850/620fc6abf701b34a21133c92b5a784bd63b452e7/header.jpg?t=1797529036",
+      "url": "https://store.steampowered.com/app/2303850/"
+    }
+  },
+  "long dark 2": {
+    "at": "2026-12-17T22:11:11.235Z",
+    "match": null
   }
 }

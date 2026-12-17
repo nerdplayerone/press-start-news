@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-17T17:57:52.015Z",
+  "generated_at": "2026-12-17T22:11:11.240Z",
   "version": 1,
   "cards": [
+    {
+      "id": "fcc1744d1a84",
+      "category": "hardware",
+      "tldr": "A reviewer has tested several third-party Switch 2 controllers and picked the best options for most players.",
+      "why_it_matters": "If you want a second controller, cheaper alternatives to Nintendo's $89 Pro Controller exist, with better joystick tech. Only the Pro Controller offers a 3.5mm headphone jack.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+        "published_at": "2026-12-17T21:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T22:10:21.819Z"
+    },
     {
       "id": "6a91644df0f5",
       "category": "release",
@@ -100,6 +117,23 @@
       "created_at": "2026-12-17T17:57:02.096Z"
     },
     {
+      "id": "478e7d1998d5",
+      "category": "release",
+      "tldr": "CD Projekt says The Witcher 4 will address The Witcher 3's multiple endings, with a solution already planned.",
+      "why_it_matters": "Details are not yet shared, so the mechanism is still unknown. Players who care about story choices carried over from earlier games may want to watch for the full explanation.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
+        "published_at": "2026-12-17T16:40:06.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T22:10:35.706Z"
+    },
+    {
       "id": "014a986395c3",
       "category": "hardware",
       "tldr": "Over $200 million in stolen Nvidia chips were recovered from two trucks in California.",
@@ -155,6 +189,23 @@
       "created_at": "2026-12-17T17:57:18.456Z"
     },
     {
+      "id": "42c584884310",
+      "category": "industry",
+      "tldr": "GTA 6 has reportedly become the best-selling console game of the generation.",
+      "why_it_matters": "It is a sales milestone rather than news about new content, so there is nothing to act on yet. Players interested in the game can watch for upcoming release details.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "GTA 6",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+        "published_at": "2026-12-17T15:08:36.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T22:10:39.041Z"
+    },
+    {
       "id": "f2257cb86cbb",
       "category": "release",
       "tldr": "A Prologue Demo for Stranger Than Heaven is now available on PS5 and Xbox Series.",
@@ -197,6 +248,23 @@
       "created_at": "2026-12-17T17:57:25.452Z"
     },
     {
+      "id": "1f6585f3b617",
+      "category": "release",
+      "tldr": "CONSCRIPT's Director's Cut update is now out on PS5, Xbox Series, PS4, Xbox One, Switch, Epic Games Store and GOG.",
+      "why_it_matters": "Players who already own CONSCRIPT can get the updated version on their platform now. Details of what the Director's Cut changes are not included in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "CONSCRIPT",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/conscript-directors-cut-now-available-for-ps5-xbox-series-ps4-xbox-one-switch-epic-games-store-and-gog",
+        "published_at": "2026-12-17T14:04:08.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T22:10:42.131Z"
+    },
+    {
       "id": "2c9025bcbfd4",
       "category": "industry",
       "tldr": "GTA VI posted the biggest video game launch in US history by dollar sales, per Circana data.",
@@ -217,6 +285,86 @@
       ],
       "image": null,
       "created_at": "2026-12-17T17:57:36.271Z"
+    },
+    {
+      "id": "cead66bfdca5",
+      "category": "release",
+      "tldr": "Toxic Crusaders, a side-scrolling beat 'em up, has a launch date of April 1, 2027.",
+      "why_it_matters": "Launches for PlayStation 5, Xbox Series and Switch, so fans of co-op brawlers can add it to their wishlist. Full details beyond the launch date are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Toxic Crusaders",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027",
+        "published_at": "2026-12-17T13:59:28.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303850/620fc6abf701b34a21133c92b5a784bd63b452e7/header.jpg?t=1797529036",
+        "steam_appid": 2303850,
+        "steam_url": "https://store.steampowered.com/app/2303850/"
+      },
+      "created_at": "2026-12-17T22:10:48.784Z"
+    },
+    {
+      "id": "9dfcd1047975",
+      "category": "release",
+      "tldr": "Capcom has confirmed the voice cast for Mega Man's Dual Override, with a new voice actor for Mega Man.",
+      "why_it_matters": "A new Mega Man entry is due in April, so fans of the action series can note the date. The input gives no further detail on gameplay or platforms.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Mega Man Dual Override",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/",
+        "published_at": "2026-12-17T13:36:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg?t=1797466971",
+        "steam_appid": 4223290,
+        "steam_url": "https://store.steampowered.com/app/4223290/"
+      },
+      "created_at": "2026-12-17T22:10:52.093Z"
+    },
+    {
+      "id": "ca990e075875",
+      "category": "industry",
+      "tldr": "Overwatch's ranked 6v6 role queue is popular, with about 15% of play hours now in that mode.",
+      "why_it_matters": "If you play Overwatch, the returning 6v6 role queue now takes a sizeable share of play time. Details on its long-term future are not stated in the source.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Overwatch",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
+        "published_at": "2026-12-17T13:33:34.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
+        "steam_appid": 2357570,
+        "steam_url": "https://store.steampowered.com/app/2357570/"
+      },
+      "created_at": "2026-12-17T22:10:53.742Z"
+    },
+    {
+      "id": "5e917d8f5822",
+      "category": "release",
+      "tldr": "Hinterland has released first gameplay footage of The Long Dark 2, showing a complicated fire-building process.",
+      "why_it_matters": "Fans of survival games can watch the footage to judge the new fire mechanics. Release details are not yet known, so wishlisting is the only sensible step for now.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Long Dark 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
+        "published_at": "2026-12-17T12:41:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T22:10:58.870Z"
     },
     {
       "id": "3a9a5773fc52",
@@ -1037,158 +1185,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-15T15:28:15.476Z"
-    },
-    {
-      "id": "235b9bea349f",
-      "category": "hardware",
-      "tldr": "Report: Lenovo's Legion Go Gen 2 may get Intel's top-end mobile chip, with pricing still unclear.",
-      "why_it_matters": "If the chip is confirmed, the handheld could gain performance, but the expected price rise is the main unknown. Wait for official pricing before deciding.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
-        "published_at": "2026-12-15T12:37:35.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-15T15:28:21.939Z"
-    },
-    {
-      "id": "b5ca61ddbf5b",
-      "category": "industry",
-      "tldr": "Saber Interactive's chief says he hopes the Knights of the Old Republic remake becomes the biggest remake ever.",
-      "why_it_matters": "It is an aspiration, not a release detail, so no date, platform or features are known yet. Wishlist it only if you want to follow the project closely.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Star Wars: Knights of the Old Republic",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
-        "published_at": "2026-12-14T18:42:09.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
-        "steam_appid": 32370,
-        "steam_url": "https://store.steampowered.com/app/32370/"
-      },
-      "created_at": "2026-12-14T19:28:06.039Z"
-    },
-    {
-      "id": "81e9fc90b18c",
-      "category": "hardware",
-      "tldr": "A Steam Frame owner used Gemini to troubleshoot 6 GHz wireless connection problems.",
-      "why_it_matters": "Players with Steam Frame wireless issues may find AI-assisted troubleshooting helpful, though the input gives no fix details or wider impact yet, so check the full article before acting.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/vr-hardware/steam-frame-owner-uses-gemini-to-fix-6-ghz-wireless-connection-issues-hardware-writer-forced-to-admit-ai-can-be-useful-sometimes-once-again/",
-        "published_at": "2026-12-14T17:59:07.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-14T19:28:11.897Z"
-    },
-    {
-      "id": "a051a371b9cc",
-      "category": "release",
-      "tldr": "Dusk, the retro-style boomer shooter, is getting a co-op mode nearly ten years after launch.",
-      "why_it_matters": "Players who love fast retro shooters can now play Dusk with a friend. Details on how the co-op works are still unknown, so check the release notes before diving in.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Dusk",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
-        "published_at": "2026-12-14T17:59:05.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/519860/20283611e9d427c4bfb5c5d23772c988df74a147/header.jpg?t=1796891865",
-        "steam_appid": 519860,
-        "steam_url": "https://store.steampowered.com/app/519860/"
-      },
-      "created_at": "2026-12-14T19:28:13.389Z"
-    },
-    {
-      "id": "ef89e379be87",
-      "category": "industry",
-      "tldr": "GZDoom, a long-standing Doom source port, has been archived, a year after a modding split led to the UZDoom fork.",
-      "why_it_matters": "Players of Doom mods should check that their favourite mods still work with UZDoom, the fork that has become the main alternative. The source port's future support is still unclear.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
-        "published_at": "2026-12-14T16:30:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-14T19:28:25.072Z"
-    },
-    {
-      "id": "517546c28167",
-      "category": "release",
-      "tldr": "Team Cherry's free Silksong expansion Sea of Sorrow adds a sea-based side journey with climbs, hook-versus-needle duels and pirate bugs.",
-      "why_it_matters": "Silksong players can try it at no cost. The review calls it experimental rather than just bigger, so it is worth checking out for a fresh take on the game.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Hollow Knight: Silksong",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/sea-of-sorrow-is-an-excitingly-unorthodox-side-voyage-for-hollow-knight-silksong-despite-serving-the-tyranny-of-fishing-minigames",
-        "published_at": "2026-12-14T16:02:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-        "steam_appid": 1030300,
-        "steam_url": "https://store.steampowered.com/app/1030300/"
-      },
-      "created_at": "2026-12-14T19:28:28.573Z"
-    },
-    {
-      "id": "1cccdefa3428",
-      "category": "release",
-      "tldr": "Jennifer Hale is returning to voice Bastila Shan in the upcoming Knights of the Old Republic remake.",
-      "why_it_matters": "Fans of the original RPG get a familiar voice back, but release details are not in this announcement, so keep an eye out for a date before wishlisting.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars: Knights of the Old Republic",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-        "published_at": "2026-12-14T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32370/header.jpg?t=1681144833",
-        "steam_appid": 32370,
-        "steam_url": "https://store.steampowered.com/app/32370/"
-      },
-      "created_at": "2026-12-14T19:28:31.331Z"
-    },
-    {
-      "id": "8b48ea3dd419",
-      "category": "industry",
-      "tldr": "The Witcher 4 director discusses keeping a Lady Gaga reveal secret before The Game Awards.",
-      "why_it_matters": "The interview covers the reveal and open-world development, but no release date or platform details are given here, so the practical outlook for players is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/",
-        "published_at": "2026-12-14T15:45:11.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-14T19:28:33.081Z"
     }
   ]
 }
