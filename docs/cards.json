@@ -1,7 +1,108 @@
 {
-  "generated_at": "2026-12-17T01:49:00.745Z",
+  "generated_at": "2026-12-17T09:58:50.945Z",
   "version": 1,
   "cards": [
+    {
+      "id": "3a9a5773fc52",
+      "category": "release",
+      "tldr": "Vampire Survivors is announcing a final expansion called Final Update, but further content is still planned.",
+      "why_it_matters": "Players wanting more of the roguelite auto-shooter should expect new material through 2027, with the Final Update expansion as a major milestone. Exact contents are not yet detailed.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Vampire Survivors",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+        "published_at": "2026-12-17T09:48:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+        "steam_appid": 1794680,
+        "steam_url": "https://store.steampowered.com/app/1794680/"
+      },
+      "created_at": "2026-12-17T09:57:53.107Z"
+    },
+    {
+      "id": "84be3bfca4d3",
+      "category": "industry",
+      "tldr": "Pierre Hintze is leaving Halo Studios, with Damon Conn and Angela Hession named as co-heads.",
+      "why_it_matters": "A leadership change at the studio behind Halo, which may affect future shooter direction. Players should watch for any announced changes to upcoming projects; no game plans are mentioned yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
+        "published_at": "2026-12-17T09:41:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T09:57:54.582Z"
+    },
+    {
+      "id": "8f544b60d5d7",
+      "category": "release",
+      "tldr": "Gungrave G.O.R.E: Blood Heat, a fully rebuilt version of Gungrave G.O.R.E, is set to launch on March 25, 2027.",
+      "why_it_matters": "A rebuilt take on a stylish action shooter with a set launch date is worth adding to your wishlist. Platforms beyond PlayStation are not confirmed in the available details.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Gungrave G.O.R.E: Blood Heat",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
+        "published_at": "2026-12-17T07:11:14.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4039300/717c933e636daac44c3994d5b99ff327637ba7d0/header.jpg?t=1795077417",
+        "steam_appid": 4039300,
+        "steam_url": "https://store.steampowered.com/app/4039300/"
+      },
+      "created_at": "2026-12-17T09:57:55.887Z"
+    },
+    {
+      "id": "7b01615bde64",
+      "category": "release",
+      "tldr": "Exodus, a space RPG from former Mass Effect developers, has its latest details rounded up.",
+      "why_it_matters": "Players who enjoy story-driven sci-fi RPGs can add it to their wishlist, though the summary gives no release date or platforms yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Exodus",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+        "published_at": "2026-12-17T01:59:34.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
+        "steam_appid": 3230960,
+        "steam_url": "https://store.steampowered.com/app/3230960/"
+      },
+      "created_at": "2026-12-17T09:58:06.830Z"
+    },
+    {
+      "id": "75abe94ec633",
+      "category": "release",
+      "tldr": "Sunsoft has announced SUNSOFT is Back! Retro Game Selection 3 for PlayStation 5, Switch and PC.",
+      "why_it_matters": "A third retro compilation from Sunsoft is coming to several platforms. Retro fans can add it to their wishlist, though release details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "SUNSOFT is Back! Retro Game Selection 3",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sunsoft-is-back-retro-game-selection-3-announced-for-ps5-switch-and-pc",
+        "published_at": "2026-12-17T01:02:55.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572820/331f942bfab77dc3c6a61e5aae7ab573d6ef1863/header.jpg?t=1797466239",
+        "steam_appid": 5572820,
+        "steam_url": "https://store.steampowered.com/app/5572820/"
+      },
+      "created_at": "2026-12-17T09:58:07.711Z"
+    },
     {
       "id": "edf42c79c275",
       "category": "release",
@@ -19,6 +120,10 @@
         {
           "outlet": "Gematsu",
           "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
+        },
+        {
+          "outlet": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/"
         }
       ],
       "image": {
@@ -307,6 +412,82 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-17T01:48:52.568Z"
+    },
+    {
+      "id": "0897c802bb10",
+      "category": "release",
+      "tldr": "CD Projekt Red showed a new Witcher 4 cinematic trailer at The Game Awards, with a tentative 2028 release.",
+      "why_it_matters": "Witcher 4 is still years away with a tentative 2028 date, so players can add it to their wishlist and wait for firmer details.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
+        "published_at": "2026-12-16T11:40:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T09:58:31.899Z"
+    },
+    {
+      "id": "424707bbdead",
+      "category": "industry",
+      "tldr": "Pragmata has sold more than 3 million copies, according to a report from PC Gamer.",
+      "why_it_matters": "Strong sales suggest publishers may back more original third-person shooters with a fresh hook. Worth adding to your wishlist if you enjoy the genre.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Pragmata",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
+        "published_at": "2026-12-16T11:38:46.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+        "steam_appid": 3357650,
+        "steam_url": "https://store.steampowered.com/app/3357650/"
+      },
+      "created_at": "2026-12-17T09:58:33.129Z"
+    },
+    {
+      "id": "e294091843b2",
+      "category": "industry",
+      "tldr": "Splitgate developer 1047 Games has avoided closure after securing funding from its original investors.",
+      "why_it_matters": "Splitgate fans may get more support for the shooter's future, but the input gives no details on plans, updates or timing, so what comes next is still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Splitgate",
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
+        "published_at": "2026-12-16T11:30:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/677620/header.jpg?t=1663343172",
+        "steam_appid": 677620,
+        "steam_url": "https://store.steampowered.com/app/677620/"
+      },
+      "created_at": "2026-12-17T09:58:34.319Z"
+    },
+    {
+      "id": "19a9acc75e16",
+      "category": "release",
+      "tldr": "Until Dawn 2 appears set to run at 30fps on both PS5 and PS5 Pro, with no graphics mode options.",
+      "why_it_matters": "Players wanting smoother performance should not expect 60fps on PS5 Pro, though visual upgrades are still expected. The PS5 Pro benefit may be visual rather than frame rate.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Until Dawn 2",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
+        "published_at": "2026-12-16T11:23:40.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-17T09:58:38.269Z"
     },
     {
       "id": "44bb4614da3c",
@@ -1004,187 +1185,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-13T02:00:03.388Z"
-    },
-    {
-      "id": "607295409676",
-      "category": "release",
-      "tldr": "The Witcher 4 will reportedly borrow character-building and interactive cutscene ideas from Cyberpunk 2077.",
-      "why_it_matters": "Players can expect more varied ways to play Ciri, but details are still unknown, so no action is needed yet beyond keeping an eye on it.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-        "published_at": "2026-12-12T23:15:23.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-13T02:00:05.153Z"
-    },
-    {
-      "id": "1f45e8f068fe",
-      "category": "release",
-      "tldr": "Firefight, the classic Halo co-op mode, is returning as a free update to Halo: Campaign Evolved.",
-      "why_it_matters": "Players of Halo: Campaign Evolved get a free new co-op mode with new maps and challenges. Worth a look if you enjoy wave-based shooter play with friends.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Halo: Campaign Evolved",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
-        "published_at": "2026-12-12T22:36:14.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg?t=1786379031",
-        "steam_appid": 2806050,
-        "steam_url": "https://store.steampowered.com/app/2806050/"
-      },
-      "created_at": "2026-12-13T02:00:09.781Z"
-    },
-    {
-      "id": "ee6078cb9e65",
-      "category": "release",
-      "tldr": "Halo: Campaign Evolved gets a Firefight update launching December 15.",
-      "why_it_matters": "Halo fans can expect a new Firefight update on December 15. The summary gives no details on what it adds, so the scope is still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Halo: Campaign Evolved",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15",
-        "published_at": "2026-12-12T18:45:33.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/30d8542d35d7919b34e5f5dbe955d04c3f99e6da/header.jpg?t=1786379031",
-        "steam_appid": 2806050,
-        "steam_url": "https://store.steampowered.com/app/2806050/"
-      },
-      "created_at": "2026-12-13T19:30:55.428Z"
-    },
-    {
-      "id": "85c08334d1fc",
-      "category": "release",
-      "tldr": "Crimson Desert's latest update raises the Honorary Greymane hire limit from 30 to 100.",
-      "why_it_matters": "The update also lets NPCs attend your wedding, so fans of the open-world action game have new reasons to return. The source gives no further detail on other changes.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Crimson Desert",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-        "published_at": "2026-12-12T18:20:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-12T19:32:26.361Z"
-    },
-    {
-      "id": "7c8b7eb0b223",
-      "category": "industry",
-      "tldr": "Exodus developer Archetype hopes its game can match BioWare, the Mass Effect studio that has closed.",
-      "why_it_matters": "Exodus is pitched as a spiritual successor to Mass Effect, so action and RPG fans may want to watch it, though the summary offers no release details.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Exodus",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
-        "published_at": "2026-12-12T18:00:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230960/c7daff445142b7d24677b2e962bd84314da0b813/header.jpg?t=1792685162",
-        "steam_appid": 3230960,
-        "steam_url": "https://store.steampowered.com/app/3230960/"
-      },
-      "created_at": "2026-12-12T19:32:29.223Z"
-    },
-    {
-      "id": "4cbaa855f545",
-      "category": "release",
-      "tldr": "Bungie outline upcoming PvP modes and shell customisation for Marathon, including a March update.",
-      "why_it_matters": "Players who like Marathon's shooter combat can expect new PvP modes and more ways to personalise shells, with the March update the key date to watch.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
-        "published_at": "2026-12-12T17:11:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-12T19:32:39.104Z"
-    },
-    {
-      "id": "84083be0ebdf",
-      "category": "industry",
-      "tldr": "BioShock remake developers asked Ken Levine what he wished he had done better in the original.",
-      "why_it_matters": "The remake team used Levine's own answers as a starting point, so players may see fixes to the original's weak spots. Specific changes are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "BioShock",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
-        "published_at": "2026-12-12T13:43:24.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
-        "steam_appid": 4029400,
-        "steam_url": "https://store.steampowered.com/app/4029400/"
-      },
-      "created_at": "2026-12-12T16:25:31.727Z"
-    },
-    {
-      "id": "01b3a89da0eb",
-      "category": "release",
-      "tldr": "Subnautica 2 is reviewed by Rock Paper Shotgun, which praises its depth and mystery despite familiar elements.",
-      "why_it_matters": "A reviewed sequel to a well-known underwater survival game, useful for deciding whether to wishlist or wait. The summary gives no release date or platforms, so those remain unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Subnautica 2",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
-        "published_at": "2026-12-12T12:00:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
-        "steam_appid": 1962700,
-        "steam_url": "https://store.steampowered.com/app/1962700/"
-      },
-      "created_at": "2026-12-12T13:41:47.768Z"
-    },
-    {
-      "id": "3685a2e2dccf",
-      "category": "industry",
-      "tldr": "007 First Light has sold more than 5 million copies.",
-      "why_it_matters": "A strong sales milestone suggests more Bond-style action games from IO Interactive may follow. Shooter fans may want to check whether it suits them.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "007 First Light",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
-        "published_at": "2026-12-12T11:04:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
-        "steam_appid": 3768760,
-        "steam_url": "https://store.steampowered.com/app/3768760/"
-      },
-      "created_at": "2026-12-12T13:41:50.124Z"
     }
   ]
 }

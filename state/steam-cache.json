@@ -2939,5 +2939,32 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295000/3d46949c47d132561d825f992738f357826e6e3c/header.jpg?t=1797323453",
       "url": "https://store.steampowered.com/app/3295000/"
     }
+  },
+  "gungrave g o r e blood heat": {
+    "at": "2026-12-17T09:58:44.942Z",
+    "match": {
+      "appid": 4039300,
+      "name": "GUNGRAVE G.O.R.E: BLOOD HEAT",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4039300/717c933e636daac44c3994d5b99ff327637ba7d0/header.jpg?t=1795077417",
+      "url": "https://store.steampowered.com/app/4039300/"
+    }
+  },
+  "sunsoft is back retro game selection 3": {
+    "at": "2026-12-17T09:58:47.977Z",
+    "match": {
+      "appid": 5572820,
+      "name": "SUNSOFT is Back! Retro Game Selection 3",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572820/331f942bfab77dc3c6a61e5aae7ab573d6ef1863/header.jpg?t=1797466239",
+      "url": "https://store.steampowered.com/app/5572820/"
+    }
+  },
+  "splitgate": {
+    "at": "2026-12-17T09:58:50.938Z",
+    "match": {
+      "appid": 677620,
+      "name": "Splitgate",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/677620/header.jpg?t=1663343172",
+      "url": "https://store.steampowered.com/app/677620/"
+    }
   }
 }
