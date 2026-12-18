@@ -1,7 +1,159 @@
 {
-  "generated_at": "2026-12-18T12:55:19.290Z",
+  "generated_at": "2026-12-18T19:49:29.867Z",
   "version": 1,
   "cards": [
+    {
+      "id": "b600dea6435c",
+      "category": "release",
+      "tldr": "Poncle's new party game Vampire Party is out now on Steam and free until December 18th at 11AM ET.",
+      "why_it_matters": "Free until the deadline, so it is worth a look if you enjoy silly multiplayer brawlers. It costs $1.99 afterwards, so grab it before the offer ends.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Vampire Party",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+        "published_at": "2026-12-18T19:01:12.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
+        "steam_appid": 5711280,
+        "steam_url": "https://store.steampowered.com/app/5711280/"
+      },
+      "created_at": "2026-12-18T19:48:38.996Z"
+    },
+    {
+      "id": "5c7335956e1b",
+      "category": "release",
+      "tldr": "Poncle has released Vampire Party, a four-player couch party game, now available on PC.",
+      "why_it_matters": "A cheap-to-try local multiplayer pick for friends on PC. Worth a look if you want a light party game with a shooter-adjacent feel, though the summary gives few mechanical details.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Vampire Party",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+        "published_at": "2026-12-18T18:12:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
+        "steam_appid": 5711280,
+        "steam_url": "https://store.steampowered.com/app/5711280/"
+      },
+      "created_at": "2026-12-18T19:48:44.018Z"
+    },
+    {
+      "id": "71f050ad0881",
+      "category": "hardware",
+      "tldr": "Sony's CEO says it is in no rush to launch a PS6 while PS5 sales remain strong.",
+      "why_it_matters": "A PS6 is not imminent, so players can keep their current console plans. Memory price uncertainty is a key factor, and no launch timing has been announced.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+        "published_at": "2026-12-18T17:55:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T19:48:50.144Z"
+    },
+    {
+      "id": "f1e22e9d003f",
+      "category": "release",
+      "tldr": "CD Projekt says The Witcher 4 will add new monsters and redesign older ones with a full visual overhaul.",
+      "why_it_matters": "Players who enjoy combat and creature hunting can expect a fresh monster roster. Release details are still unknown, so there is nothing to wishlist or buy yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+        "published_at": "2026-12-18T17:20:22.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T19:48:55.217Z"
+    },
+    {
+      "id": "dd8dfa2abb14",
+      "category": "hardware",
+      "tldr": "Xbox Wire revisits the design story behind the Xbox Nano Controller, a small controller from the console's 25th anniversary magazine.",
+      "why_it_matters": "A look back at a niche hardware design, with no new product news. Players interested in controller history may enjoy it, but there is nothing to buy or wait for.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+        "published_at": "2026-12-18T17:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T19:48:59.150Z"
+    },
+    {
+      "id": "b30139eae7e7",
+      "category": "release",
+      "tldr": "Falling Frontier, a space RTS from Stutter Fox, will not arrive in 2026 as previously planned.",
+      "why_it_matters": "Its 2026 target has been dropped and no new release date is given, so wishlist it but do not plan around it. A demo is reportedly in development.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Falling Frontier",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
+        "published_at": "2026-12-18T16:37:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280190/header.jpg?t=1797516147",
+        "steam_appid": 1280190,
+        "steam_url": "https://store.steampowered.com/app/1280190/"
+      },
+      "created_at": "2026-12-18T19:49:01.731Z"
+    },
+    {
+      "id": "7308b82b682a",
+      "category": "release",
+      "tldr": "A new Ace Combat 8 demo lets players try the first four missions for free.",
+      "why_it_matters": "Players wanting a flight sim fix over the holidays can test the opening missions before buying. Details beyond the demo are not in this report.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Ace Combat 8",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+        "published_at": "2026-12-18T16:09:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T19:49:06.687Z"
+    },
+    {
+      "id": "91f125d7982c",
+      "category": "release",
+      "tldr": "Moonblade: The Goddess of the Abyss, a 3D Metroidvania, has been announced for PC.",
+      "why_it_matters": "A new 3D Metroidvania for PC is worth a wishlist if you enjoy exploration-led action. Platforms beyond PC, release timing and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Moonblade: The Goddess of the Abyss",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc",
+        "published_at": "2026-12-18T16:03:29.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481960/ca232314f501ccf60aa7094c02e5ee34900275f0/header.jpg?t=1797608687",
+        "steam_appid": 5481960,
+        "steam_url": "https://store.steampowered.com/app/5481960/"
+      },
+      "created_at": "2026-12-18T19:49:07.819Z"
+    },
     {
       "id": "d6269b5fb4aa",
       "category": "release",
@@ -1025,158 +1177,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-17T01:48:37.391Z"
-    },
-    {
-      "id": "29613040017f",
-      "category": "hardware",
-      "tldr": "Panic cuts the Playdate handheld's price from $229 to $199 and restocks it in the US.",
-      "why_it_matters": "A cheaper, back-in-stock Playdate makes the quirky crank handheld easier to buy for players wanting a niche portable. Worth considering now if you have been waiting.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-        "published_at": "2026-12-16T14:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T01:48:39.954Z"
-    },
-    {
-      "id": "c254963383a2",
-      "category": "hardware",
-      "tldr": "Report: Keychron Launcher downloads from 5 to 9 December may not have been genuine, according to the story.",
-      "why_it_matters": "If you installed Keychron Launcher, Keychron Assist or QMK Toolbox in that window, check the download source before trusting it. Details of the affected files are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/",
-        "published_at": "2026-12-16T11:52:09.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T01:48:52.568Z"
-    },
-    {
-      "id": "0897c802bb10",
-      "category": "release",
-      "tldr": "CD Projekt Red showed a new Witcher 4 cinematic trailer at The Game Awards, with a tentative 2028 release.",
-      "why_it_matters": "Witcher 4 is still years away with a tentative 2028 date, so players can add it to their wishlist and wait for firmer details.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
-        "published_at": "2026-12-16T11:40:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T09:58:31.899Z"
-    },
-    {
-      "id": "424707bbdead",
-      "category": "industry",
-      "tldr": "Pragmata has sold more than 3 million copies, according to a report from PC Gamer.",
-      "why_it_matters": "Strong sales suggest publishers may back more original third-person shooters with a fresh hook. Worth adding to your wishlist if you enjoy the genre.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Pragmata",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
-        "published_at": "2026-12-16T11:38:46.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-        "steam_appid": 3357650,
-        "steam_url": "https://store.steampowered.com/app/3357650/"
-      },
-      "created_at": "2026-12-17T09:58:33.129Z"
-    },
-    {
-      "id": "e294091843b2",
-      "category": "industry",
-      "tldr": "Splitgate developer 1047 Games has avoided closure after securing funding from its original investors.",
-      "why_it_matters": "Splitgate fans may get more support for the shooter's future, but the input gives no details on plans, updates or timing, so what comes next is still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Splitgate",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
-        "published_at": "2026-12-16T11:30:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/677620/header.jpg?t=1663343172",
-        "steam_appid": 677620,
-        "steam_url": "https://store.steampowered.com/app/677620/"
-      },
-      "created_at": "2026-12-17T09:58:34.319Z"
-    },
-    {
-      "id": "19a9acc75e16",
-      "category": "release",
-      "tldr": "Until Dawn 2 appears set to run at 30fps on both PS5 and PS5 Pro, with no graphics mode options.",
-      "why_it_matters": "Players wanting smoother performance should not expect 60fps on PS5 Pro, though visual upgrades are still expected. The PS5 Pro benefit may be visual rather than frame rate.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Until Dawn 2",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
-        "published_at": "2026-12-16T11:23:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T09:58:38.269Z"
-    },
-    {
-      "id": "44bb4614da3c",
-      "category": "release",
-      "tldr": "Iron Saga VS launches on PlayStation 5 on December 18.",
-      "why_it_matters": "Mecha fighting fans on PS5 can now get the game from that date. Players who want a new mecha fighter should note the launch and decide whether to buy it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Iron Saga VS",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/iron-saga-vs-for-ps5-launches-december-18",
-        "published_at": "2026-12-16T07:31:38.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2463800/7774331213eaa683d223a3cb36297d0c23297973/header.jpg?t=1786335117",
-        "steam_appid": 2463800,
-        "steam_url": "https://store.steampowered.com/app/2463800/"
-      },
-      "created_at": "2026-12-16T08:39:16.813Z"
-    },
-    {
-      "id": "df68f971f4ad",
-      "category": "industry",
-      "tldr": "PRAGMATA has passed three million units sold, according to Capcom.",
-      "why_it_matters": "Strong sales suggest a sequel or further content could follow, though nothing is announced. Players who missed the sci-fi hacking action game may want to check it out.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "PRAGMATA",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
-        "published_at": "2026-12-16T02:30:56.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-        "steam_appid": 3357650,
-        "steam_url": "https://store.steampowered.com/app/3357650/"
-      },
-      "created_at": "2026-12-16T08:39:19.573Z"
     }
   ]
 }

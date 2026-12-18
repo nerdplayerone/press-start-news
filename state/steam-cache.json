@@ -3067,5 +3067,36 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/header.jpg?t=1797287864",
       "url": "https://store.steampowered.com/app/1586260/"
     }
+  },
+  "vampire party": {
+    "at": "2026-12-18T19:49:22.331Z",
+    "match": {
+      "appid": 5711280,
+      "name": "Vampire Party",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
+      "url": "https://store.steampowered.com/app/5711280/"
+    }
+  },
+  "falling frontier": {
+    "at": "2026-12-18T19:49:25.358Z",
+    "match": {
+      "appid": 1280190,
+      "name": "Falling Frontier",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280190/header.jpg?t=1797516147",
+      "url": "https://store.steampowered.com/app/1280190/"
+    }
+  },
+  "ace combat 8": {
+    "at": "2026-12-18T19:49:26.858Z",
+    "match": null
+  },
+  "moonblade the goddess of the abyss": {
+    "at": "2026-12-18T19:49:29.860Z",
+    "match": {
+      "appid": 5481960,
+      "name": "Moonblade: The Goddess of the Abyss",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481960/ca232314f501ccf60aa7094c02e5ee34900275f0/header.jpg?t=1797608687",
+      "url": "https://store.steampowered.com/app/5481960/"
+    }
   }
 }
