@@ -1,7 +1,83 @@
 {
-  "generated_at": "2026-12-18T05:30:46.056Z",
+  "generated_at": "2026-12-18T12:55:19.290Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d6269b5fb4aa",
+      "category": "release",
+      "tldr": "Star Wars: Galactic Racer is a racing game about pilots battling in intergalactic junk ships.",
+      "why_it_matters": "Racing fans who enjoy chaotic Star Wars action may want to keep an eye on it. Platforms, release timing and price are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Star Wars: Galactic Racer",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
+        "published_at": "2026-12-18T12:00:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg?t=1797531228",
+        "steam_appid": 4078430,
+        "steam_url": "https://store.steampowered.com/app/4078430/"
+      },
+      "created_at": "2026-12-18T12:54:27.506Z"
+    },
+    {
+      "id": "3da4a6106fbc",
+      "category": "hardware",
+      "tldr": "A leaked die shot suggests Intel's Nova Lake-S chip has a very large L3 cache in its compute tile.",
+      "why_it_matters": "Players weighing up a CPU upgrade may want to watch for official specs, since large cache has helped some games run faster. Benchmarks are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
+        "published_at": "2026-12-18T11:45:34.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T12:54:30.083Z"
+    },
+    {
+      "id": "cf1aafc56357",
+      "category": "release",
+      "tldr": "Denshattack has added Rhythm Showdown, a standalone rhythm mode built from its Guitar Hero-style campaign level.",
+      "why_it_matters": "Players who enjoyed that story stage can now replay it as its own mode. Worth a look if you want more of Denshattack's train-flipping action.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Denshattack",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
+        "published_at": "2026-12-18T11:31:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/6a3d69157a5e2af9e4617ac836126cb99947059e/header_alt_assets_1.jpg?t=1797528893",
+        "steam_appid": 2524850,
+        "steam_url": "https://store.steampowered.com/app/2524850/"
+      },
+      "created_at": "2026-12-18T12:54:33.950Z"
+    },
+    {
+      "id": "777978ef61e6",
+      "category": "hardware",
+      "tldr": "Sony's CEO says the PS6 does not need an aggressive push yet, as memory shortages raise costs.",
+      "why_it_matters": "Expect no rush on a PS6 launch or price announcement soon. Sony says it will weigh player feedback first, so the PS6 is not a near-term buy decision.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+        "published_at": "2026-12-18T09:55:17.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T12:54:38.909Z"
+    },
     {
       "id": "fb89138955b8",
       "category": "release",
@@ -73,6 +149,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-17T22:10:21.819Z"
+    },
+    {
+      "id": "2fa340177435",
+      "category": "release",
+      "tldr": "Ever After Again: A Stories Adventure is getting a Switch 2 version, launching January 28, 2027.",
+      "why_it_matters": "Switch 2 players who enjoy action RPGs can add this sequel to their wishlist for its January 2027 launch. Other platforms and further details are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Ever After Again: A Stories Adventure",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/ever-after-again-a-stories-adventure-adds-switch-2-version-launches-january-28-2027",
+        "published_at": "2026-12-17T17:50:52.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4185200/1e102b2a3efcd76ffc5a1a5a495e105a3c9127ab/header.jpg?t=1797429538",
+        "steam_appid": 4185200,
+        "steam_url": "https://store.steampowered.com/app/4185200/"
+      },
+      "created_at": "2026-12-18T12:54:53.348Z"
     },
     {
       "id": "6a91644df0f5",
@@ -405,6 +502,44 @@
       "created_at": "2026-12-17T22:10:53.742Z"
     },
     {
+      "id": "2326ba4dc7d5",
+      "category": "release",
+      "tldr": "Creative Assembly has shown the Aeldari faction in a first proper gameplay video for Total War: Warhammer 40,000.",
+      "why_it_matters": "The Aeldari play as sneaky, hit-and-run forces with portal ambushes and telekinetic artillery. Worth watching if you want to see how the faction plays before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Total War: Warhammer 40,000",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
+        "published_at": "2026-12-17T13:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199910/fcb5b083b8f42f5dde4480aefa0294420ddf6b19/header.jpg?t=1784712557",
+        "steam_appid": 4199910,
+        "steam_url": "https://store.steampowered.com/app/4199910/"
+      },
+      "created_at": "2026-12-18T12:54:58.327Z"
+    },
+    {
+      "id": "541b4f8fe85a",
+      "category": "industry",
+      "tldr": "Bungie veteran CJ Cowan has joined Methodical Games as narrative design director for an unrevealed Halo game.",
+      "why_it_matters": "Cowan worked on Halo 2, Halo 3, ODST and Reach, so a Halo project with his story input is one to watch. No release details yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Halo",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+        "published_at": "2026-12-17T13:16:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T12:55:00.879Z"
+    },
+    {
       "id": "df51b74c7c1c",
       "category": "hardware",
       "tldr": "PlayStation Blog takes an inside look at how PS5 hardware is tested for quality and reliability.",
@@ -437,6 +572,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-17T22:10:58.870Z"
+    },
+    {
+      "id": "95003b91f894",
+      "category": "release",
+      "tldr": "Hinterland has shown 20 minutes of gameplay for Blackfrost: The Long Dark 2, focused on building fires.",
+      "why_it_matters": "Survival fans can watch the new trailer now, with early access on Steam set for 2027. The 36 square kilometre Columbia Basin is the first area shown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Blackfrost: The Long Dark 2",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
+        "published_at": "2026-12-17T12:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/header.jpg?t=1797287864",
+        "steam_appid": 1586260,
+        "steam_url": "https://store.steampowered.com/app/1586260/"
+      },
+      "created_at": "2026-12-18T12:55:07.472Z"
     },
     {
       "id": "2da963ed195c",
@@ -1021,166 +1177,6 @@
         "steam_url": "https://store.steampowered.com/app/3357650/"
       },
       "created_at": "2026-12-16T08:39:19.573Z"
-    },
-    {
-      "id": "901474b15c05",
-      "category": "release",
-      "tldr": "SKINFACE, a horror-thriller stealth game about a faceless hitman, has a release date set for next month.",
-      "why_it_matters": "Stealth fans wanting something unusual can note it for their wishlist. The story gives no platforms or price, so check the store page once those are announced.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "SKINFACE",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month",
-        "published_at": "2026-12-15T22:53:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475520/ffbf41ddae77944065d9b9f4c874951bdfebc5cb/header.jpg?t=1797264139",
-        "steam_appid": 4475520,
-        "steam_url": "https://store.steampowered.com/app/4475520/"
-      },
-      "created_at": "2026-12-16T08:39:27.322Z"
-    },
-    {
-      "id": "6bb7864ccda0",
-      "category": "industry",
-      "tldr": "1047 Games founders discuss what went wrong with Splitgate 2 and say matchmaking is returning to Splitgate.",
-      "why_it_matters": "Matchmaking returning to Splitgate and Arena Reloaded is practical news for shooter fans. Timing and details are still unknown, and new projects across several genres are only being prototyped.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Splitgate 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
-        "published_at": "2026-12-15T22:25:04.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-16T08:39:29.372Z"
-    },
-    {
-      "id": "8e93883ec826",
-      "category": "release",
-      "tldr": "Half Grip is a roguelike racer shooter hybrid where you control driving, shooting and gears with one hand.",
-      "why_it_matters": "A fresh take on racing for shooter fans who want something different. Worth adding to your wishlist if you enjoy roguelikes and combat driving. Release details are not covered here.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Half Grip",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/half-grip-is-a-roguelike-racer-shooter-hybrid-that-only-lets-you-use-one-hand-to-drive-shoot-and-flip-off-your-competitors",
-        "published_at": "2026-12-15T21:47:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163270/685a8d0b597f94086c47ae232ddac87e6d12d2fc/header.jpg?t=1797345633",
-        "steam_appid": 4163270,
-        "steam_url": "https://store.steampowered.com/app/4163270/"
-      },
-      "created_at": "2026-12-16T08:39:30.421Z"
-    },
-    {
-      "id": "7d94eea86cfe",
-      "category": "release",
-      "tldr": "Aliens: Fireteam Elite 2 is coming to Switch 2 on March 9, 2027, with physical editions.",
-      "why_it_matters": "Switch 2 owners who like co-op third-person shooters now have a dated release to plan for. The summary is cut short, so pricing and physical edition details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Aliens: Fireteam Elite 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
-        "published_at": "2026-12-15T18:13:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448650/9b3d808b5a39c572dc13ced8024e8085bd306805/header.jpg?t=1789664423",
-        "steam_appid": 3448650,
-        "steam_url": "https://store.steampowered.com/app/3448650/"
-      },
-      "created_at": "2026-12-16T08:39:37.766Z"
-    },
-    {
-      "id": "cd24a697fc25",
-      "category": "industry",
-      "tldr": "Subnautica 2's creative director says he kept a backup story plan in case early access went badly.",
-      "why_it_matters": "Shows the developers planned for a shortened story if needed, so the finished game may differ from early plans. Worth watching the early access progress before buying in.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Subnautica 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-        "published_at": "2026-12-15T17:50:41.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1962700/header.jpg?t=1785967256",
-        "steam_appid": 1962700,
-        "steam_url": "https://store.steampowered.com/app/1962700/"
-      },
-      "created_at": "2026-12-16T08:39:39.045Z"
-    },
-    {
-      "id": "0862f5544cd1",
-      "category": "release",
-      "tldr": "Vampire Survivors will receive a Final Update expansion in February 2027, crossing over with Terraria.",
-      "why_it_matters": "A Terraria collab DLC is the main news, so fans of either game may want to keep an eye out. Details beyond the crossover and date are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Vampire Survivors",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
-        "published_at": "2026-12-15T17:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
-        "steam_appid": 1794680,
-        "steam_url": "https://store.steampowered.com/app/1794680/"
-      },
-      "created_at": "2026-12-16T08:39:44.847Z"
-    },
-    {
-      "id": "411d78a2d704",
-      "category": "hardware",
-      "tldr": "Report: several generations of AMD Radeon GPUs have a vBIOS vulnerability, but only some cards will receive a fix.",
-      "why_it_matters": "Owners of older Radeon cards may get no fix, so check whether your model is covered. RX 7000-series cards can receive a firmware update.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
-        "published_at": "2026-12-15T16:45:47.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-16T08:39:55.119Z"
-    },
-    {
-      "id": "89a795abb75e",
-      "category": "release",
-      "tldr": "Co-op platformer Whisk has a release date of February 18, 2027, across several consoles and PC.",
-      "why_it_matters": "A co-op platformer is an easy pick for playing with a friend, so it is worth adding to your wishlist. Other details, such as price and content, are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Whisk",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/co-op-platformer-whisk-launches-february-18-2027-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
-        "published_at": "2026-12-15T15:04:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3602270/edd832ae5f2af222310445064f80e8dfae3694c6/header.jpg?t=1797345643",
-        "steam_appid": 3602270,
-        "steam_url": "https://store.steampowered.com/app/3602270/"
-      },
-      "created_at": "2026-12-15T15:27:45.359Z"
     }
   ]
 }

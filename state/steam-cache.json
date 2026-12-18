@@ -286,11 +286,11 @@
     }
   },
   "star wars galactic racer": {
-    "at": "2026-11-16T22:02:43.738Z",
+    "at": "2026-12-18T12:55:10.305Z",
     "match": {
       "appid": 4078430,
       "name": "STAR WARS: Galactic Racer™",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1791388584",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg?t=1797531228",
       "url": "https://store.steampowered.com/app/4078430/"
     }
   },
@@ -3039,6 +3039,33 @@
       "name": "Curse Warrior",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880110/57f581328ced3123f4af0a7088aca2b3fbb70d95/header.jpg?t=1797559677",
       "url": "https://store.steampowered.com/app/4880110/"
+    }
+  },
+  "denshattack": {
+    "at": "2026-12-18T12:55:13.310Z",
+    "match": {
+      "appid": 2524850,
+      "name": "Denshattack!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/6a3d69157a5e2af9e4617ac836126cb99947059e/header_alt_assets_1.jpg?t=1797528893",
+      "url": "https://store.steampowered.com/app/2524850/"
+    }
+  },
+  "ever after again a stories adventure": {
+    "at": "2026-12-18T12:55:16.315Z",
+    "match": {
+      "appid": 4185200,
+      "name": "Ever After Again: A Stories Adventure",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4185200/1e102b2a3efcd76ffc5a1a5a495e105a3c9127ab/header.jpg?t=1797429538",
+      "url": "https://store.steampowered.com/app/4185200/"
+    }
+  },
+  "blackfrost the long dark 2": {
+    "at": "2026-12-18T12:55:19.283Z",
+    "match": {
+      "appid": 1586260,
+      "name": "BLACKFROST: The Long Dark 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/header.jpg?t=1797287864",
+      "url": "https://store.steampowered.com/app/1586260/"
     }
   }
 }
