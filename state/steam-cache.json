@@ -3014,5 +3014,31 @@
   "long dark 2": {
     "at": "2026-12-17T22:11:11.235Z",
     "match": null
+  },
+  "touhou niku danmaku": {
+    "at": "2026-12-18T05:30:38.593Z",
+    "match": null
+  },
+  "bounty sisters 2": {
+    "at": "2026-12-18T05:30:39.996Z",
+    "match": null
+  },
+  "ace combat 8 wings of theve": {
+    "at": "2026-12-18T05:30:43.024Z",
+    "match": {
+      "appid": 2288340,
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
+      "url": "https://store.steampowered.com/app/2288340/"
+    }
+  },
+  "curse warrior": {
+    "at": "2026-12-18T05:30:46.048Z",
+    "match": {
+      "appid": 4880110,
+      "name": "Curse Warrior",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880110/57f581328ced3123f4af0a7088aca2b3fbb70d95/header.jpg?t=1797559677",
+      "url": "https://store.steampowered.com/app/4880110/"
+    }
   }
 }

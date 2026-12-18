@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-17T22:11:11.240Z",
+  "generated_at": "2026-12-18T05:30:46.056Z",
   "version": 1,
   "cards": [
+    {
+      "id": "fb89138955b8",
+      "category": "release",
+      "tldr": "Touhou Niku Danmaku, a fighting game with muscled-up Touhou Project characters, has been announced for PC.",
+      "why_it_matters": "A PC fighting game for fans of bullet-hell and quirky Touhou spin-offs. Worth wishlisting if you want something offbeat, though the summary gives no release date or price yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Touhou Niku Danmaku",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
+        "published_at": "2026-12-18T01:43:45.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T05:29:56.562Z"
+    },
+    {
+      "id": "bf11306b2a6e",
+      "category": "release",
+      "tldr": "PiXEL has announced Bounty Sisters 2, a sequel to a vertically scrolling shoot 'em up.",
+      "why_it_matters": "A new vertical shooter is coming from PiXEL, so shmup fans can watch for release details. The summary gives no platforms, price or date yet, so timing is still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Bounty Sisters 2",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bounty-sisters-2-announced",
+        "published_at": "2026-12-18T01:16:16.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T05:29:57.978Z"
+    },
+    {
+      "id": "49ba8dd978a9",
+      "category": "release",
+      "tldr": "A playable demo for Ace Combat 8: Wings of Theve is now available on PlayStation 5.",
+      "why_it_matters": "PlayStation 5 owners can try the flight combat before buying. Other platforms and full release details are not covered in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Ace Combat 8: Wings of Theve",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
+        "published_at": "2026-12-18T00:45:15.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
+        "steam_appid": 2288340,
+        "steam_url": "https://store.steampowered.com/app/2288340/"
+      },
+      "created_at": "2026-12-18T05:29:59.296Z"
+    },
     {
       "id": "fcc1744d1a84",
       "category": "hardware",
@@ -350,6 +405,23 @@
       "created_at": "2026-12-17T22:10:53.742Z"
     },
     {
+      "id": "df51b74c7c1c",
+      "category": "hardware",
+      "tldr": "PlayStation Blog takes an inside look at how PS5 hardware is tested for quality and reliability.",
+      "why_it_matters": "Players gain a sense of how much testing goes into console hardware, though the article summary gives no specific new features or changes to act on.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
+        "published_at": "2026-12-17T13:00:05.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T05:30:12.823Z"
+    },
+    {
       "id": "5e917d8f5822",
       "category": "release",
       "tldr": "Hinterland has released first gameplay footage of The Long Dark 2, showing a complicated fire-building process.",
@@ -365,6 +437,61 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-17T22:10:58.870Z"
+    },
+    {
+      "id": "2da963ed195c",
+      "category": "industry",
+      "tldr": "A veteran from the original Halo team has joined Activision's new Halo studio.",
+      "why_it_matters": "The Halo franchise is being revived under a new studio, but no game or release details are given yet, so there is nothing to act on beyond watching for news.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+        "published_at": "2026-12-17T11:50:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T05:30:15.556Z"
+    },
+    {
+      "id": "a4ee2ff9fe30",
+      "category": "hardware",
+      "tldr": "Gigabyte is teasing a new ultra-thin gaming laptop based on Intel's Nova Lake chips.",
+      "why_it_matters": "No release date or price has been announced yet, so there is nothing to buy or wishlist for now. Keep an eye out for full specs before deciding.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
+        "published_at": "2026-12-17T11:34:29.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-18T05:30:17.169Z"
+    },
+    {
+      "id": "8676647703a1",
+      "category": "release",
+      "tldr": "Curse Warrior is coming to PC via Steam on February 4, 2027, alongside an Echoes in Abyss update.",
+      "why_it_matters": "A PC release date is now set, so PC players can add it to their wishlist. The summary does not give further details on the game's content.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Curse Warrior",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/curse-warrior-coming-to-pc-on-february-4-2027-alongside-echoes-in-abyss-update",
+        "published_at": "2026-12-17T11:02:57.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880110/57f581328ced3123f4af0a7088aca2b3fbb70d95/header.jpg?t=1797559677",
+        "steam_appid": 4880110,
+        "steam_url": "https://store.steampowered.com/app/4880110/"
+      },
+      "created_at": "2026-12-18T05:30:22.400Z"
     },
     {
       "id": "3a9a5773fc52",
@@ -1054,137 +1181,6 @@
         "steam_url": "https://store.steampowered.com/app/3602270/"
       },
       "created_at": "2026-12-15T15:27:45.359Z"
-    },
-    {
-      "id": "4cf5539ed3b3",
-      "category": "release",
-      "tldr": "Robot party brawler Crushed Nuts has been announced and is now available on several platforms.",
-      "why_it_matters": "Players who enjoy couch-style party brawlers can try it now, though the input gives no details on gameplay, price or modes.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Crushed Nuts",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/robot-party-brawler-crushed-nuts-announced-for-ps5-xbox-series-xbox-one-switch-and-pc-now-available",
-        "published_at": "2026-12-15T14:49:11.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3431310/dfdb4da568b07a7ebad7554ac4b937deee69fcfd/header.jpg?t=1797333126",
-        "steam_appid": 3431310,
-        "steam_url": "https://store.steampowered.com/app/3431310/"
-      },
-      "created_at": "2026-12-15T15:27:51.068Z"
-    },
-    {
-      "id": "0358b77df3df",
-      "category": "release",
-      "tldr": "007 First Light is free to stream on Amazon Luna for all Prime subscribers.",
-      "why_it_matters": "Prime members can play it at no extra cost, so it's worth trying if you have Luna access. The article doesn't say how long it stays available.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "007 First Light",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/",
-        "published_at": "2026-12-15T14:47:58.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
-        "steam_appid": 3768760,
-        "steam_url": "https://store.steampowered.com/app/3768760/"
-      },
-      "created_at": "2026-12-15T15:27:52.053Z"
-    },
-    {
-      "id": "45c77c909071",
-      "category": "release",
-      "tldr": "Crawlers is a mech game where you build a munitions factory on your walker while fending off space bug hordes.",
-      "why_it_matters": "Fans of factory automation and bullet-heavy action should add it to their wishlist. No release date or platforms are confirmed yet.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Crawlers",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/build-a-weapons-factory-on-a-mechs-back-to-fend-off-hordes-of-space-bugs-in-crawlers-a-game-of-frenzied-optimisation",
-        "published_at": "2026-12-15T14:45:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-15T15:27:53.008Z"
-    },
-    {
-      "id": "127a3e9476dd",
-      "category": "release",
-      "tldr": "Clear River Games has released a new trailer for its 2027 re-release of the action RPG Terranigma.",
-      "why_it_matters": "A 2027 re-release of this action RPG is now confirmed, so players interested in it can add it to their wishlist. Platforms and pricing are still unknown from this story.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Terranigma",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/terranigma-new-arrangements-trailer",
-        "published_at": "2026-12-15T14:36:44.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193690/63da8fd5fade5c90ce08726099bff431ce4ec351/header.jpg?t=1796812600",
-        "steam_appid": 4193690,
-        "steam_url": "https://store.steampowered.com/app/4193690/"
-      },
-      "created_at": "2026-12-15T15:27:54.385Z"
-    },
-    {
-      "id": "341424ecb127",
-      "category": "release",
-      "tldr": "Ciri will headline The Witcher 4, replacing Geralt as the lead for a new trilogy.",
-      "why_it_matters": "Players wanting Geralt should know he is not fully gone; the developers say his story has ended in a way, but details of his role remain unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
-        "published_at": "2026-12-15T14:16:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-15T15:28:04.900Z"
-    },
-    {
-      "id": "c9efc730a559",
-      "category": "release",
-      "tldr": "Nintendo will host a Metroid Ravenous Direct presentation on 7 January 2027.",
-      "why_it_matters": "A dedicated Metroid showcase signals new information is coming. Shooter and action fans should watch for release details, though the full contents are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Metroid Ravenous",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
-        "published_at": "2026-12-15T14:03:01.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-15T15:28:12.900Z"
-    },
-    {
-      "id": "981d552ca50e",
-      "category": "release",
-      "tldr": "A 15-minute Nintendo Direct focused on Metroid Ravenous is set for early next month.",
-      "why_it_matters": "Metroid fans should watch for the Direct, which may bring new details on Ravenous. Exact date and platforms are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Metroid Ravenous",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month/",
-        "published_at": "2026-12-15T13:53:49.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-15T15:28:15.476Z"
     }
   ]
 }
