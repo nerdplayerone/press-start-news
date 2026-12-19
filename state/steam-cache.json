@@ -36,11 +36,11 @@
     }
   },
   "hollow knight silksong": {
-    "at": "2026-11-14T21:23:30.729Z",
+    "at": "2026-12-19T00:36:29.201Z",
     "match": {
       "appid": 1030300,
       "name": "Hollow Knight: Silksong",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
       "url": "https://store.steampowered.com/app/1030300/"
     }
   },
@@ -3098,5 +3098,27 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481960/ca232314f501ccf60aa7094c02e5ee34900275f0/header.jpg?t=1797608687",
       "url": "https://store.steampowered.com/app/5481960/"
     }
+  },
+  "dumpster gang": {
+    "at": "2026-12-19T00:36:21.705Z",
+    "match": {
+      "appid": 2870790,
+      "name": "Dumpster Gang",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
+      "url": "https://store.steampowered.com/app/2870790/"
+    }
+  },
+  "outbreak vengeance": {
+    "at": "2026-12-19T00:36:24.685Z",
+    "match": {
+      "appid": 5258660,
+      "name": "Outbreak Vengeance",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258660/b3f1e3d4b4be41bfc3df2c06cca6ffb26007e0b2/header.jpg?t=1797614856",
+      "url": "https://store.steampowered.com/app/5258660/"
+    }
+  },
+  "007 first light 2": {
+    "at": "2026-12-19T00:36:26.259Z",
+    "match": null
   }
 }

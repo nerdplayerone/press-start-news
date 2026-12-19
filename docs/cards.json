@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-18T19:49:29.867Z",
+  "generated_at": "2026-12-19T00:36:29.207Z",
   "version": 1,
   "cards": [
+    {
+      "id": "dc131645604d",
+      "category": "release",
+      "tldr": "Dumpster Gang, the viral raccoon game, is coming to PC, according to an Xbox Wire interview with its creators.",
+      "why_it_matters": "Players who missed the viral hit can now look into it on PC. The summary gives no release date or price, so check the store page before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Dumpster Gang",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+        "published_at": "2026-12-18T23:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
+        "steam_appid": 2870790,
+        "steam_url": "https://store.steampowered.com/app/2870790/"
+      },
+      "created_at": "2026-12-19T00:35:49.713Z"
+    },
+    {
+      "id": "a398a64b46cf",
+      "category": "release",
+      "tldr": "Outbreak Vengeance, an arcade slay-em-up, is now available on Xbox Series X|S and Xbox Play Anywhere.",
+      "why_it_matters": "A fast arcade shooter with horde combat is available now on Xbox, so fans of action shooters can start playing immediately. Gameplay details are limited in this announcement.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Outbreak Vengeance",
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+        "published_at": "2026-12-18T20:30:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258660/b3f1e3d4b4be41bfc3df2c06cca6ffb26007e0b2/header.jpg?t=1797614856",
+        "steam_appid": 5258660,
+        "steam_url": "https://store.steampowered.com/app/5258660/"
+      },
+      "created_at": "2026-12-19T00:35:53.538Z"
+    },
+    {
+      "id": "635f7081d308",
+      "category": "release",
+      "tldr": "Ace Combat 8: Wings of Theve has a free demo now available on Steam.",
+      "why_it_matters": "Players can try the flight combat before buying the full game. Worth a look if you like arcade air combat and want to test it first.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Ace Combat 8: Wings of Theve",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+        "published_at": "2026-12-18T20:04:21.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
+        "steam_appid": 2288340,
+        "steam_url": "https://store.steampowered.com/app/2288340/"
+      },
+      "created_at": "2026-12-19T00:35:55.326Z"
+    },
     {
       "id": "b600dea6435c",
       "category": "release",
@@ -153,6 +216,57 @@
         "steam_url": "https://store.steampowered.com/app/5481960/"
       },
       "created_at": "2026-12-18T19:49:07.819Z"
+    },
+    {
+      "id": "5abb5f154ce0",
+      "category": "release",
+      "tldr": "IO Interactive and Amazon MGM confirm a sequel to 007 First Light is in development.",
+      "why_it_matters": "Fans of the first game can start watching for a follow-up from the same studio. No platforms, release window or story details have been announced yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "007 First Light 2",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+        "published_at": "2026-12-18T14:20:15.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
+        },
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+        },
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-19T00:36:07.150Z"
+    },
+    {
+      "id": "33d54d62b180",
+      "category": "release",
+      "tldr": "Hollow Knight: Silksong's free Sea of Sorrow expansion, a nautical-themed zone with pirates, released last week.",
+      "why_it_matters": "A free, large action-platformer expansion for Silksong, so players who already own the game can dive back in without extra cost.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Hollow Knight: Silksong",
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+        "published_at": "2026-12-18T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+        "steam_appid": 1030300,
+        "steam_url": "https://store.steampowered.com/app/1030300/"
+      },
+      "created_at": "2026-12-19T00:36:09.995Z"
     },
     {
       "id": "d6269b5fb4aa",
@@ -1075,108 +1189,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-16T19:29:53.687Z"
-    },
-    {
-      "id": "cc01371fd5c9",
-      "category": "release",
-      "tldr": "The Witcher 4 director defends its magic schools despite author Andrzej Sapkowski calling them unworthy of development.",
-      "why_it_matters": "Players who follow The Witcher should expect the schools to stay in the game, though the input gives no details on how they will work.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-        "published_at": "2026-12-16T16:05:42.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-16T19:29:54.774Z"
-    },
-    {
-      "id": "13459750c6a5",
-      "category": "release",
-      "tldr": "Squadron 42, the single-player campaign set in the Star Citizen universe, now has a launch date of June 30, 2027.",
-      "why_it_matters": "A dated release gives players something concrete to plan around, though PC Gamer notes the date may slip, so treat it as provisional until it holds.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Squadron 42",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027",
-        "published_at": "2026-12-16T16:04:56.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/bb659b93138f2881c155b84c8896463acc041e9f/header.jpg?t=1797439929",
-        "steam_appid": 4045720,
-        "steam_url": "https://store.steampowered.com/app/4045720/"
-      },
-      "created_at": "2026-12-16T19:29:59.999Z"
-    },
-    {
-      "id": "0afd168e50a6",
-      "category": "release",
-      "tldr": "Demi and the Fractured Dream, a Zelda-style adventure, has a February release date and a demo available.",
-      "why_it_matters": "Players wanting a 3D Zelda-like adventure in a new setting can try the demo now and plan a purchase for February.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Demi and the Fractured Dream",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-        "published_at": "2026-12-16T16:04:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1725710/e2d7133adcb26a70c9648cf7a83c67a0bfc2f4d1/header.jpg?t=1796842920",
-        "steam_appid": 1725710,
-        "steam_url": "https://store.steampowered.com/app/1725710/"
-      },
-      "created_at": "2026-12-16T19:30:01.658Z"
-    },
-    {
-      "id": "f716fb640c53",
-      "category": "release",
-      "tldr": "ReVamp, a roguelite tower defence game, is coming to PlayStation 5, Switch 2 and Switch.",
-      "why_it_matters": "Players on those three platforms can now plan to try it. Release timing and pricing are still unknown from this summary, so check back before buying.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "ReVamp",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/revamp-adds-ps5-switch-2-and-switch-versions",
-        "published_at": "2026-12-16T15:32:08.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3295000/3d46949c47d132561d825f992738f357826e6e3c/header.jpg?t=1797323453",
-        "steam_appid": 3295000,
-        "steam_url": "https://store.steampowered.com/app/3295000/"
-      },
-      "created_at": "2026-12-17T01:48:28.030Z"
-    },
-    {
-      "id": "5d8b0c53792d",
-      "category": "release",
-      "tldr": "DokeV, an open-world action adventure, is set to launch in 2028 on PS5, Xbox Series and PC.",
-      "why_it_matters": "A gameplay trailer is out, so players who like open-world action can start tracking it now. Full details beyond the trailer and launch window are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "DokeV",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
-        "published_at": "2026-12-16T14:00:42.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T01:48:37.391Z"
     }
   ]
 }
