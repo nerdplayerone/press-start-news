@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:36:29.207Z",
+  "generated_at": "2026-12-19T09:20:22.984Z",
   "version": 1,
   "cards": [
     {
@@ -248,6 +248,32 @@
       "created_at": "2026-12-19T00:36:07.150Z"
     },
     {
+      "id": "e3ea85cec06b",
+      "category": "release",
+      "tldr": "IO Interactive is developing a sequel to 007 First Light, promising more globe-trotting action, gadgets and a creative approach.",
+      "why_it_matters": "A sequel to the Bond action game is confirmed in development, but no release window, platforms or price have been announced, so there is nothing to wishlist yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "007 First Light",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+        "published_at": "2026-12-18T14:15:26.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson"
+        }
+      ],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
+        "steam_appid": 3768760,
+        "steam_url": "https://store.steampowered.com/app/3768760/"
+      },
+      "created_at": "2026-12-19T09:19:54.034Z"
+    },
+    {
       "id": "33d54d62b180",
       "category": "release",
       "tldr": "Hollow Knight: Silksong's free Sea of Sorrow expansion, a nautical-themed zone with pirates, released last week.",
@@ -267,6 +293,27 @@
         "steam_url": "https://store.steampowered.com/app/1030300/"
       },
       "created_at": "2026-12-19T00:36:09.995Z"
+    },
+    {
+      "id": "28f2c2b1e822",
+      "category": "release",
+      "tldr": "Alundra, a PS1 RPG, is heading to Steam via a remaster not made by its original developer.",
+      "why_it_matters": "The PC version comes from people unconnected to Matrix Corporation or Sony, with visual glitches and AI accusations. Players should wait for reviews or an official release before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Alundra",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
+        "published_at": "2026-12-18T13:28:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/0dcf57702da61e2f31286b7b19c9c612b59a1754/header.jpg?t=1797666783",
+        "steam_appid": 5678890,
+        "steam_url": "https://store.steampowered.com/app/5678890/"
+      },
+      "created_at": "2026-12-19T09:19:59.084Z"
     },
     {
       "id": "d6269b5fb4aa",
@@ -343,6 +390,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T12:54:38.909Z"
+    },
+    {
+      "id": "97d9fe651479",
+      "category": "release",
+      "tldr": "Marvelous and Vanillaware have released a new gameplay video for Muramasa: Revenant Blades, a side-scrolling action RPG.",
+      "why_it_matters": "Fans of side-scrolling action games can watch the video to judge how combat and presentation feel. Details beyond this video are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Muramasa: Revenant Blades",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay",
+        "published_at": "2026-12-18T09:00:23.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253770/5707e55c90a88cfa12e2931fd9a5b0ec7af8529d/header.jpg?t=1797456181",
+        "steam_appid": 4253770,
+        "steam_url": "https://store.steampowered.com/app/4253770/"
+      },
+      "created_at": "2026-12-19T09:20:04.671Z"
     },
     {
       "id": "fb89138955b8",
@@ -823,6 +891,27 @@
       "created_at": "2026-12-18T05:30:12.823Z"
     },
     {
+      "id": "776335c4c63b",
+      "category": "release",
+      "tldr": "Marathon will get a trimmed-back free starter edition in March 2027, aimed at bringing in more players.",
+      "why_it_matters": "If you have friends who might try Marathon, the free version lowers the entry cost, so it is worth noting. Details on what the starter edition includes are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
+        "published_at": "2026-12-17T12:49:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-19T09:20:09.912Z"
+    },
+    {
       "id": "5e917d8f5822",
       "category": "release",
       "tldr": "Hinterland has released first gameplay footage of The Long Dark 2, showing a complicated fire-building process.",
@@ -859,6 +948,27 @@
         "steam_url": "https://store.steampowered.com/app/1586260/"
       },
       "created_at": "2026-12-18T12:55:07.472Z"
+    },
+    {
+      "id": "abbdc6294dee",
+      "category": "release",
+      "tldr": "Denshattack, a train-based action game, is praised by Rock Paper Shotgun as a standout play experience of 2026.",
+      "why_it_matters": "A player who enjoys action and stylish movement may want to look into it. The article gives no release details, platforms or price, so those remain unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Denshattack",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
+        "published_at": "2026-12-17T12:00:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/6a3d69157a5e2af9e4617ac836126cb99947059e/header_alt_assets_1.jpg?t=1797528893",
+        "steam_appid": 2524850,
+        "steam_url": "https://store.steampowered.com/app/2524850/"
+      },
+      "created_at": "2026-12-19T09:20:10.941Z"
     },
     {
       "id": "2da963ed195c",
@@ -914,6 +1024,27 @@
         "steam_url": "https://store.steampowered.com/app/4880110/"
       },
       "created_at": "2026-12-18T05:30:22.400Z"
+    },
+    {
+      "id": "99c6ff4894be",
+      "category": "release",
+      "tldr": "Standard Procedures, a new indie FPS, mixes tactical shooting with physics-based slapstick and wacky combat.",
+      "why_it_matters": "A shooter that blends Rainbow Six style grit with chaotic physics is worth adding to your wishlist. Release details are not in this report, so watch for a date.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Standard Procedures",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
+        "published_at": "2026-12-17T11:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+        "steam_appid": 3585490,
+        "steam_url": "https://store.steampowered.com/app/3585490/"
+      },
+      "created_at": "2026-12-19T09:20:13.908Z"
     },
     {
       "id": "3a9a5773fc52",
@@ -1066,129 +1197,6 @@
         "steam_url": "https://store.steampowered.com/app/3065800/"
       },
       "created_at": "2026-12-17T01:48:25.216Z"
-    },
-    {
-      "id": "3acaf92d95ff",
-      "category": "release",
-      "tldr": "Bungie has announced a free Starter Edition of Marathon, launching next year as an easy entry point for newcomers.",
-      "why_it_matters": "Shooter fans can try Marathon without paying upfront, but the exact launch date and what the free version includes are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
-        "published_at": "2026-12-16T18:35:18.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-16T19:29:29.510Z"
-    },
-    {
-      "id": "64eee19fd4bc",
-      "category": "industry",
-      "tldr": "PC Gamer interviews Big Walk's Jake Strasser about making the magazine's 2026 Game of the Year.",
-      "why_it_matters": "An interview about the game's development, including the origin of the nubbins and House House's future plans. Nothing yet confirms a release or price for players to act on.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Big Walk",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
-        "published_at": "2026-12-16T18:28:38.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
-        "steam_appid": 1478500,
-        "steam_url": "https://store.steampowered.com/app/1478500/"
-      },
-      "created_at": "2026-12-16T19:29:34.175Z"
-    },
-    {
-      "id": "1425216ccfe9",
-      "category": "release",
-      "tldr": "Marathon's Symbiosis update is praised by PC Gamer as a strong step for Bungie's new shooter.",
-      "why_it_matters": "Marathon had a rocky first year but this update has improved it, so shooter fans may want to revisit it. Details of the changes are not included here.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/",
-        "published_at": "2026-12-16T18:01:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-16T19:29:36.059Z"
-    },
-    {
-      "id": "e214825fc66a",
-      "category": "hardware",
-      "tldr": "Over 50 million smartphones are forecast to use refurbished memory in 2027, according to a report.",
-      "why_it_matters": "Refurbished memory reaching phones could ease the chip supply squeeze for PC parts, but the input gives no detail on whether PC gamers will see lower prices or better availability.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/",
-        "published_at": "2026-12-16T17:26:19.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-16T19:29:46.023Z"
-    },
-    {
-      "id": "cfaa36bfd52d",
-      "category": "release",
-      "tldr": "Squadron 42, the single-player Star Citizen spin-off, has finally received a release date after more than a decade.",
-      "why_it_matters": "A date is now set, but the article suggests the game is showing its age, so players may want to temper expectations before buying.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Squadron 42",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-        "published_at": "2026-12-16T16:56:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4045720/bb659b93138f2881c155b84c8896463acc041e9f/header.jpg?t=1797439929",
-        "steam_appid": 4045720,
-        "steam_url": "https://store.steampowered.com/app/4045720/"
-      },
-      "created_at": "2026-12-16T19:29:51.838Z"
-    },
-    {
-      "id": "3fc69bd7276d",
-      "category": "hardware",
-      "tldr": "Rumour: Nvidia may bring back its Shield Android TV box, based on recently discovered codenames.",
-      "why_it_matters": "Still unknown whether a new Shield is real or when it might launch. Players wanting a capable streaming box may wish to watch for confirmation before buying.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
-        "published_at": "2026-12-16T16:11:55.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-16T19:29:53.687Z"
     }
   ]
 }
