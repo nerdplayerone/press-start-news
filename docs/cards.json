@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-19T17:10:03.472Z",
+  "generated_at": "2026-12-19T21:25:53.699Z",
   "version": 1,
   "cards": [
+    {
+      "id": "54b5c10cc3f7",
+      "category": "release",
+      "tldr": "Guild Wars 3 has revealed its final playable race, a glowing elf people with a sorrowful history.",
+      "why_it_matters": "The elves' history ends well before Guild Wars 1 and 2, so it is a lore detail rather than a playable change. Release timing and platforms are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Guild Wars 3",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+        "published_at": "2026-12-19T20:09:16.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4743930/99b550da44eff3a9ba1fb82d17d1fac4ebbcd8ea/header.jpg?t=1796258064",
+        "steam_appid": 4743930,
+        "steam_url": "https://store.steampowered.com/app/4743930/"
+      },
+      "created_at": "2026-12-19T21:25:28.327Z"
+    },
+    {
+      "id": "fc2d8778fc50",
+      "category": "release",
+      "tldr": "CD Projekt says sidequests remain central to The Witcher 4, which players have long enjoyed in its games.",
+      "why_it_matters": "Players wanting a deep, open-world RPG can expect side content to stay a major draw. Details on specific quests are still unknown, so wait for more information before deciding.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+        "published_at": "2026-12-19T18:43:29.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-19T21:25:32.510Z"
+    },
+    {
+      "id": "85038490b6cf",
+      "category": "release",
+      "tldr": "Raft's first expansion, The Deep, has been shown off with a sunken-city theme.",
+      "why_it_matters": "Raft fans who enjoy underwater exploration may want to watch for a release date, as the expansion's details are still largely unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Raft",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+        "published_at": "2026-12-19T17:55:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
+        "steam_appid": 648800,
+        "steam_url": "https://store.steampowered.com/app/648800/"
+      },
+      "created_at": "2026-12-19T21:25:36.333Z"
+    },
     {
       "id": "0a4e4fa15f86",
       "category": "release",
@@ -1125,65 +1184,6 @@
         "steam_url": "https://store.steampowered.com/app/3585490/"
       },
       "created_at": "2026-12-19T09:20:13.908Z"
-    },
-    {
-      "id": "3a9a5773fc52",
-      "category": "release",
-      "tldr": "Vampire Survivors is announcing a final expansion called Final Update, but further content is still planned.",
-      "why_it_matters": "Players wanting more of the roguelite auto-shooter should expect new material through 2027, with the Final Update expansion as a major milestone. Exact contents are not yet detailed.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Vampire Survivors",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
-        "published_at": "2026-12-17T09:48:30.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
-        "steam_appid": 1794680,
-        "steam_url": "https://store.steampowered.com/app/1794680/"
-      },
-      "created_at": "2026-12-17T09:57:53.107Z"
-    },
-    {
-      "id": "84be3bfca4d3",
-      "category": "industry",
-      "tldr": "Pierre Hintze is leaving Halo Studios, with Damon Conn and Angela Hession named as co-heads.",
-      "why_it_matters": "A leadership change at the studio behind Halo, which may affect future shooter direction. Players should watch for any announced changes to upcoming projects; no game plans are mentioned yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-        "published_at": "2026-12-17T09:41:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T09:57:54.582Z"
-    },
-    {
-      "id": "8f544b60d5d7",
-      "category": "release",
-      "tldr": "Gungrave G.O.R.E: Blood Heat, a fully rebuilt version of Gungrave G.O.R.E, is set to launch on March 25, 2027.",
-      "why_it_matters": "A rebuilt take on a stylish action shooter with a set launch date is worth adding to your wishlist. Platforms beyond PlayStation are not confirmed in the available details.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Gungrave G.O.R.E: Blood Heat",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
-        "published_at": "2026-12-17T07:11:14.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4039300/717c933e636daac44c3994d5b99ff327637ba7d0/header.jpg?t=1795077417",
-        "steam_appid": 4039300,
-        "steam_url": "https://store.steampowered.com/app/4039300/"
-      },
-      "created_at": "2026-12-17T09:57:55.887Z"
     }
   ]
 }
