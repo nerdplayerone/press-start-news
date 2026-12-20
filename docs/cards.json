@@ -1,7 +1,112 @@
 {
-  "generated_at": "2026-12-20T12:27:49.880Z",
+  "generated_at": "2026-12-20T19:22:35.008Z",
   "version": 1,
   "cards": [
+    {
+      "id": "baebad5ca9b3",
+      "category": "release",
+      "tldr": "Silksong's Sea of Sorrow DLC is praised as the easiest expansion Team Cherry has made so far.",
+      "why_it_matters": "Players wanting a gentler route through Silksong's content may find this expansion more approachable than earlier add-ons. Little else about its scope is confirmed in this coverage.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Hollow Knight: Silksong",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+        "published_at": "2026-12-20T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+        "steam_appid": 1030300,
+        "steam_url": "https://store.steampowered.com/app/1030300/"
+      },
+      "created_at": "2026-12-20T19:22:18.213Z"
+    },
+    {
+      "id": "e05b682211e7",
+      "category": "industry",
+      "tldr": "Megabonk developer Vedinad has confirmed being YouTuber Dani, who made the viral hit to prove himself.",
+      "why_it_matters": "Players who enjoyed Megabonk may be curious about the developer's background, but the summary gives no news on future projects or updates yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Megabonk",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+        "published_at": "2026-12-20T15:22:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1797631950",
+        "steam_appid": 3405340,
+        "steam_url": "https://store.steampowered.com/app/3405340/"
+      },
+      "created_at": "2026-12-20T19:22:19.373Z"
+    },
+    {
+      "id": "ceff982a3d99",
+      "category": "industry",
+      "tldr": "Megabonk's secretive creator has been revealed as YouTuber DaniDev, who made the roguelike to prove a point.",
+      "why_it_matters": "Players who enjoyed the action roguelike may find it useful to know its creator is now identified. Details of any further projects are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Megabonk",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+        "published_at": "2026-12-20T12:41:58.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1797631950",
+        "steam_appid": 3405340,
+        "steam_url": "https://store.steampowered.com/app/3405340/"
+      },
+      "created_at": "2026-12-20T19:22:24.747Z"
+    },
+    {
+      "id": "fbed2b0dd7c0",
+      "category": "industry",
+      "tldr": "Queen's Domain, a retro-fantasy action RPG by two-person studio Freshly Baked Games, has sold 500,000 copies.",
+      "why_it_matters": "A strong sales run for an indie action RPG suggests more of this style of game could follow. Players who enjoy action games can consider adding it to their wishlist.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Queen's Domain",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+        "published_at": "2026-12-20T12:31:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1797529311",
+        "steam_appid": 1799840,
+        "steam_url": "https://store.steampowered.com/app/1799840/"
+      },
+      "created_at": "2026-12-20T19:22:26.960Z"
+    },
+    {
+      "id": "26eff9bccfc4",
+      "category": "release",
+      "tldr": "Arrowhead Games will fix Helldivers 2's stratagem bouncing and hellpod steering problems in February.",
+      "why_it_matters": "Players who have been frustrated by stratagems bouncing and hellpods steering poorly can expect those issues fixed next February. Until then, expect the same annoyances.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Helldivers 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+        "published_at": "2026-12-20T11:09:28.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
+        "steam_appid": 553850,
+        "steam_url": "https://store.steampowered.com/app/553850/"
+      },
+      "created_at": "2026-12-20T19:22:29.294Z"
+    },
     {
       "id": "0335bf3bb92d",
       "category": "industry",
@@ -1091,103 +1196,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T05:30:12.823Z"
-    },
-    {
-      "id": "776335c4c63b",
-      "category": "release",
-      "tldr": "Marathon will get a trimmed-back free starter edition in March 2027, aimed at bringing in more players.",
-      "why_it_matters": "If you have friends who might try Marathon, the free version lowers the entry cost, so it is worth noting. Details on what the starter edition includes are still unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
-        "published_at": "2026-12-17T12:49:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-19T09:20:09.912Z"
-    },
-    {
-      "id": "5e917d8f5822",
-      "category": "release",
-      "tldr": "Hinterland has released first gameplay footage of The Long Dark 2, showing a complicated fire-building process.",
-      "why_it_matters": "Fans of survival games can watch the footage to judge the new fire mechanics. Release details are not yet known, so wishlisting is the only sensible step for now.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "The Long Dark 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
-        "published_at": "2026-12-17T12:41:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T22:10:58.870Z"
-    },
-    {
-      "id": "95003b91f894",
-      "category": "release",
-      "tldr": "Hinterland has shown 20 minutes of gameplay for Blackfrost: The Long Dark 2, focused on building fires.",
-      "why_it_matters": "Survival fans can watch the new trailer now, with early access on Steam set for 2027. The 36 square kilometre Columbia Basin is the first area shown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Blackfrost: The Long Dark 2",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
-        "published_at": "2026-12-17T12:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1586260/header.jpg?t=1797287864",
-        "steam_appid": 1586260,
-        "steam_url": "https://store.steampowered.com/app/1586260/"
-      },
-      "created_at": "2026-12-18T12:55:07.472Z"
-    },
-    {
-      "id": "abbdc6294dee",
-      "category": "release",
-      "tldr": "Denshattack, a train-based action game, is praised by Rock Paper Shotgun as a standout play experience of 2026.",
-      "why_it_matters": "A player who enjoys action and stylish movement may want to look into it. The article gives no release details, platforms or price, so those remain unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Denshattack",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
-        "published_at": "2026-12-17T12:00:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/6a3d69157a5e2af9e4617ac836126cb99947059e/header_alt_assets_1.jpg?t=1797528893",
-        "steam_appid": 2524850,
-        "steam_url": "https://store.steampowered.com/app/2524850/"
-      },
-      "created_at": "2026-12-19T09:20:10.941Z"
-    },
-    {
-      "id": "2da963ed195c",
-      "category": "industry",
-      "tldr": "A veteran from the original Halo team has joined Activision's new Halo studio.",
-      "why_it_matters": "The Halo franchise is being revived under a new studio, but no game or release details are given yet, so there is nothing to act on beyond watching for news.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-        "published_at": "2026-12-17T11:50:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T05:30:15.556Z"
     }
   ]
 }

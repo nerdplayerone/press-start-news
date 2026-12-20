@@ -511,11 +511,11 @@
     }
   },
   "queen s domain": {
-    "at": "2026-11-20T01:26:58.213Z",
+    "at": "2026-12-20T19:22:34.998Z",
     "match": {
       "appid": 1799840,
       "name": "Queen's Domain",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1795036041",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1797529311",
       "url": "https://store.steampowered.com/app/1799840/"
     }
   },
@@ -3177,6 +3177,15 @@
       "name": "Outlast",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
       "url": "https://store.steampowered.com/app/238320/"
+    }
+  },
+  "megabonk": {
+    "at": "2026-12-20T19:22:31.965Z",
+    "match": {
+      "appid": 3405340,
+      "name": "Megabonk",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1797631950",
+      "url": "https://store.steampowered.com/app/3405340/"
     }
   }
 }
