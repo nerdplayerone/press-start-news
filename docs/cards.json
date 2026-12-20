@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-19T21:25:53.699Z",
+  "generated_at": "2026-12-20T05:10:51.194Z",
   "version": 1,
   "cards": [
+    {
+      "id": "0335bf3bb92d",
+      "category": "industry",
+      "tldr": "Ken Levine says he is not meaningfully involved with the BioShock remake but is looking forward to playing it.",
+      "why_it_matters": "Levine's distance from the project leaves the remake's direction unclear, so players may want to wait for official details before deciding whether to wishlist it.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "BioShock",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+        "published_at": "2026-12-20T00:19:38.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
+        "steam_appid": 4029400,
+        "steam_url": "https://store.steampowered.com/app/4029400/"
+      },
+      "created_at": "2026-12-20T05:10:37.308Z"
+    },
+    {
+      "id": "3b8a4adde1da",
+      "category": "hardware",
+      "tldr": "Persona 4 Revival has released new graphics details along with recommended hardware specifications.",
+      "why_it_matters": "PC and console players wanting to run it well should check the demanding recommended specs before buying or upgrading. Further details on platforms and release timing are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Persona 4 Revival",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+        "published_at": "2026-12-19T22:41:42.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796774856",
+        "steam_appid": 2963950,
+        "steam_url": "https://store.steampowered.com/app/2963950/"
+      },
+      "created_at": "2026-12-20T05:10:41.695Z"
+    },
     {
       "id": "54b5c10cc3f7",
       "category": "release",
@@ -1142,48 +1184,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T05:30:17.169Z"
-    },
-    {
-      "id": "8676647703a1",
-      "category": "release",
-      "tldr": "Curse Warrior is coming to PC via Steam on February 4, 2027, alongside an Echoes in Abyss update.",
-      "why_it_matters": "A PC release date is now set, so PC players can add it to their wishlist. The summary does not give further details on the game's content.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Curse Warrior",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/curse-warrior-coming-to-pc-on-february-4-2027-alongside-echoes-in-abyss-update",
-        "published_at": "2026-12-17T11:02:57.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880110/57f581328ced3123f4af0a7088aca2b3fbb70d95/header.jpg?t=1797559677",
-        "steam_appid": 4880110,
-        "steam_url": "https://store.steampowered.com/app/4880110/"
-      },
-      "created_at": "2026-12-18T05:30:22.400Z"
-    },
-    {
-      "id": "99c6ff4894be",
-      "category": "release",
-      "tldr": "Standard Procedures, a new indie FPS, mixes tactical shooting with physics-based slapstick and wacky combat.",
-      "why_it_matters": "A shooter that blends Rainbow Six style grit with chaotic physics is worth adding to your wishlist. Release details are not in this report, so watch for a date.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Standard Procedures",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
-        "published_at": "2026-12-17T11:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
-        "steam_appid": 3585490,
-        "steam_url": "https://store.steampowered.com/app/3585490/"
-      },
-      "created_at": "2026-12-19T09:20:13.908Z"
     }
   ]
 }
