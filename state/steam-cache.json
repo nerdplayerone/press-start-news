@@ -3169,5 +3169,14 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
       "url": "https://store.steampowered.com/app/648800/"
     }
+  },
+  "outlast": {
+    "at": "2026-12-20T12:27:49.873Z",
+    "match": {
+      "appid": 238320,
+      "name": "Outlast",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
+      "url": "https://store.steampowered.com/app/238320/"
+    }
   }
 }

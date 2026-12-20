@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:10:51.194Z",
+  "generated_at": "2026-12-20T12:27:49.880Z",
   "version": 1,
   "cards": [
     {
@@ -321,6 +321,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T19:48:55.217Z"
+    },
+    {
+      "id": "a8cb80809cea",
+      "category": "industry",
+      "tldr": "Report: Outlast film in the works from Red Barrels, with producers and a distributor joining the project.",
+      "why_it_matters": "A film adaptation of the horror series is coming, but no release date or cast has been shared. Fans can keep an eye out for official details.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Outlast",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+        "published_at": "2026-12-18T17:01:25.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
+        "steam_appid": 238320,
+        "steam_url": "https://store.steampowered.com/app/238320/"
+      },
+      "created_at": "2026-12-20T12:27:45.765Z"
     },
     {
       "id": "dd8dfa2abb14",
@@ -1167,23 +1188,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T05:30:15.556Z"
-    },
-    {
-      "id": "a4ee2ff9fe30",
-      "category": "hardware",
-      "tldr": "Gigabyte is teasing a new ultra-thin gaming laptop based on Intel's Nova Lake chips.",
-      "why_it_matters": "No release date or price has been announced yet, so there is nothing to buy or wishlist for now. Keep an eye out for full specs before deciding.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-        "published_at": "2026-12-17T11:34:29.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T05:30:17.169Z"
     }
   ]
 }
