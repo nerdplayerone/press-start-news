@@ -175,11 +175,11 @@
     "match": null
   },
   "dune awakening": {
-    "at": "2026-11-15T13:12:05.004Z",
+    "at": "2026-12-21T21:08:20.314Z",
     "match": {
       "appid": 1172710,
       "name": "Dune: Awakening",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/da994ea756677c3d1d9a77accb8596a8661f4cad/header.jpg?t=1793636917",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg?t=1797868535",
       "url": "https://store.steampowered.com/app/1172710/"
     }
   },
@@ -3191,5 +3191,18 @@
   "soul calibur": {
     "at": "2026-12-21T10:44:21.440Z",
     "match": null
+  },
+  "perfect dark": {
+    "at": "2026-12-21T21:08:14.263Z",
+    "match": null
+  },
+  "mortal shell 2": {
+    "at": "2026-12-21T21:08:17.399Z",
+    "match": {
+      "appid": 2584270,
+      "name": "Mortal Shell II",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
+      "url": "https://store.steampowered.com/app/2584270/"
+    }
   }
 }

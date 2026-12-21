@@ -1,7 +1,100 @@
 {
-  "generated_at": "2026-12-21T10:44:21.446Z",
+  "generated_at": "2026-12-21T21:08:20.322Z",
   "version": 1,
   "cards": [
+    {
+      "id": "53e5e8455b94",
+      "category": "industry",
+      "tldr": "id Software's head says a Fallout shooter is not happening there, but the studio once explored a Perfect Dark concept.",
+      "why_it_matters": "Fallout FPS talk is ruled out at id Software for now. The Perfect Dark idea was only an old experiment, so nothing to wishlist or wait for yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Perfect Dark",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+        "published_at": "2026-12-21T20:04:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-21T21:07:30.903Z"
+    },
+    {
+      "id": "3dc806f158e2",
+      "category": "industry",
+      "tldr": "Mortal Shell II has passed one million units sold, according to the reported total sales figure.",
+      "why_it_matters": "Strong sales suggest more support and possible content for this action RPG sequel. Players who enjoy Soulslike action games may want to check it out.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Mortal Shell II",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+        "published_at": "2026-12-21T18:01:31.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
+        "steam_appid": 2584270,
+        "steam_url": "https://store.steampowered.com/app/2584270/"
+      },
+      "created_at": "2026-12-21T21:07:41.087Z"
+    },
+    {
+      "id": "6db4f7e78c09",
+      "category": "release",
+      "tldr": "Dune: Awakening is adding companions that players can recruit and level up as allies.",
+      "why_it_matters": "A survival game gaining recruitable allies could tempt lapsed players back in 2027. Details on how companions work are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Dune: Awakening",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+        "published_at": "2026-12-21T17:45:38.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg?t=1797868535",
+        "steam_appid": 1172710,
+        "steam_url": "https://store.steampowered.com/app/1172710/"
+      },
+      "created_at": "2026-12-21T21:07:43.455Z"
+    },
+    {
+      "id": "5d6ddf15d28b",
+      "category": "hardware",
+      "tldr": "Logitech's G Pro X3 Superstrike is reviewed, with its clicks described as speedier and the price higher.",
+      "why_it_matters": "Players weighing a new gaming mouse may find the faster clicks worth the extra cost, though the summary gives no exact price or other specs yet.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
+        "published_at": "2026-12-21T16:37:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-21T21:07:54.827Z"
+    },
+    {
+      "id": "d9f21a865c4b",
+      "category": "hardware",
+      "tldr": "Rumour: Leaked renders suggest Microsoft's upcoming Xbox Elite 3 controller will have swappable faceplates in several styles.",
+      "why_it_matters": "If accurate, players who like to personalise controllers will get easy cosmetic options. Still unknown: release date, price and whether the faceplates are sold separately.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+        "published_at": "2026-12-21T15:45:26.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-21T21:08:01.150Z"
+    },
     {
       "id": "b3e8a9f8af53",
       "category": "industry",
@@ -1090,108 +1183,6 @@
         "steam_url": "https://store.steampowered.com/app/4260840/"
       },
       "created_at": "2026-12-17T17:57:24.305Z"
-    },
-    {
-      "id": "cdad6681a0d4",
-      "category": "release",
-      "tldr": "ArtPlay and 505 Games have released the first episode of an ArtPlay Presents video series on Bloodstained: The Scarlet Engagement.",
-      "why_it_matters": "The episode focuses on story and characters, so it is worth a watch if you follow the game. Summary is cut short, so further details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Bloodstained: The Scarlet Engagement",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
-        "published_at": "2026-12-17T14:15:22.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1883810/36b70fed3793bbbbffbaf2ab82727a80d8a545ca/header.jpg?t=1793290778",
-        "steam_appid": 1883810,
-        "steam_url": "https://store.steampowered.com/app/1883810/"
-      },
-      "created_at": "2026-12-17T17:57:25.452Z"
-    },
-    {
-      "id": "1f6585f3b617",
-      "category": "release",
-      "tldr": "CONSCRIPT's Director's Cut update is now out on PS5, Xbox Series, PS4, Xbox One, Switch, Epic Games Store and GOG.",
-      "why_it_matters": "Players who already own CONSCRIPT can get the updated version on their platform now. Details of what the Director's Cut changes are not included in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "CONSCRIPT",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/conscript-directors-cut-now-available-for-ps5-xbox-series-ps4-xbox-one-switch-epic-games-store-and-gog",
-        "published_at": "2026-12-17T14:04:08.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T22:10:42.131Z"
-    },
-    {
-      "id": "2c9025bcbfd4",
-      "category": "industry",
-      "tldr": "GTA VI posted the biggest video game launch in US history by dollar sales, per Circana data.",
-      "why_it_matters": "Confirms the game's commercial success, but the sources give no new details on content, updates or future releases, so there is nothing new to act on yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-        "published_at": "2026-12-17T14:00:00.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-17T17:57:36.271Z"
-    },
-    {
-      "id": "cead66bfdca5",
-      "category": "release",
-      "tldr": "Toxic Crusaders, a side-scrolling beat 'em up, has a launch date of April 1, 2027.",
-      "why_it_matters": "Launches for PlayStation 5, Xbox Series and Switch, so fans of co-op brawlers can add it to their wishlist. Full details beyond the launch date are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Toxic Crusaders",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027",
-        "published_at": "2026-12-17T13:59:28.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303850/620fc6abf701b34a21133c92b5a784bd63b452e7/header.jpg?t=1797529036",
-        "steam_appid": 2303850,
-        "steam_url": "https://store.steampowered.com/app/2303850/"
-      },
-      "created_at": "2026-12-17T22:10:48.784Z"
-    },
-    {
-      "id": "9dfcd1047975",
-      "category": "release",
-      "tldr": "Capcom has confirmed the voice cast for Mega Man's Dual Override, with a new voice actor for Mega Man.",
-      "why_it_matters": "A new Mega Man entry is due in April, so fans of the action series can note the date. The input gives no further detail on gameplay or platforms.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Mega Man Dual Override",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/",
-        "published_at": "2026-12-17T13:36:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg?t=1797466971",
-        "steam_appid": 4223290,
-        "steam_url": "https://store.steampowered.com/app/4223290/"
-      },
-      "created_at": "2026-12-17T22:10:52.093Z"
     }
   ]
 }
