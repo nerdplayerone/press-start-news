@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-21T00:27:37.538Z",
+  "generated_at": "2026-12-21T10:44:21.446Z",
   "version": 1,
   "cards": [
+    {
+      "id": "b3e8a9f8af53",
+      "category": "industry",
+      "tldr": "Soul Calibur's official account posted a 30th anniversary message, reigniting fan hopes for a new series entry.",
+      "why_it_matters": "No new Soul Calibur game has been announced, so there is nothing to wishlist yet. Fighting game fans should watch official channels for a formal reveal before expecting a revival.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Soul Calibur",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+        "published_at": "2026-12-21T10:18:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-21T10:44:04.366Z"
+    },
+    {
+      "id": "a8f4d3e856bc",
+      "category": "industry",
+      "tldr": "Ready or Not developer Void Interactive has launched a publishing label, starting with spinoff Warrants: A Ready or Not Story.",
+      "why_it_matters": "Players of tactical shooters may want to watch this label, as it will publish external studios' games as well as original IP. Details on the Warrants spinoff are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Warrants: A Ready or Not Story",
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+        "published_at": "2026-12-21T10:10:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669760/7349c01428fb9f2c42ee174eae3d0736920a1f79/header.jpg?t=1796955486",
+        "steam_appid": 5669760,
+        "steam_url": "https://store.steampowered.com/app/5669760/"
+      },
+      "created_at": "2026-12-21T10:44:05.420Z"
+    },
+    {
+      "id": "eef52b593500",
+      "category": "release",
+      "tldr": "The Witcher 4 director says a shot of Ciri fighting alongside newcomer Zayin carries a promise.",
+      "why_it_matters": "Players can note that Zayin is a new character in Witcher 4, but the director has not said what the promise means, so the story impact is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+        "published_at": "2026-12-20T22:13:44.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-21T10:44:14.471Z"
+    },
     {
       "id": "6de6f7de03b3",
       "category": "release",
@@ -1137,65 +1192,6 @@
         "steam_url": "https://store.steampowered.com/app/4223290/"
       },
       "created_at": "2026-12-17T22:10:52.093Z"
-    },
-    {
-      "id": "ca990e075875",
-      "category": "industry",
-      "tldr": "Overwatch's ranked 6v6 role queue is popular, with about 15% of play hours now in that mode.",
-      "why_it_matters": "If you play Overwatch, the returning 6v6 role queue now takes a sizeable share of play time. Details on its long-term future are not stated in the source.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Overwatch",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
-        "published_at": "2026-12-17T13:33:34.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
-        "steam_appid": 2357570,
-        "steam_url": "https://store.steampowered.com/app/2357570/"
-      },
-      "created_at": "2026-12-17T22:10:53.742Z"
-    },
-    {
-      "id": "2326ba4dc7d5",
-      "category": "release",
-      "tldr": "Creative Assembly has shown the Aeldari faction in a first proper gameplay video for Total War: Warhammer 40,000.",
-      "why_it_matters": "The Aeldari play as sneaky, hit-and-run forces with portal ambushes and telekinetic artillery. Worth watching if you want to see how the faction plays before buying.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Total War: Warhammer 40,000",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
-        "published_at": "2026-12-17T13:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199910/fcb5b083b8f42f5dde4480aefa0294420ddf6b19/header.jpg?t=1784712557",
-        "steam_appid": 4199910,
-        "steam_url": "https://store.steampowered.com/app/4199910/"
-      },
-      "created_at": "2026-12-18T12:54:58.327Z"
-    },
-    {
-      "id": "541b4f8fe85a",
-      "category": "industry",
-      "tldr": "Bungie veteran CJ Cowan has joined Methodical Games as narrative design director for an unrevealed Halo game.",
-      "why_it_matters": "Cowan worked on Halo 2, Halo 3, ODST and Reach, so a Halo project with his story input is one to watch. No release details yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Halo",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
-        "published_at": "2026-12-17T13:16:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T12:55:00.879Z"
     }
   ]
 }
