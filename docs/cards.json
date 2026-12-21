@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-20T19:22:35.008Z",
+  "generated_at": "2026-12-21T00:27:37.538Z",
   "version": 1,
   "cards": [
+    {
+      "id": "6de6f7de03b3",
+      "category": "release",
+      "tldr": "The Witcher 4 director says its latest trailer hides clues about the new Lynx School.",
+      "why_it_matters": "Players wanting Witcher 4 details can look for these hidden Lynx School hints, though the summary gives no concrete information yet. Still unknown: what the clues actually reveal.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+        "published_at": "2026-12-20T19:59:36.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-21T00:27:34.757Z"
+    },
     {
       "id": "baebad5ca9b3",
       "category": "release",
@@ -1179,23 +1196,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T12:55:00.879Z"
-    },
-    {
-      "id": "df51b74c7c1c",
-      "category": "hardware",
-      "tldr": "PlayStation Blog takes an inside look at how PS5 hardware is tested for quality and reliability.",
-      "why_it_matters": "Players gain a sense of how much testing goes into console hardware, though the article summary gives no specific new features or changes to act on.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
-        "published_at": "2026-12-17T13:00:05.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T05:30:12.823Z"
     }
   ]
 }
