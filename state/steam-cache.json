@@ -475,11 +475,11 @@
     "match": null
   },
   "007 first light": {
-    "at": "2026-11-19T16:19:05.091Z",
+    "at": "2026-12-22T10:23:13.169Z",
     "match": {
       "appid": 3768760,
       "name": "007 First Light",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
       "url": "https://store.steampowered.com/app/3768760/"
     }
   },
@@ -3216,6 +3216,24 @@
       "name": "First Light",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802900/header.jpg?t=1697259310",
       "url": "https://store.steampowered.com/app/1802900/"
+    }
+  },
+  "saturday am battle manga": {
+    "at": "2026-12-22T10:23:10.191Z",
+    "match": {
+      "appid": 3963220,
+      "name": "Saturday AM: Battle Manga",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3963220/f8954dff5c294a86ec65074e3592f6a09468ef86/header.jpg?t=1769407158",
+      "url": "https://store.steampowered.com/app/3963220/"
+    }
+  },
+  "navinosuke the yo kai buster": {
+    "at": "2026-12-22T10:23:16.191Z",
+    "match": {
+      "appid": 4467420,
+      "name": "Navinosuke: The Yo-kai Buster",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4467420/998b5131caa659ad9cd0a06dcce1e6ec089f7230/header.jpg?t=1797785173",
+      "url": "https://store.steampowered.com/app/4467420/"
     }
   }
 }

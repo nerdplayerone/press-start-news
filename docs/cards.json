@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:43:07.003Z",
+  "generated_at": "2026-12-22T10:23:16.196Z",
   "version": 1,
   "cards": [
     {
@@ -52,6 +52,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-21T21:07:30.903Z"
+    },
+    {
+      "id": "efbe23a7d174",
+      "category": "release",
+      "tldr": "Saturday AM: Battle Manga is getting a PlayStation 5 version and will launch in 2027.",
+      "why_it_matters": "A two-versus-two tag-team fighter is coming to PS5 and PC in 2027. Wishlist it if you like co-op brawlers, but exact release details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Saturday AM: Battle Manga",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
+        "published_at": "2026-12-21T19:30:08.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3963220/f8954dff5c294a86ec65074e3592f6a09468ef86/header.jpg?t=1769407158",
+        "steam_appid": 3963220,
+        "steam_url": "https://store.steampowered.com/app/3963220/"
+      },
+      "created_at": "2026-12-22T10:22:51.628Z"
     },
     {
       "id": "3dc806f158e2",
@@ -130,6 +151,27 @@
       "created_at": "2026-12-21T21:07:54.827Z"
     },
     {
+      "id": "b6cf437b5de2",
+      "category": "industry",
+      "tldr": "God Save Birmingham, a medieval zombie survival simulator, will now be published by Devolver Digital.",
+      "why_it_matters": "The game changes publisher, but the input gives no release date or platforms, so players should wait for an announcement before deciding.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "God Save Birmingham",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+        "published_at": "2026-12-21T16:05:03.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/6eb9797b4340483464a0442c711bbd2269fe1125/header.jpg?t=1796340682",
+        "steam_appid": 3073940,
+        "steam_url": "https://store.steampowered.com/app/3073940/"
+      },
+      "created_at": "2026-12-22T10:22:52.966Z"
+    },
+    {
       "id": "d9f21a865c4b",
       "category": "hardware",
       "tldr": "Rumour: Leaked renders suggest Microsoft's upcoming Xbox Elite 3 controller will have swappable faceplates in several styles.",
@@ -185,6 +227,27 @@
       "created_at": "2026-12-22T02:42:50.199Z"
     },
     {
+      "id": "b7784f405241",
+      "category": "industry",
+      "tldr": "Capcom says it wants more Onimusha games and hopes any sequel to Way of the Sword comes faster.",
+      "why_it_matters": "No sequel has been announced, so nothing to wishlist yet. Players can watch for news, though the timing of any follow-up is still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Onimusha: Way of the Sword",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+        "published_at": "2026-12-21T13:59:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
+        "steam_appid": 2638890,
+        "steam_url": "https://store.steampowered.com/app/2638890/"
+      },
+      "created_at": "2026-12-22T10:22:54.118Z"
+    },
+    {
       "id": "054543320b55",
       "category": "release",
       "tldr": "VGC has named Grand Theft Auto 6 its Game of the Year 2026, praising Rockstar's work.",
@@ -202,6 +265,27 @@
       "created_at": "2026-12-22T02:42:52.780Z"
     },
     {
+      "id": "33d2b3805139",
+      "category": "industry",
+      "tldr": "IO Interactive says its 007 First Light game will not be linked to the new Robert Pattinson Bond films.",
+      "why_it_matters": "Players wanting 007 First Light should not expect its story to tie into the upcoming Pattinson films. Details of the game's plot and release are still unknown from this report.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "007 First Light",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+        "published_at": "2026-12-21T12:01:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+        "steam_appid": 3768760,
+        "steam_url": "https://store.steampowered.com/app/3768760/"
+      },
+      "created_at": "2026-12-22T10:22:59.259Z"
+    },
+    {
       "id": "61df2e8c61f1",
       "category": "industry",
       "tldr": "Xbox and Skydance announced a Halo feature film and a Warcraft TV series as part of an expanded partnership.",
@@ -217,6 +301,40 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-22T02:42:55.227Z"
+    },
+    {
+      "id": "1a0ba5d0150e",
+      "category": "release",
+      "tldr": "Xbox's Fable and Forza Horizon 6 are coming to PlayStation 5 in 2027, and both rank highly for pre-orders.",
+      "why_it_matters": "If you own a PS5 and want either game, pre-ordering is already popular, so expect demand. Exact release dates and prices are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+        "published_at": "2026-12-21T11:45:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T10:23:00.688Z"
+    },
+    {
+      "id": "60ca0b1c966f",
+      "category": "industry",
+      "tldr": "Splitgate developer 1047 Games is dropping live-service multiplayer titles to focus on budget-priced indie games.",
+      "why_it_matters": "Splitgate fans should not expect new live-service updates from this studio. Players interested in its future work should watch for announced budget indie titles, as details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+        "published_at": "2026-12-21T11:19:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T10:23:02.001Z"
     },
     {
       "id": "b3e8a9f8af53",
@@ -255,6 +373,27 @@
         "steam_url": "https://store.steampowered.com/app/5669760/"
       },
       "created_at": "2026-12-21T10:44:05.420Z"
+    },
+    {
+      "id": "606cb0151d15",
+      "category": "release",
+      "tldr": "A demo for Navinosuke: The Yo-kai Buster launches on PC on January 7, 2027.",
+      "why_it_matters": "Players curious about this pixel art yo-kai collection game can try it on PC from January 7, 2027 before deciding whether to buy the full game.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Navinosuke: The Yo-kai Buster",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027",
+        "published_at": "2026-12-21T10:00:06.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4467420/998b5131caa659ad9cd0a06dcce1e6ec089f7230/header.jpg?t=1797785173",
+        "steam_appid": 4467420,
+        "steam_url": "https://store.steampowered.com/app/4467420/"
+      },
+      "created_at": "2026-12-22T10:23:03.389Z"
     },
     {
       "id": "eef52b593500",
@@ -1040,145 +1179,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T05:29:57.978Z"
-    },
-    {
-      "id": "49ba8dd978a9",
-      "category": "release",
-      "tldr": "A playable demo for Ace Combat 8: Wings of Theve is now available on PlayStation 5.",
-      "why_it_matters": "PlayStation 5 owners can try the flight combat before buying. Other platforms and full release details are not covered in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Ace Combat 8: Wings of Theve",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
-        "published_at": "2026-12-18T00:45:15.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
-        "steam_appid": 2288340,
-        "steam_url": "https://store.steampowered.com/app/2288340/"
-      },
-      "created_at": "2026-12-18T05:29:59.296Z"
-    },
-    {
-      "id": "fcc1744d1a84",
-      "category": "hardware",
-      "tldr": "A reviewer has tested several third-party Switch 2 controllers and picked the best options for most players.",
-      "why_it_matters": "If you want a second controller, cheaper alternatives to Nintendo's $89 Pro Controller exist, with better joystick tech. Only the Pro Controller offers a 3.5mm headphone jack.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-        "published_at": "2026-12-17T21:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T22:10:21.819Z"
-    },
-    {
-      "id": "2fa340177435",
-      "category": "release",
-      "tldr": "Ever After Again: A Stories Adventure is getting a Switch 2 version, launching January 28, 2027.",
-      "why_it_matters": "Switch 2 players who enjoy action RPGs can add this sequel to their wishlist for its January 2027 launch. Other platforms and further details are still unknown from this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Ever After Again: A Stories Adventure",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/ever-after-again-a-stories-adventure-adds-switch-2-version-launches-january-28-2027",
-        "published_at": "2026-12-17T17:50:52.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4185200/1e102b2a3efcd76ffc5a1a5a495e105a3c9127ab/header.jpg?t=1797429538",
-        "steam_appid": 4185200,
-        "steam_url": "https://store.steampowered.com/app/4185200/"
-      },
-      "created_at": "2026-12-18T12:54:53.348Z"
-    },
-    {
-      "id": "6a91644df0f5",
-      "category": "release",
-      "tldr": "Sword Hero is an open world fantasy RPG inspired by Gothic, set on a weather-beaten island contested by three factions.",
-      "why_it_matters": "Fans of Gothic-style RPGs should note it, with its day-night NPC routines, lockpicking and directional combat. Release details are not yet clear from this coverage.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Sword Hero",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
-        "published_at": "2026-12-17T17:45:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1739080/f34c257c6bd2793ce06a01537a89e8c37b393451/header.jpg?t=1758573293",
-        "steam_appid": 1739080,
-        "steam_url": "https://store.steampowered.com/app/1739080/"
-      },
-      "created_at": "2026-12-17T17:56:52.148Z"
-    },
-    {
-      "id": "b030f8e5653c",
-      "category": "release",
-      "tldr": "SEGA and RGG Studio held a late-night style show recapping their upcoming action-adventure game, Stranger Than Heaven.",
-      "why_it_matters": "Players interested in Stranger Than Heaven can expect more details ahead of release, though the summary does not confirm dates, platforms or price yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "STRANGER THAN HEAVEN",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/",
-        "published_at": "2026-12-17T17:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
-        "steam_appid": 4260840,
-        "steam_url": "https://store.steampowered.com/app/4260840/"
-      },
-      "created_at": "2026-12-17T17:56:55.825Z"
-    },
-    {
-      "id": "9510b843d472",
-      "category": "release",
-      "tldr": "Injustice 3 was revealed at The Game Awards 2026, with NetherRealm's Ed Boon showing the first official look.",
-      "why_it_matters": "A new DC fighter from NetherRealm is on the way, but no release date or platforms are confirmed yet, so keep it on your radar for now.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Injustice 3",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
-        "published_at": "2026-12-17T17:27:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T17:56:57.131Z"
-    },
-    {
-      "id": "66e8a63d03af",
-      "category": "release",
-      "tldr": "A Stranger Than Heaven demo is out now on consoles, but PC players must wait for launch.",
-      "why_it_matters": "PC players cannot try the demo yet, so wishlist or wait until the full game launches on 15 January if you want to play it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Stranger Than Heaven",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
-        "published_at": "2026-12-17T17:09:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
-        "steam_appid": 4260840,
-        "steam_url": "https://store.steampowered.com/app/4260840/"
-      },
-      "created_at": "2026-12-17T17:56:58.276Z"
     }
   ]
 }
