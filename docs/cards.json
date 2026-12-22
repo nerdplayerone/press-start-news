@@ -1,7 +1,160 @@
 {
-  "generated_at": "2026-12-22T10:23:16.196Z",
+  "generated_at": "2026-12-22T19:24:59.200Z",
   "version": 1,
   "cards": [
+    {
+      "id": "f9b414c475bd",
+      "category": "release",
+      "tldr": "Star Citizen Alpha 5.0 has been released, the latest playable build of the long-running space sim.",
+      "why_it_matters": "A new playable build means new content to try, but the article gives no details of what Alpha 5.0 adds. Wait for specifics before diving in.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Citizen",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+        "published_at": "2026-12-22T18:39:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T19:24:11.627Z"
+    },
+    {
+      "id": "5669c37efdc9",
+      "category": "release",
+      "tldr": "The Witcher 4's Kovir and Cintra story arcs will prioritise nonlinearity, according to comments reported by PC Gamer.",
+      "why_it_matters": "Players may find quests can be tackled in different orders, but the exact structure is still unknown. Watch for details before planning a playthrough.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+        "published_at": "2026-12-22T17:24:08.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T19:24:19.007Z"
+    },
+    {
+      "id": "b64d256cd960",
+      "category": "release",
+      "tldr": "Dez Mil (10,000) is a roguelike where you escape a burning woodland after a failed mission in enemy territory.",
+      "why_it_matters": "A stylised, crunchy-looking roguelike with a fire-spreading escape premise. Worth a wishlist if you enjoy retro-styled action roguelikes; release details are not yet confirmed in this coverage.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Dez Mil (10,000)",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+        "published_at": "2026-12-22T17:14:20.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764910/b17570f334ce04832b9575cc49a1e2bd4ebb67a0/header.jpg?t=1797084141",
+        "steam_appid": 5764910,
+        "steam_url": "https://store.steampowered.com/app/5764910/"
+      },
+      "created_at": "2026-12-22T19:24:20.317Z"
+    },
+    {
+      "id": "93ea7b078e30",
+      "category": "release",
+      "tldr": "Report: A satirical comedy film about Halo: Combat Evolved's development is planned, with a writer and star attached.",
+      "why_it_matters": "No director has been confirmed yet, so release timing and cast details are still unknown. Worth noting for Halo fans, but nothing to act on yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Halo: Combat Evolved",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
+        "published_at": "2026-12-22T14:27:19.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T19:24:34.484Z"
+    },
+    {
+      "id": "3ce4ae59c5ae",
+      "category": "release",
+      "tldr": "Nintendo has released the first trailer for its live-action The Legend of Zelda film, showing Hyrule and familiar elements.",
+      "why_it_matters": "The film is set to release in April, so it is worth wishlisting or following for updates. Link's voice and more of the cast are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Legend of Zelda",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
+        "published_at": "2026-12-22T14:11:45.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+        },
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-22T19:24:40.722Z"
+    },
+    {
+      "id": "5175fbaeeb0c",
+      "category": "hardware",
+      "tldr": "A Redditor built a five dollar board that wakes a PC and TV using the Steam Controller.",
+      "why_it_matters": "Players wanting the Steam Controller's wake feature without buying a Steam Machine could build the same setup cheaply. Details on how to build it are not in this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+        "published_at": "2026-12-22T13:44:09.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T19:24:41.946Z"
+    },
+    {
+      "id": "1aca07d51362",
+      "category": "industry",
+      "tldr": "Capcom leads share vague ideas about what the next Onimusha game could look like.",
+      "why_it_matters": "Nothing firm is confirmed yet, so there is no release date or platform to plan around. Fans of the series can keep an eye out for more concrete news.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Onimusha: Way of the Sword",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+        "published_at": "2026-12-22T12:44:52.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
+        "steam_appid": 2638890,
+        "steam_url": "https://store.steampowered.com/app/2638890/"
+      },
+      "created_at": "2026-12-22T19:24:45.610Z"
+    },
+    {
+      "id": "b684a47247e3",
+      "category": "release",
+      "tldr": "Ken Levine was briefly consulted on the BioShock remake, though he no longer works on the franchise.",
+      "why_it_matters": "Levine says he has doubts about whether the remake will work. Players wanting the remake should watch for its release, and Levine's own project Judas is a separate spiritual successor.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "BioShock Remake",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+        "published_at": "2026-12-22T12:25:40.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T19:24:46.762Z"
+    },
     {
       "id": "6b2339fa8118",
       "category": "industry",
@@ -1027,158 +1180,6 @@
         "steam_url": "https://store.steampowered.com/app/1030300/"
       },
       "created_at": "2026-12-19T00:36:09.995Z"
-    },
-    {
-      "id": "28f2c2b1e822",
-      "category": "release",
-      "tldr": "Alundra, a PS1 RPG, is heading to Steam via a remaster not made by its original developer.",
-      "why_it_matters": "The PC version comes from people unconnected to Matrix Corporation or Sony, with visual glitches and AI accusations. Players should wait for reviews or an official release before buying.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Alundra",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
-        "published_at": "2026-12-18T13:28:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/0dcf57702da61e2f31286b7b19c9c612b59a1754/header.jpg?t=1797666783",
-        "steam_appid": 5678890,
-        "steam_url": "https://store.steampowered.com/app/5678890/"
-      },
-      "created_at": "2026-12-19T09:19:59.084Z"
-    },
-    {
-      "id": "d6269b5fb4aa",
-      "category": "release",
-      "tldr": "Star Wars: Galactic Racer is a racing game about pilots battling in intergalactic junk ships.",
-      "why_it_matters": "Racing fans who enjoy chaotic Star Wars action may want to keep an eye on it. Platforms, release timing and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Star Wars: Galactic Racer",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
-        "published_at": "2026-12-18T12:00:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg?t=1797531228",
-        "steam_appid": 4078430,
-        "steam_url": "https://store.steampowered.com/app/4078430/"
-      },
-      "created_at": "2026-12-18T12:54:27.506Z"
-    },
-    {
-      "id": "3da4a6106fbc",
-      "category": "hardware",
-      "tldr": "A leaked die shot suggests Intel's Nova Lake-S chip has a very large L3 cache in its compute tile.",
-      "why_it_matters": "Players weighing up a CPU upgrade may want to watch for official specs, since large cache has helped some games run faster. Benchmarks are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-        "published_at": "2026-12-18T11:45:34.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T12:54:30.083Z"
-    },
-    {
-      "id": "cf1aafc56357",
-      "category": "release",
-      "tldr": "Denshattack has added Rhythm Showdown, a standalone rhythm mode built from its Guitar Hero-style campaign level.",
-      "why_it_matters": "Players who enjoyed that story stage can now replay it as its own mode. Worth a look if you want more of Denshattack's train-flipping action.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Denshattack",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
-        "published_at": "2026-12-18T11:31:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/6a3d69157a5e2af9e4617ac836126cb99947059e/header_alt_assets_1.jpg?t=1797528893",
-        "steam_appid": 2524850,
-        "steam_url": "https://store.steampowered.com/app/2524850/"
-      },
-      "created_at": "2026-12-18T12:54:33.950Z"
-    },
-    {
-      "id": "777978ef61e6",
-      "category": "hardware",
-      "tldr": "Sony's CEO says the PS6 does not need an aggressive push yet, as memory shortages raise costs.",
-      "why_it_matters": "Expect no rush on a PS6 launch or price announcement soon. Sony says it will weigh player feedback first, so the PS6 is not a near-term buy decision.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
-        "published_at": "2026-12-18T09:55:17.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T12:54:38.909Z"
-    },
-    {
-      "id": "97d9fe651479",
-      "category": "release",
-      "tldr": "Marvelous and Vanillaware have released a new gameplay video for Muramasa: Revenant Blades, a side-scrolling action RPG.",
-      "why_it_matters": "Fans of side-scrolling action games can watch the video to judge how combat and presentation feel. Details beyond this video are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Muramasa: Revenant Blades",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay",
-        "published_at": "2026-12-18T09:00:23.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253770/5707e55c90a88cfa12e2931fd9a5b0ec7af8529d/header.jpg?t=1797456181",
-        "steam_appid": 4253770,
-        "steam_url": "https://store.steampowered.com/app/4253770/"
-      },
-      "created_at": "2026-12-19T09:20:04.671Z"
-    },
-    {
-      "id": "fb89138955b8",
-      "category": "release",
-      "tldr": "Touhou Niku Danmaku, a fighting game with muscled-up Touhou Project characters, has been announced for PC.",
-      "why_it_matters": "A PC fighting game for fans of bullet-hell and quirky Touhou spin-offs. Worth wishlisting if you want something offbeat, though the summary gives no release date or price yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Touhou Niku Danmaku",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
-        "published_at": "2026-12-18T01:43:45.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T05:29:56.562Z"
-    },
-    {
-      "id": "bf11306b2a6e",
-      "category": "release",
-      "tldr": "PiXEL has announced Bounty Sisters 2, a sequel to a vertically scrolling shoot 'em up.",
-      "why_it_matters": "A new vertical shooter is coming from PiXEL, so shmup fans can watch for release details. The summary gives no platforms, price or date yet, so timing is still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Bounty Sisters 2",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/bounty-sisters-2-announced",
-        "published_at": "2026-12-18T01:16:16.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T05:29:57.978Z"
     }
   ]
 }

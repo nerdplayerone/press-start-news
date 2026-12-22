@@ -3235,5 +3235,30 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4467420/998b5131caa659ad9cd0a06dcce1e6ec089f7230/header.jpg?t=1797785173",
       "url": "https://store.steampowered.com/app/4467420/"
     }
+  },
+  "star citizen": {
+    "at": "2026-12-22T19:24:51.783Z",
+    "match": null
+  },
+  "dez mil 10 000": {
+    "at": "2026-12-22T19:24:54.753Z",
+    "match": {
+      "appid": 5764910,
+      "name": "Dez Mil (10,000)",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764910/b17570f334ce04832b9575cc49a1e2bd4ebb67a0/header.jpg?t=1797084141",
+      "url": "https://store.steampowered.com/app/5764910/"
+    }
+  },
+  "halo combat evolved": {
+    "at": "2026-12-22T19:24:56.194Z",
+    "match": null
+  },
+  "legend of zelda": {
+    "at": "2026-12-22T19:24:57.770Z",
+    "match": null
+  },
+  "bioshock remake": {
+    "at": "2026-12-22T19:24:59.193Z",
+    "match": null
   }
 }
