@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-21T21:08:20.322Z",
+  "generated_at": "2026-12-22T02:43:07.003Z",
   "version": 1,
   "cards": [
+    {
+      "id": "6b2339fa8118",
+      "category": "industry",
+      "tldr": "Bungie's head of product says next year starts bringing Destiny's future into reality and sounds upbeat about Marathon.",
+      "why_it_matters": "No dates, platforms or details are given yet, so players should wait for specifics before changing plans for Destiny or Marathon.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+        "published_at": "2026-12-21T22:16:23.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T02:42:42.432Z"
+    },
+    {
+      "id": "53456defbf44",
+      "category": "hardware",
+      "tldr": "Linux 7.4 enables HDMI 2.1 Fixed Rate Link by default on some AMD graphics cards via the open-source driver.",
+      "why_it_matters": "Players on Linux with supported AMD GPUs may get higher resolutions and refresh rates over HDMI 2.1 without manual tweaks. Relevant mainly to Linux gamers using compatible AMD hardware.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+        "published_at": "2026-12-21T21:42:20.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T02:42:43.587Z"
+    },
     {
       "id": "53e5e8455b94",
       "category": "industry",
@@ -62,6 +96,23 @@
       "created_at": "2026-12-21T21:07:43.455Z"
     },
     {
+      "id": "9bf11535d7da",
+      "category": "release",
+      "tldr": "Prototype footage of Mass Effect: Universe reportedly shows a planned biotic ability and a more cinematic camera.",
+      "why_it_matters": "Players wanting the new Mass Effect can watch for more detail on combat and camera, but the game's release details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Mass Effect: Universe",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
+        "published_at": "2026-12-21T16:40:47.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T02:42:45.020Z"
+    },
+    {
       "id": "5d6ddf15d28b",
       "category": "hardware",
       "tldr": "Logitech's G Pro X3 Superstrike is reviewed, with its clicks described as speedier and the price higher.",
@@ -94,6 +145,78 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-21T21:08:01.150Z"
+    },
+    {
+      "id": "0b62c3a48b71",
+      "category": "hardware",
+      "tldr": "Report: A planned AMD GPU price rise due in December is reportedly being postponed until the new year.",
+      "why_it_matters": "Players waiting to buy an AMD graphics card may get a short reprieve, but reports suggest a bigger increase in 2027, so it is unclear whether waiting will save money.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
+        "published_at": "2026-12-21T15:35:22.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T02:42:47.479Z"
+    },
+    {
+      "id": "21b1d3cfddef",
+      "category": "release",
+      "tldr": "IO Interactive confirms its First Light sequel is unrelated to Robert Pattinson's James Bond films.",
+      "why_it_matters": "Players wondering whether the sequel ties into the Bond films can set that expectation aside. Anything beyond that, such as release timing or platforms, is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "First Light",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+        "published_at": "2026-12-21T15:29:37.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802900/header.jpg?t=1697259310",
+        "steam_appid": 1802900,
+        "steam_url": "https://store.steampowered.com/app/1802900/"
+      },
+      "created_at": "2026-12-22T02:42:50.199Z"
+    },
+    {
+      "id": "054543320b55",
+      "category": "release",
+      "tldr": "VGC has named Grand Theft Auto 6 its Game of the Year 2026, praising Rockstar's work.",
+      "why_it_matters": "Players wanting a reason to pick it up can read the verdict, but the summary gives no specifics on content, platforms or price, so details remain unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Grand Theft Auto 6",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
+        "published_at": "2026-12-21T13:15:23.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T02:42:52.780Z"
+    },
+    {
+      "id": "61df2e8c61f1",
+      "category": "industry",
+      "tldr": "Xbox and Skydance announced a Halo feature film and a Warcraft TV series as part of an expanded partnership.",
+      "why_it_matters": "Neither adaptation has a confirmed title, date or platform yet, so there is nothing to wishlist or buy now. Worth watching for updates on casting and release timing.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+        "published_at": "2026-12-21T11:53:59.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-22T02:42:55.227Z"
     },
     {
       "id": "b3e8a9f8af53",
@@ -1056,133 +1179,6 @@
         "steam_url": "https://store.steampowered.com/app/4260840/"
       },
       "created_at": "2026-12-17T17:56:58.276Z"
-    },
-    {
-      "id": "bb0bfe1799c0",
-      "category": "release",
-      "tldr": "Six Bethesda DLC packs, including Starfield and RAGE expansions, arrive on Xbox Game Pass today.",
-      "why_it_matters": "Game Pass subscribers get extra content for games they may already own, with no extra cost mentioned. Worth checking if you have a Starfield or RAGE save to return to.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-        "published_at": "2026-12-17T17:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T17:57:02.096Z"
-    },
-    {
-      "id": "478e7d1998d5",
-      "category": "release",
-      "tldr": "CD Projekt says The Witcher 4 will address The Witcher 3's multiple endings, with a solution already planned.",
-      "why_it_matters": "Details are not yet shared, so the mechanism is still unknown. Players who care about story choices carried over from earlier games may want to watch for the full explanation.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
-        "published_at": "2026-12-17T16:40:06.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T22:10:35.706Z"
-    },
-    {
-      "id": "014a986395c3",
-      "category": "hardware",
-      "tldr": "Over $200 million in stolen Nvidia chips were recovered from two trucks in California.",
-      "why_it_matters": "Mainly a supply-chain story for the hardware world. Nothing here confirms any effect on GPU prices or availability for players, so the practical impact is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
-        "published_at": "2026-12-17T16:02:45.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T17:57:11.712Z"
-    },
-    {
-      "id": "fcb4b5770b3a",
-      "category": "industry",
-      "tldr": "Report: Thief VR developer Maze Theory has entered administration after earning £100,000 instead of expected £2 million.",
-      "why_it_matters": "The studio's business and assets were sold for £40,000 to a company with the same name. Players should be aware that future support for Thief VR is still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Thief VR",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
-        "published_at": "2026-12-17T15:29:46.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T17:57:16.994Z"
-    },
-    {
-      "id": "f5a083140e6b",
-      "category": "release",
-      "tldr": "Overcooked's creators have a new co-op game called Stage Fright, which a journalist previewed after a meeting.",
-      "why_it_matters": "A new co-op title from the Overcooked team may suit players who enjoy shared play, but release details are not in this report, so watch for an official announcement.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Stage Fright",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
-        "published_at": "2026-12-17T15:22:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3260750/header.jpg?t=1788970696",
-        "steam_appid": 3260750,
-        "steam_url": "https://store.steampowered.com/app/3260750/"
-      },
-      "created_at": "2026-12-17T17:57:18.456Z"
-    },
-    {
-      "id": "42c584884310",
-      "category": "industry",
-      "tldr": "GTA 6 has reportedly become the best-selling console game of the generation.",
-      "why_it_matters": "It is a sales milestone rather than news about new content, so there is nothing to act on yet. Players interested in the game can watch for upcoming release details.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "GTA 6",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
-        "published_at": "2026-12-17T15:08:36.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-17T22:10:39.041Z"
-    },
-    {
-      "id": "f2257cb86cbb",
-      "category": "release",
-      "tldr": "A Prologue Demo for Stranger Than Heaven is now available on PS5 and Xbox Series.",
-      "why_it_matters": "Players can try the opening of this 50-year action adventure saga before buying. The summary is cut short, so details beyond the demo's availability are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Stranger Than Heaven",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
-        "published_at": "2026-12-17T14:22:39.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/3e40b76faf9a3eafb4397dd51308eb2e48ac3660/header.jpg?t=1794198873",
-        "steam_appid": 4260840,
-        "steam_url": "https://store.steampowered.com/app/4260840/"
-      },
-      "created_at": "2026-12-17T17:57:24.305Z"
     }
   ]
 }

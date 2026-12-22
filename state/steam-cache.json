@@ -3204,5 +3204,18 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
       "url": "https://store.steampowered.com/app/2584270/"
     }
+  },
+  "mass effect universe": {
+    "at": "2026-12-22T02:43:04.055Z",
+    "match": null
+  },
+  "first light": {
+    "at": "2026-12-22T02:43:06.997Z",
+    "match": {
+      "appid": 1802900,
+      "name": "First Light",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802900/header.jpg?t=1697259310",
+      "url": "https://store.steampowered.com/app/1802900/"
+    }
   }
 }
