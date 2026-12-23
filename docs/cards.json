@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-12-23T10:14:34.265Z",
+  "generated_at": "2026-12-23T19:04:06.352Z",
   "version": 1,
   "cards": [
+    {
+      "id": "c1a60e5af283",
+      "category": "industry",
+      "tldr": "PlatinumGames has given an official update on Hideki Kamiya's long-announced Project GG, and the news is negative.",
+      "why_it_matters": "The first update in nearly seven years suggests the project may be cancelled or stalled, so players should not expect it soon. Details of the update are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Project GG",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+        "published_at": "2026-12-23T17:23:59.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-23T19:03:20.464Z"
+    },
+    {
+      "id": "d3ab16996ba4",
+      "category": "industry",
+      "tldr": "Mortal Shell 2 has sold over one million copies, publisher Playstack has announced.",
+      "why_it_matters": "A sales milestone signals a healthy audience for the Soulslike, so fans of brutal action RPGs may want to check it out. Nothing here changes its price or availability.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Mortal Shell 2",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+        "published_at": "2026-12-23T11:36:40.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
+        "steam_appid": 2584270,
+        "steam_url": "https://store.steampowered.com/app/2584270/"
+      },
+      "created_at": "2026-12-23T19:03:38.996Z"
+    },
+    {
+      "id": "3bb02c8d05ed",
+      "category": "industry",
+      "tldr": "Saber Interactive says it has internally discussed reviving Mass Effect, and its CEO thinks a KOTOR 2 remake is likely.",
+      "why_it_matters": "Nothing is announced yet, so there is nothing to buy or wait for. Watch for a formal reveal before planning around either remake.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars: Knights of the Old Republic 2",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+        "published_at": "2026-12-23T11:05:24.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-23T19:03:41.527Z"
+    },
+    {
+      "id": "d947d618fc4d",
+      "category": "release",
+      "tldr": "Console Archives Raiden DX launches on PlayStation 5 and Switch 2 on December 24.",
+      "why_it_matters": "A classic vertical shooter re-release arrives next day, useful for shooter fans to note. The summary is cut off, so pricing and any extra details remain unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Raiden DX",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24",
+        "published_at": "2026-12-23T10:05:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-23T19:03:51.437Z"
+    },
     {
       "id": "f651f787df50",
       "category": "release",
@@ -18,6 +95,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-23T10:14:12.185Z"
+    },
+    {
+      "id": "543092c5d11c",
+      "category": "release",
+      "tldr": "Serial World, a roguelike dungeon crawler RPG, has been delayed to 2027.",
+      "why_it_matters": "Players wanting this roguelike dungeon crawler should keep it on their wishlist but expect a longer wait. The new 2027 window gives no specific month yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Serial World",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/serial-world-delayed-to-2027",
+        "published_at": "2026-12-23T06:30:45.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979500/fd8d155727cfe2f6cd49528b94d058bc82137666/header.jpg?t=1797408642",
+        "steam_appid": 2979500,
+        "steam_url": "https://store.steampowered.com/app/2979500/"
+      },
+      "created_at": "2026-12-23T19:03:56.667Z"
     },
     {
       "id": "81010e17c17d",
@@ -54,7 +152,20 @@
         "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
         "published_at": "2026-12-23T05:19:19.000Z"
       },
-      "also_on": [],
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
+        },
+        {
+          "outlet": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins"
+        },
+        {
+          "outlet": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+        }
+      ],
       "image": {
         "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
         "steam_appid": 1030300,
@@ -1066,111 +1177,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-19T17:09:49.639Z"
-    },
-    {
-      "id": "dc131645604d",
-      "category": "release",
-      "tldr": "Dumpster Gang, the viral raccoon game, is coming to PC, according to an Xbox Wire interview with its creators.",
-      "why_it_matters": "Players who missed the viral hit can now look into it on PC. The summary gives no release date or price, so check the store page before buying.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Dumpster Gang",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-        "published_at": "2026-12-18T23:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
-        "steam_appid": 2870790,
-        "steam_url": "https://store.steampowered.com/app/2870790/"
-      },
-      "created_at": "2026-12-19T00:35:49.713Z"
-    },
-    {
-      "id": "a398a64b46cf",
-      "category": "release",
-      "tldr": "Outbreak Vengeance, an arcade slay-em-up, is now available on Xbox Series X|S and Xbox Play Anywhere.",
-      "why_it_matters": "A fast arcade shooter with horde combat is available now on Xbox, so fans of action shooters can start playing immediately. Gameplay details are limited in this announcement.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Outbreak Vengeance",
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
-        "published_at": "2026-12-18T20:30:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258660/b3f1e3d4b4be41bfc3df2c06cca6ffb26007e0b2/header.jpg?t=1797614856",
-        "steam_appid": 5258660,
-        "steam_url": "https://store.steampowered.com/app/5258660/"
-      },
-      "created_at": "2026-12-19T00:35:53.538Z"
-    },
-    {
-      "id": "635f7081d308",
-      "category": "release",
-      "tldr": "Ace Combat 8: Wings of Theve has a free demo now available on Steam.",
-      "why_it_matters": "Players can try the flight combat before buying the full game. Worth a look if you like arcade air combat and want to test it first.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Ace Combat 8: Wings of Theve",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-        "published_at": "2026-12-18T20:04:21.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
-        "steam_appid": 2288340,
-        "steam_url": "https://store.steampowered.com/app/2288340/"
-      },
-      "created_at": "2026-12-19T00:35:55.326Z"
-    },
-    {
-      "id": "b600dea6435c",
-      "category": "release",
-      "tldr": "Poncle's new party game Vampire Party is out now on Steam and free until December 18th at 11AM ET.",
-      "why_it_matters": "Free until the deadline, so it is worth a look if you enjoy silly multiplayer brawlers. It costs $1.99 afterwards, so grab it before the offer ends.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Vampire Party",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-        "published_at": "2026-12-18T19:01:12.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
-        "steam_appid": 5711280,
-        "steam_url": "https://store.steampowered.com/app/5711280/"
-      },
-      "created_at": "2026-12-18T19:48:38.996Z"
-    },
-    {
-      "id": "5c7335956e1b",
-      "category": "release",
-      "tldr": "Poncle has released Vampire Party, a four-player couch party game, now available on PC.",
-      "why_it_matters": "A cheap-to-try local multiplayer pick for friends on PC. Worth a look if you want a light party game with a shooter-adjacent feel, though the summary gives few mechanical details.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Vampire Party",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
-        "published_at": "2026-12-18T18:12:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
-        "steam_appid": 5711280,
-        "steam_url": "https://store.steampowered.com/app/5711280/"
-      },
-      "created_at": "2026-12-18T19:48:44.018Z"
     }
   ]
 }
