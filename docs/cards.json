@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-22T19:24:59.200Z",
+  "generated_at": "2026-12-23T01:27:57.793Z",
   "version": 1,
   "cards": [
+    {
+      "id": "934503d35c89",
+      "category": "release",
+      "tldr": "Standard Procedures, a Steam mini-hit, is a hostage negotiation FPS featuring floppy ragdoll physics.",
+      "why_it_matters": "A casual, lighthearted shooter that has found an audience on Steam, worth a look if you want something relaxed. Release details and platforms beyond Steam are still unknown.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Standard Procedures",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+        "published_at": "2026-12-23T00:27:32.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+        "steam_appid": 3585490,
+        "steam_url": "https://store.steampowered.com/app/3585490/"
+      },
+      "created_at": "2026-12-23T01:27:16.820Z"
+    },
+    {
+      "id": "0a69f738f0f6",
+      "category": "release",
+      "tldr": "Capcom's Resident Evil Requiem producer discusses an upcoming story DLC, Echoes of Spencer, with a new protagonist, Canine.",
+      "why_it_matters": "A new story expansion for Resident Evil Requiem is on the way, with pre-orders open. Players who enjoy the series may want to check details before deciding to buy.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Resident Evil Requiem",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+        "published_at": "2026-12-23T00:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+        "steam_appid": 3764200,
+        "steam_url": "https://store.steampowered.com/app/3764200/"
+      },
+      "created_at": "2026-12-23T01:27:20.686Z"
+    },
+    {
+      "id": "2d73e5321708",
+      "category": "release",
+      "tldr": "Schnudergoof, a collage-style game built around Y2K notebook drawings and early internet imagery, has been revealed.",
+      "why_it_matters": "Fans of unusual, art-driven indies may want to wishlist it. Release details, platforms and price are not covered yet, so the timing is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Schnudergoof",
+      "source": {
+        "outlet": "Rock Paper Shotgun",
+        "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+        "published_at": "2026-12-22T21:29:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923150/d85a3a871b1e58c85485fdec67963d63437e08d9/header.jpg?t=1797797651",
+        "steam_appid": 4923150,
+        "steam_url": "https://store.steampowered.com/app/4923150/"
+      },
+      "created_at": "2026-12-23T01:27:23.445Z"
+    },
     {
       "id": "f9b414c475bd",
       "category": "release",
@@ -154,6 +217,40 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-22T19:24:46.762Z"
+    },
+    {
+      "id": "d582d1e01031",
+      "category": "industry",
+      "tldr": "Doom's developer says it explored making a Perfect Dark reboot, though nothing came of it.",
+      "why_it_matters": "Nothing is announced, so there is no release to wishlist or wait for. Shooter fans can ignore it unless a Perfect Dark project is confirmed later.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Perfect Dark",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+        "published_at": "2026-12-22T11:37:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-23T01:27:33.691Z"
+    },
+    {
+      "id": "25ae1b550554",
+      "category": "industry",
+      "tldr": "Rockstar's boss discusses GTA 6's ending and GTA 4 influences in a second spoiler-heavy interview.",
+      "why_it_matters": "Spoiler content means players who want to go in fresh should avoid reading this follow-up. Details on release timing and platforms are still unknown from this piece.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Grand Theft Auto VI",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+        "published_at": "2026-12-22T10:48:29.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-23T01:27:38.534Z"
     },
     {
       "id": "6b2339fa8118",
@@ -378,6 +475,27 @@
         "steam_url": "https://store.steampowered.com/app/1802900/"
       },
       "created_at": "2026-12-22T02:42:50.199Z"
+    },
+    {
+      "id": "198d4b78d0e5",
+      "category": "release",
+      "tldr": "Official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl arrives on PS5 via the in-game Mod Browser.",
+      "why_it_matters": "PS5 players can now install official mods straight from the game, so it is worth checking the Mod Browser if you own the game. More modding plans were also previewed.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+        "published_at": "2026-12-21T15:00:28.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1797411860",
+        "steam_appid": 1643320,
+        "steam_url": "https://store.steampowered.com/app/1643320/"
+      },
+      "created_at": "2026-12-23T01:27:43.750Z"
     },
     {
       "id": "b7784f405241",
@@ -1044,142 +1162,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-18T19:48:59.150Z"
-    },
-    {
-      "id": "b30139eae7e7",
-      "category": "release",
-      "tldr": "Falling Frontier, a space RTS from Stutter Fox, will not arrive in 2026 as previously planned.",
-      "why_it_matters": "Its 2026 target has been dropped and no new release date is given, so wishlist it but do not plan around it. A demo is reportedly in development.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Falling Frontier",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
-        "published_at": "2026-12-18T16:37:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280190/header.jpg?t=1797516147",
-        "steam_appid": 1280190,
-        "steam_url": "https://store.steampowered.com/app/1280190/"
-      },
-      "created_at": "2026-12-18T19:49:01.731Z"
-    },
-    {
-      "id": "7308b82b682a",
-      "category": "release",
-      "tldr": "A new Ace Combat 8 demo lets players try the first four missions for free.",
-      "why_it_matters": "Players wanting a flight sim fix over the holidays can test the opening missions before buying. Details beyond the demo are not in this report.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Ace Combat 8",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-        "published_at": "2026-12-18T16:09:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T19:49:06.687Z"
-    },
-    {
-      "id": "91f125d7982c",
-      "category": "release",
-      "tldr": "Moonblade: The Goddess of the Abyss, a 3D Metroidvania, has been announced for PC.",
-      "why_it_matters": "A new 3D Metroidvania for PC is worth a wishlist if you enjoy exploration-led action. Platforms beyond PC, release timing and price are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Moonblade: The Goddess of the Abyss",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc",
-        "published_at": "2026-12-18T16:03:29.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481960/ca232314f501ccf60aa7094c02e5ee34900275f0/header.jpg?t=1797608687",
-        "steam_appid": 5481960,
-        "steam_url": "https://store.steampowered.com/app/5481960/"
-      },
-      "created_at": "2026-12-18T19:49:07.819Z"
-    },
-    {
-      "id": "5abb5f154ce0",
-      "category": "release",
-      "tldr": "IO Interactive and Amazon MGM confirm a sequel to 007 First Light is in development.",
-      "why_it_matters": "Fans of the first game can start watching for a follow-up from the same studio. No platforms, release window or story details have been announced yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "007 First Light 2",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
-        "published_at": "2026-12-18T14:20:15.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
-        },
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
-        },
-        {
-          "outlet": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-19T00:36:07.150Z"
-    },
-    {
-      "id": "e3ea85cec06b",
-      "category": "release",
-      "tldr": "IO Interactive is developing a sequel to 007 First Light, promising more globe-trotting action, gadgets and a creative approach.",
-      "why_it_matters": "A sequel to the Bond action game is confirmed in development, but no release window, platforms or price have been announced, so there is nothing to wishlist yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "007 First Light",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
-        "published_at": "2026-12-18T14:15:26.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson"
-        }
-      ],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795019577",
-        "steam_appid": 3768760,
-        "steam_url": "https://store.steampowered.com/app/3768760/"
-      },
-      "created_at": "2026-12-19T09:19:54.034Z"
-    },
-    {
-      "id": "33d54d62b180",
-      "category": "release",
-      "tldr": "Hollow Knight: Silksong's free Sea of Sorrow expansion, a nautical-themed zone with pirates, released last week.",
-      "why_it_matters": "A free, large action-platformer expansion for Silksong, so players who already own the game can dive back in without extra cost.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Hollow Knight: Silksong",
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-        "published_at": "2026-12-18T14:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-        "steam_appid": 1030300,
-        "steam_url": "https://store.steampowered.com/app/1030300/"
-      },
-      "created_at": "2026-12-19T00:36:09.995Z"
     }
   ]
 }
