@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-23T01:27:57.793Z",
+  "generated_at": "2026-12-23T10:14:34.265Z",
   "version": 1,
   "cards": [
+    {
+      "id": "f651f787df50",
+      "category": "release",
+      "tldr": "The Star Wars KOTOR Remake will not launch day one on Game Pass, and its store page leaked early.",
+      "why_it_matters": "Players wanting it on Game Pass at launch should not expect it. Still unknown is when or whether it arrives on the service later.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Star Wars: Knights of the Old Republic Remake",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+        "published_at": "2026-12-23T09:37:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-23T10:14:12.185Z"
+    },
+    {
+      "id": "81010e17c17d",
+      "category": "industry",
+      "tldr": "PlatinumGames has suspended development on Project G.G., its superhero game first announced in 2020.",
+      "why_it_matters": "The game is not cancelled outright, but the studio has moved on to other projects, so it is unlikely to appear soon. Players waiting for it should lower expectations.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Project G.G.",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+        "published_at": "2026-12-23T06:09:53.000Z"
+      },
+      "also_on": [
+        {
+          "outlet": "Eurogamer",
+          "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
+        }
+      ],
+      "image": null,
+      "created_at": "2026-12-23T10:14:14.643Z"
+    },
+    {
+      "id": "6361620ff3d6",
+      "category": "release",
+      "tldr": "Team Cherry has announced a free expansion for Hollow Knight: Silksong called Steelslayer.",
+      "why_it_matters": "Silksong players have a new free expansion to look forward to in 2027. Further details such as content and platforms are still unknown, so it is worth watching for updates.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Hollow Knight: Silksong",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+        "published_at": "2026-12-23T05:19:19.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+        "steam_appid": 1030300,
+        "steam_url": "https://store.steampowered.com/app/1030300/"
+      },
+      "created_at": "2026-12-23T10:14:15.832Z"
+    },
     {
       "id": "934503d35c89",
       "category": "release",
@@ -136,6 +196,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-22T19:24:34.484Z"
+    },
+    {
+      "id": "b8e0b4b26f7b",
+      "category": "release",
+      "tldr": "Bungie says Marathon's Symbiosis update, which shifts the extraction shooter toward PvE, brought its highest in-game satisfaction yet.",
+      "why_it_matters": "If you bounced off Marathon's PvPvE focus, the update adds PvE play and PvP-only options, so it may be worth another look. Details of the changes are not covered here.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Marathon",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+        "published_at": "2026-12-22T14:26:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
+        "steam_appid": 3065800,
+        "steam_url": "https://store.steampowered.com/app/3065800/"
+      },
+      "created_at": "2026-12-23T10:14:25.154Z"
     },
     {
       "id": "3ce4ae59c5ae",
@@ -1090,78 +1171,6 @@
         "steam_url": "https://store.steampowered.com/app/5711280/"
       },
       "created_at": "2026-12-18T19:48:44.018Z"
-    },
-    {
-      "id": "71f050ad0881",
-      "category": "hardware",
-      "tldr": "Sony's CEO says it is in no rush to launch a PS6 while PS5 sales remain strong.",
-      "why_it_matters": "A PS6 is not imminent, so players can keep their current console plans. Memory price uncertainty is a key factor, and no launch timing has been announced.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-        "published_at": "2026-12-18T17:55:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T19:48:50.144Z"
-    },
-    {
-      "id": "f1e22e9d003f",
-      "category": "release",
-      "tldr": "CD Projekt says The Witcher 4 will add new monsters and redesign older ones with a full visual overhaul.",
-      "why_it_matters": "Players who enjoy combat and creature hunting can expect a fresh monster roster. Release details are still unknown, so there is nothing to wishlist or buy yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-        "published_at": "2026-12-18T17:20:22.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T19:48:55.217Z"
-    },
-    {
-      "id": "a8cb80809cea",
-      "category": "industry",
-      "tldr": "Report: Outlast film in the works from Red Barrels, with producers and a distributor joining the project.",
-      "why_it_matters": "A film adaptation of the horror series is coming, but no release date or cast has been shared. Fans can keep an eye out for official details.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Outlast",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-        "published_at": "2026-12-18T17:01:25.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
-        "steam_appid": 238320,
-        "steam_url": "https://store.steampowered.com/app/238320/"
-      },
-      "created_at": "2026-12-20T12:27:45.765Z"
-    },
-    {
-      "id": "dd8dfa2abb14",
-      "category": "hardware",
-      "tldr": "Xbox Wire revisits the design story behind the Xbox Nano Controller, a small controller from the console's 25th anniversary magazine.",
-      "why_it_matters": "A look back at a niche hardware design, with no new product news. Players interested in controller history may enjoy it, but there is nothing to buy or wait for.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Xbox Wire",
-        "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
-        "published_at": "2026-12-18T17:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-18T19:48:59.150Z"
     }
   ]
 }
