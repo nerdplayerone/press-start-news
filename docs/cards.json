@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-24T01:30:54.603Z",
+  "generated_at": "2026-12-24T10:31:53.676Z",
   "version": 1,
   "cards": [
+    {
+      "id": "72a924601fd7",
+      "category": "industry",
+      "tldr": "Pearl Abyss's CEO has announced a new MMO set in the Desert franchise, following Crimson Desert's success.",
+      "why_it_matters": "Players of Black Desert Online or Crimson Desert may want to watch for details, but no platforms, dates or gameplay have been revealed yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+        "published_at": "2026-12-24T10:00:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-24T10:31:42.184Z"
+    },
+    {
+      "id": "3b53f661dd0c",
+      "category": "industry",
+      "tldr": "Developers say System Shock 2's gun-using enemies had unusual shooting animations because they never recorded motion capture for them.",
+      "why_it_matters": "A look back at a classic shooter's production history, useful for fans of retro-inspired games. No new release or purchase is tied to it.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "System Shock 2",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+        "published_at": "2026-12-24T01:58:48.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-24T10:31:51.080Z"
+    },
     {
       "id": "928fb0c3d725",
       "category": "release",
@@ -1139,44 +1173,6 @@
         "steam_url": "https://store.steampowered.com/app/2963950/"
       },
       "created_at": "2026-12-20T05:10:41.695Z"
-    },
-    {
-      "id": "54b5c10cc3f7",
-      "category": "release",
-      "tldr": "Guild Wars 3 has revealed its final playable race, a glowing elf people with a sorrowful history.",
-      "why_it_matters": "The elves' history ends well before Guild Wars 1 and 2, so it is a lore detail rather than a playable change. Release timing and platforms are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Guild Wars 3",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-        "published_at": "2026-12-19T20:09:16.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4743930/99b550da44eff3a9ba1fb82d17d1fac4ebbcd8ea/header.jpg?t=1796258064",
-        "steam_appid": 4743930,
-        "steam_url": "https://store.steampowered.com/app/4743930/"
-      },
-      "created_at": "2026-12-19T21:25:28.327Z"
-    },
-    {
-      "id": "fc2d8778fc50",
-      "category": "release",
-      "tldr": "CD Projekt says sidequests remain central to The Witcher 4, which players have long enjoyed in its games.",
-      "why_it_matters": "Players wanting a deep, open-world RPG can expect side content to stay a major draw. Details on specific quests are still unknown, so wait for more information before deciding.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-        "published_at": "2026-12-19T18:43:29.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-19T21:25:32.510Z"
     }
   ]
 }
