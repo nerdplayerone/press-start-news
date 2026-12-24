@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-24T10:31:53.676Z",
+  "generated_at": "2026-12-24T18:50:39.457Z",
   "version": 1,
   "cards": [
+    {
+      "id": "bcace1609cd0",
+      "category": "release",
+      "tldr": "Report: a remake of The Simpsons Hit & Run is returning, though the style of remake is still unclear.",
+      "why_it_matters": "Fans of the original action game should watch for details on what the remake changes. The exact scope of the update is still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Simpsons: Hit & Run",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+        "published_at": "2026-12-24T14:00:44.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
+        "steam_appid": 4231510,
+        "steam_url": "https://store.steampowered.com/app/4231510/"
+      },
+      "created_at": "2026-12-24T18:50:13.934Z"
+    },
+    {
+      "id": "8f8f50c6d944",
+      "category": "release",
+      "tldr": "A Raiden I, II and DX Collection has been announced, featuring nine versions of the classic shooters.",
+      "why_it_matters": "Shmup fans can add this to their wishlist, though the platforms and release date are not yet confirmed. Details on pricing and timing are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Raiden I•II•DX Collection",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced",
+        "published_at": "2026-12-24T13:10:19.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-24T18:50:19.843Z"
+    },
+    {
+      "id": "a0f82f25ce7c",
+      "category": "industry",
+      "tldr": "AI-powered malware attacks hit the Steam Workshop page for indie top-down shooter Brotato and the ROM website Vimm's Lair.",
+      "why_it_matters": "If you use the Brotato Steam Workshop or Vimm's Lair, be cautious with downloads from them until the affected pages are confirmed safe. Details of the damage are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Brotato",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+        "published_at": "2026-12-24T12:40:10.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1797559420",
+        "steam_appid": 1942280,
+        "steam_url": "https://store.steampowered.com/app/1942280/"
+      },
+      "created_at": "2026-12-24T18:50:26.110Z"
+    },
     {
       "id": "72a924601fd7",
       "category": "industry",
@@ -18,6 +77,27 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-24T10:31:42.184Z"
+    },
+    {
+      "id": "5163ca4dc9f8",
+      "category": "release",
+      "tldr": "A second trailer and new screenshots have been released for Shade of the Marionette: The Story of Piyorita.",
+      "why_it_matters": "Only a trailer and screenshots are confirmed so far, with no release details in the summary. Watch for a date or platforms before deciding to wishlist.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Shade of the Marionette: The Story of Piyorita",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/shade-of-the-marionette-the-story-of-piyorita-second-trailer-screenshots",
+        "published_at": "2026-12-24T08:15:24.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034390/d950b2347a07ed6d0377404df8071226f3b27fd4/header.jpg?t=1794452186",
+        "steam_appid": 5034390,
+        "steam_url": "https://store.steampowered.com/app/5034390/"
+      },
+      "created_at": "2026-12-24T18:50:32.427Z"
     },
     {
       "id": "3b53f661dd0c",
@@ -1089,90 +1169,6 @@
         "steam_url": "https://store.steampowered.com/app/3405340/"
       },
       "created_at": "2026-12-20T19:22:24.747Z"
-    },
-    {
-      "id": "fbed2b0dd7c0",
-      "category": "industry",
-      "tldr": "Queen's Domain, a retro-fantasy action RPG by two-person studio Freshly Baked Games, has sold 500,000 copies.",
-      "why_it_matters": "A strong sales run for an indie action RPG suggests more of this style of game could follow. Players who enjoy action games can consider adding it to their wishlist.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Queen's Domain",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-        "published_at": "2026-12-20T12:31:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1797529311",
-        "steam_appid": 1799840,
-        "steam_url": "https://store.steampowered.com/app/1799840/"
-      },
-      "created_at": "2026-12-20T19:22:26.960Z"
-    },
-    {
-      "id": "26eff9bccfc4",
-      "category": "release",
-      "tldr": "Arrowhead Games will fix Helldivers 2's stratagem bouncing and hellpod steering problems in February.",
-      "why_it_matters": "Players who have been frustrated by stratagems bouncing and hellpods steering poorly can expect those issues fixed next February. Until then, expect the same annoyances.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Helldivers 2",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-        "published_at": "2026-12-20T11:09:28.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/850e2f9e5bb15c5706bb9a1edc832f4f782e8be5/header.jpg?t=1793395133",
-        "steam_appid": 553850,
-        "steam_url": "https://store.steampowered.com/app/553850/"
-      },
-      "created_at": "2026-12-20T19:22:29.294Z"
-    },
-    {
-      "id": "0335bf3bb92d",
-      "category": "industry",
-      "tldr": "Ken Levine says he is not meaningfully involved with the BioShock remake but is looking forward to playing it.",
-      "why_it_matters": "Levine's distance from the project leaves the remake's direction unclear, so players may want to wait for official details before deciding whether to wishlist it.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "BioShock",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-        "published_at": "2026-12-20T00:19:38.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
-        "steam_appid": 4029400,
-        "steam_url": "https://store.steampowered.com/app/4029400/"
-      },
-      "created_at": "2026-12-20T05:10:37.308Z"
-    },
-    {
-      "id": "3b8a4adde1da",
-      "category": "hardware",
-      "tldr": "Persona 4 Revival has released new graphics details along with recommended hardware specifications.",
-      "why_it_matters": "PC and console players wanting to run it well should check the demanding recommended specs before buying or upgrading. Further details on platforms and release timing are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Persona 4 Revival",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-        "published_at": "2026-12-19T22:41:42.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796774856",
-        "steam_appid": 2963950,
-        "steam_url": "https://store.steampowered.com/app/2963950/"
-      },
-      "created_at": "2026-12-20T05:10:41.695Z"
     }
   ]
 }
