@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-23T19:04:06.352Z",
+  "generated_at": "2026-12-24T01:30:54.603Z",
   "version": 1,
   "cards": [
+    {
+      "id": "928fb0c3d725",
+      "category": "release",
+      "tldr": "Atlus has released a new trailer for Persona 4 Revival showing a second set of costumes.",
+      "why_it_matters": "A cosmetic trailer only, with no new release date or platform details in the source. Worth noting if you're following the game, but nothing to act on yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Persona 4 Revival",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer",
+        "published_at": "2026-12-24T00:14:33.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/d14b324cb0a9c42fde6f63f5c954fc501cff6fb1/header.jpg?t=1796774856",
+        "steam_appid": 2963950,
+        "steam_url": "https://store.steampowered.com/app/2963950/"
+      },
+      "created_at": "2026-12-24T01:30:33.920Z"
+    },
+    {
+      "id": "371789cd5047",
+      "category": "release",
+      "tldr": "Final Fantasy 7 Revelation will let players choose how often AI NPCs offer guidance.",
+      "why_it_matters": "Players who found Chadley's constant interruptions in the Remake trilogy annoying can expect a way to reduce them. Whether the option works well in practice is still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Final Fantasy 7 Revelation",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+        "published_at": "2026-12-23T20:58:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
+        "steam_appid": 4354570,
+        "steam_url": "https://store.steampowered.com/app/4354570/"
+      },
+      "created_at": "2026-12-24T01:30:35.584Z"
+    },
+    {
+      "id": "d144c9583be4",
+      "category": "industry",
+      "tldr": "Brotato has suspended Steam Workshop support after malicious AI-made mods appeared.",
+      "why_it_matters": "The suspension is temporary, and future Brotato mods will need developer approval before public release. Players who use mods should expect fewer options for now.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Brotato",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+        "published_at": "2026-12-23T19:48:39.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1797559420",
+        "steam_appid": 1942280,
+        "steam_url": "https://store.steampowered.com/app/1942280/"
+      },
+      "created_at": "2026-12-24T01:30:36.767Z"
+    },
     {
       "id": "c1a60e5af283",
       "category": "industry",
@@ -63,6 +126,27 @@
       "created_at": "2026-12-23T19:03:41.527Z"
     },
     {
+      "id": "8a46288a17a4",
+      "category": "release",
+      "tldr": "HARUKA: Beyond the Stars has been delayed to 2027, and a crowdfunding campaign has been announced.",
+      "why_it_matters": "Players wanting this sci-fi action RPG should expect a longer wait. The summary gives no detail on the crowdfunding terms or new platforms, so those are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "HARUKA: Beyond the Stars",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
+        "published_at": "2026-12-23T11:00:14.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425200/8daf7984c4c564bb1dcbcb5947c58e0c9cd83e94/header.jpg?t=1798013062",
+        "steam_appid": 2425200,
+        "steam_url": "https://store.steampowered.com/app/2425200/"
+      },
+      "created_at": "2026-12-24T01:30:40.542Z"
+    },
+    {
       "id": "d947d618fc4d",
       "category": "release",
       "tldr": "Console Archives Raiden DX launches on PlayStation 5 and Switch 2 on December 24.",
@@ -95,6 +179,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-23T10:14:12.185Z"
+    },
+    {
+      "id": "b63e20678b14",
+      "category": "release",
+      "tldr": "Arcade Archives Gaiapolis launches on December 24 for PlayStation 5, Xbox Series and Switch 2.",
+      "why_it_matters": "A retro arcade shooter collection release, useful if you enjoy classic-style shooters. The summary is cut off, so full details on price and extras are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Arcade Archives 2 Gaiapolis",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24",
+        "published_at": "2026-12-23T09:05:13.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-24T01:30:41.798Z"
     },
     {
       "id": "543092c5d11c",
@@ -1076,107 +1177,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-19T21:25:32.510Z"
-    },
-    {
-      "id": "85038490b6cf",
-      "category": "release",
-      "tldr": "Raft's first expansion, The Deep, has been shown off with a sunken-city theme.",
-      "why_it_matters": "Raft fans who enjoy underwater exploration may want to watch for a release date, as the expansion's details are still largely unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Raft",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-        "published_at": "2026-12-19T17:55:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
-        "steam_appid": 648800,
-        "steam_url": "https://store.steampowered.com/app/648800/"
-      },
-      "created_at": "2026-12-19T21:25:36.333Z"
-    },
-    {
-      "id": "0a4e4fa15f86",
-      "category": "release",
-      "tldr": "The BioShock remake has passed 1 million wishlists within a week of its Game Awards reveal.",
-      "why_it_matters": "A ground-up remake of a shooter classic is worth wishlisting now, but the input gives no release date or platforms, so those details remain unknown.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "BioShock",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-        "published_at": "2026-12-19T16:31:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1796951991",
-        "steam_appid": 4029400,
-        "steam_url": "https://store.steampowered.com/app/4029400/"
-      },
-      "created_at": "2026-12-19T17:09:31.604Z"
-    },
-    {
-      "id": "04cbf0f571eb",
-      "category": "release",
-      "tldr": "Call of Duty: Modern Warfare 4 is free to play this weekend, including its full DMZ mode.",
-      "why_it_matters": "Players can try the full game and DMZ for free until 21 December, so it is worth a look before deciding whether to buy.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Call of Duty: Modern Warfare 4",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-        "published_at": "2026-12-19T15:20:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
-        "steam_appid": 4435490,
-        "steam_url": "https://store.steampowered.com/app/4435490/"
-      },
-      "created_at": "2026-12-19T17:09:33.321Z"
-    },
-    {
-      "id": "d442bf39ee21",
-      "category": "industry",
-      "tldr": "Doom's game director says the series' current design philosophy still has room for more games.",
-      "why_it_matters": "No new Doom game has been announced, so there is nothing to wishlist yet. Shooter fans can watch for a formal reveal, as the director hints at a specific idea.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Doom",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-        "published_at": "2026-12-19T13:52:23.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg?t=1750784856",
-        "steam_appid": 379720,
-        "steam_url": "https://store.steampowered.com/app/379720/"
-      },
-      "created_at": "2026-12-19T17:09:36.137Z"
-    },
-    {
-      "id": "7fba7e950c88",
-      "category": "release",
-      "tldr": "Dean Hall's submarine management game Torpedia has entered early access, after almost nine years of development.",
-      "why_it_matters": "Torpedia is now playable in early access on a games platform only a couple of months old. Watch for updates, but platform and price details are not covered here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Torpedia",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-        "published_at": "2026-12-19T00:11:02.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-19T17:09:49.639Z"
     }
   ]
 }
