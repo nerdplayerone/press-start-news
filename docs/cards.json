@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-24T18:50:39.457Z",
+  "generated_at": "2026-12-25T01:24:31.540Z",
   "version": 1,
   "cards": [
+    {
+      "id": "70ede761e751",
+      "category": "release",
+      "tldr": "Fable 4 developers say they support players who want to break things, calling it inherently funny.",
+      "why_it_matters": "Expect a sandbox-style focus on destruction and physics-driven fun in Fable 4, though no release details are given yet. Worth keeping on your radar if you enjoy playful, chaotic action.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Fable 4",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+        "published_at": "2026-12-24T22:02:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-25T01:24:23.329Z"
+    },
     {
       "id": "bcace1609cd0",
       "category": "release",
@@ -1148,27 +1165,6 @@
         "steam_url": "https://store.steampowered.com/app/3405340/"
       },
       "created_at": "2026-12-20T19:22:19.373Z"
-    },
-    {
-      "id": "ceff982a3d99",
-      "category": "industry",
-      "tldr": "Megabonk's secretive creator has been revealed as YouTuber DaniDev, who made the roguelike to prove a point.",
-      "why_it_matters": "Players who enjoyed the action roguelike may find it useful to know its creator is now identified. Details of any further projects are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Megabonk",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-        "published_at": "2026-12-20T12:41:58.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1797631950",
-        "steam_appid": 3405340,
-        "steam_url": "https://store.steampowered.com/app/3405340/"
-      },
-      "created_at": "2026-12-20T19:22:24.747Z"
     }
   ]
 }
