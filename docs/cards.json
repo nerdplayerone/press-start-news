@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-25T10:42:02.276Z",
+  "generated_at": "2026-12-25T18:46:41.969Z",
   "version": 1,
   "cards": [
+    {
+      "id": "fe24be2a1f07",
+      "category": "hardware",
+      "tldr": "PC Gamer's hardware awards name the GameSir Nova Lite 2 the best PC controller of 2026.",
+      "why_it_matters": "A budget controller winning top PC honours is worth a look if you want a cheap pad. Check it suits your setup before buying.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+        "published_at": "2026-12-25T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-25T18:46:32.577Z"
+    },
+    {
+      "id": "ae04c700aae7",
+      "category": "hardware",
+      "tldr": "PC Gamer's hardware awards name the Razer Blade 16 the best gaming laptop of 2026.",
+      "why_it_matters": "Players shopping for a gaming laptop get a recommendation from a trusted review outlet, though no specs or prices are given here. Check reviews for performance before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+        "published_at": "2026-12-25T12:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-25T18:46:33.544Z"
+    },
     {
       "id": "70ede761e751",
       "category": "release",
@@ -39,6 +73,27 @@
         "steam_url": "https://store.steampowered.com/app/4231510/"
       },
       "created_at": "2026-12-24T18:50:13.934Z"
+    },
+    {
+      "id": "172bdbcd060e",
+      "category": "release",
+      "tldr": "Zeverland, a zombie survival sandbox, is set to launch in Early Access on PC via Steam.",
+      "why_it_matters": "Set for February 17, 2027, on Steam. Worth wishlisting if you like survival sandboxes, though details beyond the launch date are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Zeverland",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+        "published_at": "2026-12-24T13:35:56.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/7ffaeb76a70a95024d9fd1172c878b49cde712fd/header.jpg?t=1798169648",
+        "steam_appid": 3371050,
+        "steam_url": "https://store.steampowered.com/app/3371050/"
+      },
+      "created_at": "2026-12-25T18:46:37.558Z"
     },
     {
       "id": "8f8f50c6d944",
@@ -1106,65 +1161,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-21T10:44:14.471Z"
-    },
-    {
-      "id": "6de6f7de03b3",
-      "category": "release",
-      "tldr": "The Witcher 4 director says its latest trailer hides clues about the new Lynx School.",
-      "why_it_matters": "Players wanting Witcher 4 details can look for these hidden Lynx School hints, though the summary gives no concrete information yet. Still unknown: what the clues actually reveal.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
-        "published_at": "2026-12-20T19:59:36.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-21T00:27:34.757Z"
-    },
-    {
-      "id": "baebad5ca9b3",
-      "category": "release",
-      "tldr": "Silksong's Sea of Sorrow DLC is praised as the easiest expansion Team Cherry has made so far.",
-      "why_it_matters": "Players wanting a gentler route through Silksong's content may find this expansion more approachable than earlier add-ons. Little else about its scope is confirmed in this coverage.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Hollow Knight: Silksong",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-        "published_at": "2026-12-20T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-        "steam_appid": 1030300,
-        "steam_url": "https://store.steampowered.com/app/1030300/"
-      },
-      "created_at": "2026-12-20T19:22:18.213Z"
-    },
-    {
-      "id": "e05b682211e7",
-      "category": "industry",
-      "tldr": "Megabonk developer Vedinad has confirmed being YouTuber Dani, who made the viral hit to prove himself.",
-      "why_it_matters": "Players who enjoyed Megabonk may be curious about the developer's background, but the summary gives no news on future projects or updates yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Megabonk",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-        "published_at": "2026-12-20T15:22:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1797631950",
-        "steam_appid": 3405340,
-        "steam_url": "https://store.steampowered.com/app/3405340/"
-      },
-      "created_at": "2026-12-20T19:22:19.373Z"
     }
   ]
 }
