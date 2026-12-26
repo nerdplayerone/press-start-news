@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-25T18:46:41.969Z",
+  "generated_at": "2026-12-26T01:15:11.792Z",
   "version": 1,
   "cards": [
+    {
+      "id": "c1e2e59b2aba",
+      "category": "release",
+      "tldr": "Report: The Witcher 3 expansion Songs of the Past is being described as a highly impressive DLC.",
+      "why_it_matters": "A PC and console player who likes action RPGs may want to wishlist it, but the input gives no release date, platforms or price, so these remain unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Witcher 3: Songs of the Past",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+        "published_at": "2026-12-25T14:00:07.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-26T01:15:08.466Z"
+    },
     {
       "id": "fe24be2a1f07",
       "category": "hardware",
@@ -1144,23 +1161,6 @@
         "steam_url": "https://store.steampowered.com/app/4467420/"
       },
       "created_at": "2026-12-22T10:23:03.389Z"
-    },
-    {
-      "id": "eef52b593500",
-      "category": "release",
-      "tldr": "The Witcher 4 director says a shot of Ciri fighting alongside newcomer Zayin carries a promise.",
-      "why_it_matters": "Players can note that Zayin is a new character in Witcher 4, but the director has not said what the promise means, so the story impact is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
-        "published_at": "2026-12-20T22:13:44.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-21T10:44:14.471Z"
     }
   ]
 }
