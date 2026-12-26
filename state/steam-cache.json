@@ -3359,5 +3359,18 @@
   "witcher 3 songs of the past": {
     "at": "2026-12-26T01:15:11.785Z",
     "match": null
+  },
+  "virtua fighter crossroads": {
+    "at": "2026-12-26T17:42:58.450Z",
+    "match": null
+  },
+  "wardogs": {
+    "at": "2026-12-26T17:43:01.387Z",
+    "match": {
+      "appid": 1867240,
+      "name": "WARDOGS",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
+      "url": "https://store.steampowered.com/app/1867240/"
+    }
   }
 }

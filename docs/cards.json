@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-26T10:10:13.570Z",
+  "generated_at": "2026-12-26T17:43:01.394Z",
   "version": 1,
   "cards": [
+    {
+      "id": "0e26789bfc7d",
+      "category": "release",
+      "tldr": "Virtua Fighter Crossroads is previewed as a fresh fighting game ahead of 2027.",
+      "why_it_matters": "Fighting fans should add it to their watchlist. Release details and platforms are not covered in this preview, so wishlisting is premature for now.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Virtua Fighter Crossroads",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+        "published_at": "2026-12-26T16:00:54.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-26T17:42:38.136Z"
+    },
+    {
+      "id": "ac8c800cce1f",
+      "category": "hardware",
+      "tldr": "PC Gamer's hardware awards name the Intel Core Ultra 7 270K Plus the best gaming CPU of 2026.",
+      "why_it_matters": "If you are planning a PC upgrade, this processor is the award pick, though the input gives no performance figures or price to compare against rivals.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+        "published_at": "2026-12-26T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-26T17:42:46.942Z"
+    },
+    {
+      "id": "c156a22d1c3e",
+      "category": "hardware",
+      "tldr": "PC Gamer's hardware awards name the Acer Predator Atlas 8 the best gaming handheld of 2026.",
+      "why_it_matters": "Handheld buyers have a recognised pick for 2026, and the summary credits the new Intel handheld chips for the win. Worth a look if you want a portable PC.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+        "published_at": "2026-12-26T12:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-26T17:42:51.027Z"
+    },
+    {
+      "id": "a323d661875b",
+      "category": "industry",
+      "tldr": "Bulkhead CEO Joe Brammer discusses the studio's move to independence from Tencent, in a year-end interview.",
+      "why_it_matters": "A studio leaving a major publisher can affect future Wardogs plans, though the summary gives no details on what changes. Players may want to watch for announcements.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Wardogs",
+      "source": {
+        "outlet": "GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+        "published_at": "2026-12-26T11:55:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
+        "steam_appid": 1867240,
+        "steam_url": "https://store.steampowered.com/app/1867240/"
+      },
+      "created_at": "2026-12-26T17:42:53.002Z"
+    },
     {
       "id": "c1e2e59b2aba",
       "category": "release",
@@ -1085,82 +1157,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-22T10:23:00.688Z"
-    },
-    {
-      "id": "60ca0b1c966f",
-      "category": "industry",
-      "tldr": "Splitgate developer 1047 Games is dropping live-service multiplayer titles to focus on budget-priced indie games.",
-      "why_it_matters": "Splitgate fans should not expect new live-service updates from this studio. Players interested in its future work should watch for announced budget indie titles, as details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
-        "published_at": "2026-12-21T11:19:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T10:23:02.001Z"
-    },
-    {
-      "id": "b3e8a9f8af53",
-      "category": "industry",
-      "tldr": "Soul Calibur's official account posted a 30th anniversary message, reigniting fan hopes for a new series entry.",
-      "why_it_matters": "No new Soul Calibur game has been announced, so there is nothing to wishlist yet. Fighting game fans should watch official channels for a formal reveal before expecting a revival.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Soul Calibur",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
-        "published_at": "2026-12-21T10:18:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-21T10:44:04.366Z"
-    },
-    {
-      "id": "a8f4d3e856bc",
-      "category": "industry",
-      "tldr": "Ready or Not developer Void Interactive has launched a publishing label, starting with spinoff Warrants: A Ready or Not Story.",
-      "why_it_matters": "Players of tactical shooters may want to watch this label, as it will publish external studios' games as well as original IP. Details on the Warrants spinoff are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Warrants: A Ready or Not Story",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-        "published_at": "2026-12-21T10:10:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669760/7349c01428fb9f2c42ee174eae3d0736920a1f79/header.jpg?t=1796955486",
-        "steam_appid": 5669760,
-        "steam_url": "https://store.steampowered.com/app/5669760/"
-      },
-      "created_at": "2026-12-21T10:44:05.420Z"
-    },
-    {
-      "id": "606cb0151d15",
-      "category": "release",
-      "tldr": "A demo for Navinosuke: The Yo-kai Buster launches on PC on January 7, 2027.",
-      "why_it_matters": "Players curious about this pixel art yo-kai collection game can try it on PC from January 7, 2027 before deciding whether to buy the full game.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Navinosuke: The Yo-kai Buster",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027",
-        "published_at": "2026-12-21T10:00:06.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4467420/998b5131caa659ad9cd0a06dcce1e6ec089f7230/header.jpg?t=1797785173",
-        "steam_appid": 4467420,
-        "steam_url": "https://store.steampowered.com/app/4467420/"
-      },
-      "created_at": "2026-12-22T10:23:03.389Z"
     }
   ]
 }
