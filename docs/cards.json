@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-27T13:27:46.875Z",
+  "generated_at": "2026-12-27T19:51:24.280Z",
   "version": 1,
   "cards": [
+    {
+      "id": "226971a2dbe1",
+      "category": "release",
+      "tldr": "Capcom is reportedly bringing Resident Evil Veronica, the Dreamcast original, to a new generation of players.",
+      "why_it_matters": "Shooter and survival fans who missed the Dreamcast original may get a route in, though platforms and dates are still unknown. Worth watching for an announcement.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Resident Evil Veronica",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+        "published_at": "2026-12-27T16:00:51.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339",
+        "steam_appid": 4824610,
+        "steam_url": "https://store.steampowered.com/app/4824610/"
+      },
+      "created_at": "2026-12-27T19:51:08.093Z"
+    },
+    {
+      "id": "dcadfdae07ee",
+      "category": "hardware",
+      "tldr": "A PC Gamer review praises the Asus ROG Ally X20 as the best-feeling and prettiest handheld tested this year.",
+      "why_it_matters": "Players weighing a premium handheld may find build quality and design its main strengths, though raw power ranks below some rivals. Performance details are not covered in this summary.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+        "published_at": "2026-12-27T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-27T19:51:11.271Z"
+    },
+    {
+      "id": "ab9d98aee26a",
+      "category": "hardware",
+      "tldr": "PC Gamer looks back at 2026 and says some PC hardware news was positive.",
+      "why_it_matters": "The summary gives no specific products, prices or figures, so the details are still unknown. Read the full piece before acting on any buying plans.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
+        "published_at": "2026-12-27T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-27T19:51:20.294Z"
+    },
+    {
+      "id": "4f1799b1ba24",
+      "category": "hardware",
+      "tldr": "PC Gamer's 2026 hardware awards name the PowerA LucidSound LS500 the best gaming headset of the year.",
+      "why_it_matters": "If you are shopping for a headset, this award points to an affordable option worth a look. The source gives no price or specs, so check those before buying.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
+        "published_at": "2026-12-27T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-27T19:51:21.176Z"
+    },
     {
       "id": "b971681d63d2",
       "category": "release",
@@ -1077,86 +1149,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-21T21:08:01.150Z"
-    },
-    {
-      "id": "0b62c3a48b71",
-      "category": "hardware",
-      "tldr": "Report: A planned AMD GPU price rise due in December is reportedly being postponed until the new year.",
-      "why_it_matters": "Players waiting to buy an AMD graphics card may get a short reprieve, but reports suggest a bigger increase in 2027, so it is unclear whether waiting will save money.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
-        "published_at": "2026-12-21T15:35:22.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T02:42:47.479Z"
-    },
-    {
-      "id": "21b1d3cfddef",
-      "category": "release",
-      "tldr": "IO Interactive confirms its First Light sequel is unrelated to Robert Pattinson's James Bond films.",
-      "why_it_matters": "Players wondering whether the sequel ties into the Bond films can set that expectation aside. Anything beyond that, such as release timing or platforms, is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "First Light",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-        "published_at": "2026-12-21T15:29:37.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1802900/header.jpg?t=1697259310",
-        "steam_appid": 1802900,
-        "steam_url": "https://store.steampowered.com/app/1802900/"
-      },
-      "created_at": "2026-12-22T02:42:50.199Z"
-    },
-    {
-      "id": "198d4b78d0e5",
-      "category": "release",
-      "tldr": "Official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl arrives on PS5 via the in-game Mod Browser.",
-      "why_it_matters": "PS5 players can now install official mods straight from the game, so it is worth checking the Mod Browser if you own the game. More modding plans were also previewed.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "source": {
-        "outlet": "PlayStation Blog",
-        "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
-        "published_at": "2026-12-21T15:00:28.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1797411860",
-        "steam_appid": 1643320,
-        "steam_url": "https://store.steampowered.com/app/1643320/"
-      },
-      "created_at": "2026-12-23T01:27:43.750Z"
-    },
-    {
-      "id": "b7784f405241",
-      "category": "industry",
-      "tldr": "Capcom says it wants more Onimusha games and hopes any sequel to Way of the Sword comes faster.",
-      "why_it_matters": "No sequel has been announced, so nothing to wishlist yet. Players can watch for news, though the timing of any follow-up is still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Onimusha: Way of the Sword",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
-        "published_at": "2026-12-21T13:59:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
-        "steam_appid": 2638890,
-        "steam_url": "https://store.steampowered.com/app/2638890/"
-      },
-      "created_at": "2026-12-22T10:22:54.118Z"
     }
   ]
 }
