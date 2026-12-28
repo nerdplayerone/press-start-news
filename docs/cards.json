@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-28T01:15:23.723Z",
+  "generated_at": "2026-12-28T11:41:34.661Z",
   "version": 1,
   "cards": [
+    {
+      "id": "d2221c90d6d4",
+      "category": "release",
+      "tldr": "Kingdom Hearts 4 is confirmed to finish development and launch in 2027, according to co-director Tai Yasue.",
+      "why_it_matters": "A 2027 launch window gives players a firm target to add to their wishlists. Platforms and exact date are still unknown, so wait for those details before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Kingdom Hearts 4",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+        "published_at": "2026-12-28T10:59:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
+        "steam_appid": 3216600,
+        "steam_url": "https://store.steampowered.com/app/3216600/"
+      },
+      "created_at": "2026-12-28T11:41:27.817Z"
+    },
     {
       "id": "226971a2dbe1",
       "category": "release",
@@ -39,6 +60,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-27T19:51:11.271Z"
+    },
+    {
+      "id": "d5c94f7f2ed7",
+      "category": "release",
+      "tldr": "Ever Fables, a dark fairy-tale adventure game, has been announced for PS5, Xbox Series, Switch 2 and PC.",
+      "why_it_matters": "It is a new action-adventure title from an independent studio, so it is worth a wishlist if the dark fairy-tale style appeals. Release date and gameplay details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Ever Fables",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "published_at": "2026-12-27T14:30:58.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-28T11:41:31.925Z"
     },
     {
       "id": "ab9d98aee26a",
@@ -1111,44 +1149,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-21T21:07:54.827Z"
-    },
-    {
-      "id": "b6cf437b5de2",
-      "category": "industry",
-      "tldr": "God Save Birmingham, a medieval zombie survival simulator, will now be published by Devolver Digital.",
-      "why_it_matters": "The game changes publisher, but the input gives no release date or platforms, so players should wait for an announcement before deciding.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "God Save Birmingham",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
-        "published_at": "2026-12-21T16:05:03.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3073940/6eb9797b4340483464a0442c711bbd2269fe1125/header.jpg?t=1796340682",
-        "steam_appid": 3073940,
-        "steam_url": "https://store.steampowered.com/app/3073940/"
-      },
-      "created_at": "2026-12-22T10:22:52.966Z"
-    },
-    {
-      "id": "d9f21a865c4b",
-      "category": "hardware",
-      "tldr": "Rumour: Leaked renders suggest Microsoft's upcoming Xbox Elite 3 controller will have swappable faceplates in several styles.",
-      "why_it_matters": "If accurate, players who like to personalise controllers will get easy cosmetic options. Still unknown: release date, price and whether the faceplates are sold separately.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-        "published_at": "2026-12-21T15:45:26.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-21T21:08:01.150Z"
     }
   ]
 }
