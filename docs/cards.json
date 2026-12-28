@@ -1,7 +1,151 @@
 {
-  "generated_at": "2026-12-28T11:41:34.661Z",
+  "generated_at": "2026-12-28T22:34:41.992Z",
   "version": 1,
   "cards": [
+    {
+      "id": "69ce8982cf97",
+      "category": "release",
+      "tldr": "Pokémon Winds and Waves is a 2027 preview asking whether the next generation can start strongly.",
+      "why_it_matters": "Players may want to wait for reviews before buying, since the piece only raises questions and gives no confirmed features. Details on Switch 2 performance are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Pokémon Winds and Waves",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
+        "published_at": "2026-12-28T16:00:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-28T22:34:15.797Z"
+    },
+    {
+      "id": "49f9b00b1ebf",
+      "category": "industry",
+      "tldr": "A PlayStation Blog feature looks at modern indie games that revive the chunky visual style of the original PlayStation era.",
+      "why_it_matters": "Players who enjoy retro-styled indie games may find new titles to add to their wishlist. No specific games or release dates are named in the summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+        "published_at": "2026-12-28T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-28T22:34:17.010Z"
+    },
+    {
+      "id": "0288b38bad5d",
+      "category": "hardware",
+      "tldr": "Logitech's G Pro X2 Superstrike gaming mouse launches with analog click technology, according to PC Gamer.",
+      "why_it_matters": "A hardware story for players shopping for mice. The source is an opinion-leaning review piece, so judge the mouse itself on dedicated testing before buying.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+        "published_at": "2026-12-28T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-28T22:34:20.589Z"
+    },
+    {
+      "id": "173c35c5949f",
+      "category": "release",
+      "tldr": "The Awakener: Battle Tendency is now available on PlayStation 5.",
+      "why_it_matters": "Players who enjoy hack-and-slash action RPGs can now buy this one on PS5. The summary gives no details on price or edition, so check the store before buying.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "The Awakener: Battle Tendency",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
+        "published_at": "2026-12-28T14:27:52.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3742830/a629087934f370581a962797e2a12c99813a6a00/header.jpg?t=1794829634",
+        "steam_appid": 3742830,
+        "steam_url": "https://store.steampowered.com/app/3742830/"
+      },
+      "created_at": "2026-12-28T22:34:22.944Z"
+    },
+    {
+      "id": "5619d8d05ffb",
+      "category": "release",
+      "tldr": "Square Enix will release Final Fantasy 7 Revelation, ending its remake trilogy, on all formats at once.",
+      "why_it_matters": "Players who skipped the earlier remakes can join the finale without waiting for a platform exclusive window. Watch for a release date, as the summary gives none yet.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Final Fantasy 7 Revelation",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
+        "published_at": "2026-12-28T14:00:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
+        "steam_appid": 4354570,
+        "steam_url": "https://store.steampowered.com/app/4354570/"
+      },
+      "created_at": "2026-12-28T22:34:24.170Z"
+    },
+    {
+      "id": "2c275e28b079",
+      "category": "industry",
+      "tldr": "A year-end roundup covers Bethesda's 2026 announcements for Fallout and The Elder Scrolls series.",
+      "why_it_matters": "Players wanting to track upcoming Fallout and Elder Scrolls titles can use this recap, though specific release details for The Elder Scrolls 6: Sentinel are not given in the summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
+        "published_at": "2026-12-28T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-28T22:34:25.382Z"
+    },
+    {
+      "id": "19057746d58f",
+      "category": "hardware",
+      "tldr": "PC Gamer has named the Alienware AW3426DW its best gaming monitor of 2026 in its hardware awards.",
+      "why_it_matters": "If you are shopping for a gaming monitor, this award is a strong recommendation from a hardware judging panel. The summary notes it is also lowering prices while raising quality.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
+        "published_at": "2026-12-28T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-28T22:34:26.595Z"
+    },
+    {
+      "id": "a4be7c4ad0d2",
+      "category": "hardware",
+      "tldr": "PC Gamer names the AMD Radeon RX 9070 GRE its best GPU of 2026 in its hardware awards.",
+      "why_it_matters": "Players weighing a graphics card upgrade have a named pick from PC Gamer's awards to consider. The summary gives no price or performance figures, so compare benchmarks before buying.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
+        "published_at": "2026-12-28T12:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-28T22:34:31.614Z"
+    },
     {
       "id": "d2221c90d6d4",
       "category": "release",
@@ -1001,154 +1145,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-23T01:27:38.534Z"
-    },
-    {
-      "id": "6b2339fa8118",
-      "category": "industry",
-      "tldr": "Bungie's head of product says next year starts bringing Destiny's future into reality and sounds upbeat about Marathon.",
-      "why_it_matters": "No dates, platforms or details are given yet, so players should wait for specifics before changing plans for Destiny or Marathon.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-        "published_at": "2026-12-21T22:16:23.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T02:42:42.432Z"
-    },
-    {
-      "id": "53456defbf44",
-      "category": "hardware",
-      "tldr": "Linux 7.4 enables HDMI 2.1 Fixed Rate Link by default on some AMD graphics cards via the open-source driver.",
-      "why_it_matters": "Players on Linux with supported AMD GPUs may get higher resolutions and refresh rates over HDMI 2.1 without manual tweaks. Relevant mainly to Linux gamers using compatible AMD hardware.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "The Verge",
-        "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-        "published_at": "2026-12-21T21:42:20.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T02:42:43.587Z"
-    },
-    {
-      "id": "53e5e8455b94",
-      "category": "industry",
-      "tldr": "id Software's head says a Fallout shooter is not happening there, but the studio once explored a Perfect Dark concept.",
-      "why_it_matters": "Fallout FPS talk is ruled out at id Software for now. The Perfect Dark idea was only an old experiment, so nothing to wishlist or wait for yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Perfect Dark",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-        "published_at": "2026-12-21T20:04:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-21T21:07:30.903Z"
-    },
-    {
-      "id": "efbe23a7d174",
-      "category": "release",
-      "tldr": "Saturday AM: Battle Manga is getting a PlayStation 5 version and will launch in 2027.",
-      "why_it_matters": "A two-versus-two tag-team fighter is coming to PS5 and PC in 2027. Wishlist it if you like co-op brawlers, but exact release details are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Saturday AM: Battle Manga",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
-        "published_at": "2026-12-21T19:30:08.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3963220/f8954dff5c294a86ec65074e3592f6a09468ef86/header.jpg?t=1769407158",
-        "steam_appid": 3963220,
-        "steam_url": "https://store.steampowered.com/app/3963220/"
-      },
-      "created_at": "2026-12-22T10:22:51.628Z"
-    },
-    {
-      "id": "3dc806f158e2",
-      "category": "industry",
-      "tldr": "Mortal Shell II has passed one million units sold, according to the reported total sales figure.",
-      "why_it_matters": "Strong sales suggest more support and possible content for this action RPG sequel. Players who enjoy Soulslike action games may want to check it out.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Mortal Shell II",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
-        "published_at": "2026-12-21T18:01:31.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
-        "steam_appid": 2584270,
-        "steam_url": "https://store.steampowered.com/app/2584270/"
-      },
-      "created_at": "2026-12-21T21:07:41.087Z"
-    },
-    {
-      "id": "6db4f7e78c09",
-      "category": "release",
-      "tldr": "Dune: Awakening is adding companions that players can recruit and level up as allies.",
-      "why_it_matters": "A survival game gaining recruitable allies could tempt lapsed players back in 2027. Details on how companions work are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Dune: Awakening",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
-        "published_at": "2026-12-21T17:45:38.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/c74fb3793fe59a5f11f71aeb3776c20875c8f1a5/header.jpg?t=1797868535",
-        "steam_appid": 1172710,
-        "steam_url": "https://store.steampowered.com/app/1172710/"
-      },
-      "created_at": "2026-12-21T21:07:43.455Z"
-    },
-    {
-      "id": "9bf11535d7da",
-      "category": "release",
-      "tldr": "Prototype footage of Mass Effect: Universe reportedly shows a planned biotic ability and a more cinematic camera.",
-      "why_it_matters": "Players wanting the new Mass Effect can watch for more detail on combat and camera, but the game's release details are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Mass Effect: Universe",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-        "published_at": "2026-12-21T16:40:47.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T02:42:45.020Z"
-    },
-    {
-      "id": "5d6ddf15d28b",
-      "category": "hardware",
-      "tldr": "Logitech's G Pro X3 Superstrike is reviewed, with its clicks described as speedier and the price higher.",
-      "why_it_matters": "Players weighing a new gaming mouse may find the faster clicks worth the extra cost, though the summary gives no exact price or other specs yet.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-        "published_at": "2026-12-21T16:37:30.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-21T21:07:54.827Z"
     }
   ]
 }
