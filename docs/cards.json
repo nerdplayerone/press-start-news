@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-29T17:20:44.994Z",
+  "generated_at": "2026-12-29T23:44:11.000Z",
   "version": 1,
   "cards": [
+    {
+      "id": "979c511056c9",
+      "category": "release",
+      "tldr": "007: First Light lead Patrick Gibson says playing Bond in a game felt like theatre.",
+      "why_it_matters": "A personal reflection from the lead actor, with no new gameplay details. Worth a look if you follow the game, but nothing new to act on yet.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "007: First Light",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+        "published_at": "2026-12-29T23:07:14.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+        "steam_appid": 3768760,
+        "steam_url": "https://store.steampowered.com/app/3768760/"
+      },
+      "created_at": "2026-12-29T23:44:04.645Z"
+    },
     {
       "id": "fb86d0c5c7a4",
       "category": "hardware",
@@ -1115,27 +1136,6 @@
         "steam_url": "https://store.steampowered.com/app/3764200/"
       },
       "created_at": "2026-12-23T01:27:20.686Z"
-    },
-    {
-      "id": "2d73e5321708",
-      "category": "release",
-      "tldr": "Schnudergoof, a collage-style game built around Y2K notebook drawings and early internet imagery, has been revealed.",
-      "why_it_matters": "Fans of unusual, art-driven indies may want to wishlist it. Release details, platforms and price are not covered yet, so the timing is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Schnudergoof",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
-        "published_at": "2026-12-22T21:29:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4923150/d85a3a871b1e58c85485fdec67963d63437e08d9/header.jpg?t=1797797651",
-        "steam_appid": 4923150,
-        "steam_url": "https://store.steampowered.com/app/4923150/"
-      },
-      "created_at": "2026-12-23T01:27:23.445Z"
     }
   ]
 }
