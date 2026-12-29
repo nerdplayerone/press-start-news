@@ -1,7 +1,189 @@
 {
-  "generated_at": "2026-12-29T07:16:10.925Z",
+  "generated_at": "2026-12-29T17:20:44.994Z",
   "version": 1,
   "cards": [
+    {
+      "id": "fb86d0c5c7a4",
+      "category": "hardware",
+      "tldr": "Xbox has revealed a Lunar New Year Special Edition controller, the fourth and final model in its Breaker Series.",
+      "why_it_matters": "Players wanting a collectible controller in red and gold may want to check availability. Price and release timing are not stated in the announcement.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+        "published_at": "2026-12-29T17:05:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:04.428Z"
+    },
+    {
+      "id": "9b6ce95c127b",
+      "category": "hardware",
+      "tldr": "Wooting is set to launch the 100HE, a new full-size keyboard, in Q3 2027.",
+      "why_it_matters": "Hall effect keyboard fans can start tracking the 100HE for Q3 2027. Price has not been announced, so hold off on buying until it is revealed.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+        "published_at": "2026-12-29T16:04:50.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:05.934Z"
+    },
+    {
+      "id": "b0b6ad43f1b7",
+      "category": "release",
+      "tldr": "Report: Naughty Dog's next game, Intergalactic: The Heretic Prophet, is being previewed for 2027.",
+      "why_it_matters": "A major PlayStation studio's next title is due to be shown soon, so it is worth watching for a reveal date. Beyond the preview, the details are still unknown.",
+      "relevance": 4,
+      "confidence": "low",
+      "game_name": "Intergalactic: The Heretic Prophet",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
+        "published_at": "2026-12-29T16:00:22.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:07.114Z"
+    },
+    {
+      "id": "98135c8767ae",
+      "category": "release",
+      "tldr": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy, a party-based story-driven RPG, to February 25, 2027.",
+      "why_it_matters": "Fans of the RPG should adjust their wishlist timing to the new February 25, 2027 date. The summary does not say what caused the delay.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Warhammer 40,000: Dark Heresy",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+        "published_at": "2026-12-29T15:10:46.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1798556536",
+        "steam_appid": 3710600,
+        "steam_url": "https://store.steampowered.com/app/3710600/"
+      },
+      "created_at": "2026-12-29T17:20:15.688Z"
+    },
+    {
+      "id": "cc64681e1626",
+      "category": "industry",
+      "tldr": "Konami says it hopes to release second and third waves of Silent Hill games.",
+      "why_it_matters": "Players wanting more horror from the series should keep an eye out, though no titles or dates have been named yet. More Silent Hill 1 remake news is also expected.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+        "published_at": "2026-12-29T14:30:30.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:17.979Z"
+    },
+    {
+      "id": "0c7fe2588acb",
+      "category": "release",
+      "tldr": "Tomb Raider: Legacy of Atlantis is previewed as a third telling of Lara's debut adventure.",
+      "why_it_matters": "Action fans may want to watch this 2027 title, though the preview gives no detail on gameplay or platforms yet. It is still unknown how the story will change.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Tomb Raider: Legacy of Atlantis",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/",
+        "published_at": "2026-12-29T14:00:17.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558670/d0d4229807e9bd939c2374cb94a1264aa1386398/header.jpg?t=1796957654",
+        "steam_appid": 3558670,
+        "steam_url": "https://store.steampowered.com/app/3558670/"
+      },
+      "created_at": "2026-12-29T17:20:21.480Z"
+    },
+    {
+      "id": "d51189b95f3e",
+      "category": "hardware",
+      "tldr": "SteelSeries' Aeon Pro is a premium controller with excellent buttons, joysticks and triggers, plus an OLED display.",
+      "why_it_matters": "Useful if you want a high-end controller with swappable batteries and a built-in screen, but the review suggests the price is hard to justify for many players.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "The Verge",
+        "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+        "published_at": "2026-12-29T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:24.143Z"
+    },
+    {
+      "id": "5de8b4e11db8",
+      "category": "hardware",
+      "tldr": "PC Gamer has named the Steam Frame the best VR headset of 2026 in its hardware awards.",
+      "why_it_matters": "Players weighing a VR headset purchase should consider the Steam Frame, which the award says makes virtual reality far less hassle to set up and use.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+        "published_at": "2026-12-29T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:26.514Z"
+    },
+    {
+      "id": "d05309e13056",
+      "category": "hardware",
+      "tldr": "PC Gamer names the Razer Viper V4 Pro its best gaming mouse of 2026 in its hardware awards.",
+      "why_it_matters": "If you are shopping for a new gaming mouse, this is a strong recommendation from a respected outlet. Check the full review for details on performance and value before buying.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
+        "published_at": "2026-12-29T12:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:31.348Z"
+    },
+    {
+      "id": "e1c660684139",
+      "category": "industry",
+      "tldr": "DragonSword: Awakening has sold over 500,000 copies, according to developer HOUND13.",
+      "why_it_matters": "Strong sales suggest more support and possibly sequels or updates from HOUND13. Action RPG fans may find it worth a look if it has not yet been on their radar.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "DragonSword: Awakening",
+      "source": {
+        "outlet": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+        "published_at": "2026-12-29T09:30:51.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
+        "steam_appid": 4570720,
+        "steam_url": "https://store.steampowered.com/app/4570720/"
+      },
+      "created_at": "2026-12-29T17:20:34.889Z"
+    },
     {
       "id": "69ce8982cf97",
       "category": "release",
@@ -128,6 +310,23 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-28T22:34:26.595Z"
+    },
+    {
+      "id": "320cbbcf1d4e",
+      "category": "release",
+      "tldr": "Game Freak says Pokémon Winds and Waves development is still going strong, without confirming a firmer 2027 window.",
+      "why_it_matters": "No firm date has been given, so players should wait for an official announcement before planning around it. Gameplay leaks over Christmas are unverified and worth treating with caution.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Pokémon Winds and Waves",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+        "published_at": "2026-12-28T12:20:10.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-29T17:20:36.193Z"
     },
     {
       "id": "a4be7c4ad0d2",
@@ -937,214 +1136,6 @@
         "steam_url": "https://store.steampowered.com/app/4923150/"
       },
       "created_at": "2026-12-23T01:27:23.445Z"
-    },
-    {
-      "id": "f9b414c475bd",
-      "category": "release",
-      "tldr": "Star Citizen Alpha 5.0 has been released, the latest playable build of the long-running space sim.",
-      "why_it_matters": "A new playable build means new content to try, but the article gives no details of what Alpha 5.0 adds. Wait for specifics before diving in.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Citizen",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-        "published_at": "2026-12-22T18:39:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T19:24:11.627Z"
-    },
-    {
-      "id": "5669c37efdc9",
-      "category": "release",
-      "tldr": "The Witcher 4's Kovir and Cintra story arcs will prioritise nonlinearity, according to comments reported by PC Gamer.",
-      "why_it_matters": "Players may find quests can be tackled in different orders, but the exact structure is still unknown. Watch for details before planning a playthrough.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Witcher 4",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
-        "published_at": "2026-12-22T17:24:08.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T19:24:19.007Z"
-    },
-    {
-      "id": "b64d256cd960",
-      "category": "release",
-      "tldr": "Dez Mil (10,000) is a roguelike where you escape a burning woodland after a failed mission in enemy territory.",
-      "why_it_matters": "A stylised, crunchy-looking roguelike with a fire-spreading escape premise. Worth a wishlist if you enjoy retro-styled action roguelikes; release details are not yet confirmed in this coverage.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Dez Mil (10,000)",
-      "source": {
-        "outlet": "Rock Paper Shotgun",
-        "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-        "published_at": "2026-12-22T17:14:20.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764910/b17570f334ce04832b9575cc49a1e2bd4ebb67a0/header.jpg?t=1797084141",
-        "steam_appid": 5764910,
-        "steam_url": "https://store.steampowered.com/app/5764910/"
-      },
-      "created_at": "2026-12-22T19:24:20.317Z"
-    },
-    {
-      "id": "93ea7b078e30",
-      "category": "release",
-      "tldr": "Report: A satirical comedy film about Halo: Combat Evolved's development is planned, with a writer and star attached.",
-      "why_it_matters": "No director has been confirmed yet, so release timing and cast details are still unknown. Worth noting for Halo fans, but nothing to act on yet.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Halo: Combat Evolved",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
-        "published_at": "2026-12-22T14:27:19.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T19:24:34.484Z"
-    },
-    {
-      "id": "b8e0b4b26f7b",
-      "category": "release",
-      "tldr": "Bungie says Marathon's Symbiosis update, which shifts the extraction shooter toward PvE, brought its highest in-game satisfaction yet.",
-      "why_it_matters": "If you bounced off Marathon's PvPvE focus, the update adds PvE play and PvP-only options, so it may be worth another look. Details of the changes are not covered here.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Marathon",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-        "published_at": "2026-12-22T14:26:50.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/c3093fec19fed6eb0750a87261c53743a5757827/header.jpg?t=1795213517",
-        "steam_appid": 3065800,
-        "steam_url": "https://store.steampowered.com/app/3065800/"
-      },
-      "created_at": "2026-12-23T10:14:25.154Z"
-    },
-    {
-      "id": "3ce4ae59c5ae",
-      "category": "release",
-      "tldr": "Nintendo has released the first trailer for its live-action The Legend of Zelda film, showing Hyrule and familiar elements.",
-      "why_it_matters": "The film is set to release in April, so it is worth wishlisting or following for updates. Link's voice and more of the cast are still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "The Legend of Zelda",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
-        "published_at": "2026-12-22T14:11:45.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
-        },
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-22T19:24:40.722Z"
-    },
-    {
-      "id": "5175fbaeeb0c",
-      "category": "hardware",
-      "tldr": "A Redditor built a five dollar board that wakes a PC and TV using the Steam Controller.",
-      "why_it_matters": "Players wanting the Steam Controller's wake feature without buying a Steam Machine could build the same setup cheaply. Details on how to build it are not in this summary.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
-        "published_at": "2026-12-22T13:44:09.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T19:24:41.946Z"
-    },
-    {
-      "id": "1aca07d51362",
-      "category": "industry",
-      "tldr": "Capcom leads share vague ideas about what the next Onimusha game could look like.",
-      "why_it_matters": "Nothing firm is confirmed yet, so there is no release date or platform to plan around. Fans of the series can keep an eye out for more concrete news.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Onimusha: Way of the Sword",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
-        "published_at": "2026-12-22T12:44:52.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
-        "steam_appid": 2638890,
-        "steam_url": "https://store.steampowered.com/app/2638890/"
-      },
-      "created_at": "2026-12-22T19:24:45.610Z"
-    },
-    {
-      "id": "b684a47247e3",
-      "category": "release",
-      "tldr": "Ken Levine was briefly consulted on the BioShock remake, though he no longer works on the franchise.",
-      "why_it_matters": "Levine says he has doubts about whether the remake will work. Players wanting the remake should watch for its release, and Levine's own project Judas is a separate spiritual successor.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "BioShock Remake",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-        "published_at": "2026-12-22T12:25:40.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-22T19:24:46.762Z"
-    },
-    {
-      "id": "d582d1e01031",
-      "category": "industry",
-      "tldr": "Doom's developer says it explored making a Perfect Dark reboot, though nothing came of it.",
-      "why_it_matters": "Nothing is announced, so there is no release to wishlist or wait for. Shooter fans can ignore it unless a Perfect Dark project is confirmed later.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Perfect Dark",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
-        "published_at": "2026-12-22T11:37:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-23T01:27:33.691Z"
-    },
-    {
-      "id": "25ae1b550554",
-      "category": "industry",
-      "tldr": "Rockstar's boss discusses GTA 6's ending and GTA 4 influences in a second spoiler-heavy interview.",
-      "why_it_matters": "Spoiler content means players who want to go in fresh should avoid reading this follow-up. Details on release timing and platforms are still unknown from this piece.",
-      "relevance": 4,
-      "confidence": "high",
-      "game_name": "Grand Theft Auto VI",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-        "published_at": "2026-12-22T10:48:29.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-23T01:27:38.534Z"
     }
   ]
 }

@@ -3393,5 +3393,27 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3742830/a629087934f370581a962797e2a12c99813a6a00/header.jpg?t=1794829634",
       "url": "https://store.steampowered.com/app/3742830/"
     }
+  },
+  "intergalactic the heretic prophet": {
+    "at": "2026-12-29T17:20:38.992Z",
+    "match": null
+  },
+  "warhammer 40 000 dark heresy": {
+    "at": "2026-12-29T17:20:41.900Z",
+    "match": {
+      "appid": 3710600,
+      "name": "Warhammer 40,000: Dark Heresy",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1798556536",
+      "url": "https://store.steampowered.com/app/3710600/"
+    }
+  },
+  "dragonsword awakening": {
+    "at": "2026-12-29T17:20:44.986Z",
+    "match": {
+      "appid": 4570720,
+      "name": "DragonSword : Awakening",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
+      "url": "https://store.steampowered.com/app/4570720/"
+    }
   }
 }
