@@ -1,7 +1,66 @@
 {
-  "generated_at": "2026-12-30T06:39:26.849Z",
+  "generated_at": "2026-12-30T17:05:13.850Z",
   "version": 1,
   "cards": [
+    {
+      "id": "59783bbefcef",
+      "category": "release",
+      "tldr": "Underkeep, a dungeon crawler styled after 1990s classics, is being praised as a standout of 2026.",
+      "why_it_matters": "Players who enjoy retro-inspired dungeon crawling may want to check it out. Further details on platforms or availability are still unknown from this summary.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Underkeep",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
+        "published_at": "2026-12-30T16:19:33.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411200/be22c58d9f42d3d349198e87b3c192998047b053/header.jpg?t=1794141969",
+        "steam_appid": 2411200,
+        "steam_url": "https://store.steampowered.com/app/2411200/"
+      },
+      "created_at": "2026-12-30T17:04:45.260Z"
+    },
+    {
+      "id": "9c66a250a5a8",
+      "category": "release",
+      "tldr": "Kingdom Hearts 4 is previewed as the series' most significant entry since the original game.",
+      "why_it_matters": "Fans of action-RPGs may want to watch for further details on Kingdom Hearts 4, which is slated for 2027 per the preview. Release platforms and exact date are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Kingdom Hearts 4",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
+        "published_at": "2026-12-30T14:00:03.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216600/cb9efcc0c932cb31f32d4f89c0709bcc805798eb/header.jpg?t=1788158325",
+        "steam_appid": 3216600,
+        "steam_url": "https://store.steampowered.com/app/3216600/"
+      },
+      "created_at": "2026-12-30T17:04:59.729Z"
+    },
+    {
+      "id": "1e12f5b9ece7",
+      "category": "hardware",
+      "tldr": "PC Gamer's hardware awards name the Corsair Air 5400 the best PC case of 2026.",
+      "why_it_matters": "Players building or upgrading a PC can treat it as a top-rated case pick for 2026. The summary gives no details on price, size or cooling.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+        "published_at": "2026-12-30T14:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-30T17:05:01.057Z"
+    },
     {
       "id": "979c511056c9",
       "category": "release",
@@ -902,121 +961,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-23T19:03:20.464Z"
-    },
-    {
-      "id": "d3ab16996ba4",
-      "category": "industry",
-      "tldr": "Mortal Shell 2 has sold over one million copies, publisher Playstack has announced.",
-      "why_it_matters": "A sales milestone signals a healthy audience for the Soulslike, so fans of brutal action RPGs may want to check it out. Nothing here changes its price or availability.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Mortal Shell 2",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-        "published_at": "2026-12-23T11:36:40.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
-        "steam_appid": 2584270,
-        "steam_url": "https://store.steampowered.com/app/2584270/"
-      },
-      "created_at": "2026-12-23T19:03:38.996Z"
-    },
-    {
-      "id": "3bb02c8d05ed",
-      "category": "industry",
-      "tldr": "Saber Interactive says it has internally discussed reviving Mass Effect, and its CEO thinks a KOTOR 2 remake is likely.",
-      "why_it_matters": "Nothing is announced yet, so there is nothing to buy or wait for. Watch for a formal reveal before planning around either remake.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars: Knights of the Old Republic 2",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
-        "published_at": "2026-12-23T11:05:24.000Z"
-      },
-      "also_on": [
-        {
-          "outlet": "Eurogamer",
-          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
-        }
-      ],
-      "image": null,
-      "created_at": "2026-12-23T19:03:41.527Z"
-    },
-    {
-      "id": "8a46288a17a4",
-      "category": "release",
-      "tldr": "HARUKA: Beyond the Stars has been delayed to 2027, and a crowdfunding campaign has been announced.",
-      "why_it_matters": "Players wanting this sci-fi action RPG should expect a longer wait. The summary gives no detail on the crowdfunding terms or new platforms, so those are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "HARUKA: Beyond the Stars",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
-        "published_at": "2026-12-23T11:00:14.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425200/8daf7984c4c564bb1dcbcb5947c58e0c9cd83e94/header.jpg?t=1798013062",
-        "steam_appid": 2425200,
-        "steam_url": "https://store.steampowered.com/app/2425200/"
-      },
-      "created_at": "2026-12-24T01:30:40.542Z"
-    },
-    {
-      "id": "d947d618fc4d",
-      "category": "release",
-      "tldr": "Console Archives Raiden DX launches on PlayStation 5 and Switch 2 on December 24.",
-      "why_it_matters": "A classic vertical shooter re-release arrives next day, useful for shooter fans to note. The summary is cut off, so pricing and any extra details remain unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Raiden DX",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24",
-        "published_at": "2026-12-23T10:05:10.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-23T19:03:51.437Z"
-    },
-    {
-      "id": "f651f787df50",
-      "category": "release",
-      "tldr": "The Star Wars KOTOR Remake will not launch day one on Game Pass, and its store page leaked early.",
-      "why_it_matters": "Players wanting it on Game Pass at launch should not expect it. Still unknown is when or whether it arrives on the service later.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Star Wars: Knights of the Old Republic Remake",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-        "published_at": "2026-12-23T09:37:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-23T10:14:12.185Z"
-    },
-    {
-      "id": "b63e20678b14",
-      "category": "release",
-      "tldr": "Arcade Archives Gaiapolis launches on December 24 for PlayStation 5, Xbox Series and Switch 2.",
-      "why_it_matters": "A retro arcade shooter collection release, useful if you enjoy classic-style shooters. The summary is cut off, so full details on price and extras are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Arcade Archives 2 Gaiapolis",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24",
-        "published_at": "2026-12-23T09:05:13.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-24T01:30:41.798Z"
     }
   ]
 }
