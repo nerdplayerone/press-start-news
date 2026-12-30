@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-30T17:05:13.850Z",
+  "generated_at": "2026-12-30T23:41:17.927Z",
   "version": 1,
   "cards": [
+    {
+      "id": "0d005d4a2b5b",
+      "category": "release",
+      "tldr": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks to allow more polish.",
+      "why_it_matters": "Players waiting for the RPG should expect a later launch than planned, with no new date beyond the four-week shift in the available details.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Warhammer 40,000: Dark Heresy",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+        "published_at": "2026-12-30T17:12:50.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1798556536",
+        "steam_appid": 3710600,
+        "steam_url": "https://store.steampowered.com/app/3710600/"
+      },
+      "created_at": "2026-12-30T23:41:10.897Z"
+    },
     {
       "id": "59783bbefcef",
       "category": "release",
@@ -22,6 +43,27 @@
         "steam_url": "https://store.steampowered.com/app/2411200/"
       },
       "created_at": "2026-12-30T17:04:45.260Z"
+    },
+    {
+      "id": "78e12264937e",
+      "category": "release",
+      "tldr": "Sega's Crazy Taxi World Tour is previewed as showing promise, though it still has to deliver on its ambitions.",
+      "why_it_matters": "A hands-on preview suggests the reboot has potential, but its final quality is still unknown. Worth keeping on the watchlist until reviews arrive.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Crazy Taxi World Tour",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
+        "published_at": "2026-12-30T16:00:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2924540/7ccfd3f4ac88238c6719e5e161d57b0524e18bce/header.jpg?t=1794366940",
+        "steam_appid": 2924540,
+        "steam_url": "https://store.steampowered.com/app/2924540/"
+      },
+      "created_at": "2026-12-30T23:41:12.961Z"
     },
     {
       "id": "9c66a250a5a8",
@@ -902,65 +944,6 @@
         "steam_url": "https://store.steampowered.com/app/2963950/"
       },
       "created_at": "2026-12-24T01:30:33.920Z"
-    },
-    {
-      "id": "371789cd5047",
-      "category": "release",
-      "tldr": "Final Fantasy 7 Revelation will let players choose how often AI NPCs offer guidance.",
-      "why_it_matters": "Players who found Chadley's constant interruptions in the Remake trilogy annoying can expect a way to reduce them. Whether the option works well in practice is still unknown.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Final Fantasy 7 Revelation",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-        "published_at": "2026-12-23T20:58:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4354570/e1750093047ef96e99879977810c9b4c774bab68/header.jpg?t=1796385643",
-        "steam_appid": 4354570,
-        "steam_url": "https://store.steampowered.com/app/4354570/"
-      },
-      "created_at": "2026-12-24T01:30:35.584Z"
-    },
-    {
-      "id": "d144c9583be4",
-      "category": "industry",
-      "tldr": "Brotato has suspended Steam Workshop support after malicious AI-made mods appeared.",
-      "why_it_matters": "The suspension is temporary, and future Brotato mods will need developer approval before public release. Players who use mods should expect fewer options for now.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Brotato",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-        "published_at": "2026-12-23T19:48:39.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1797559420",
-        "steam_appid": 1942280,
-        "steam_url": "https://store.steampowered.com/app/1942280/"
-      },
-      "created_at": "2026-12-24T01:30:36.767Z"
-    },
-    {
-      "id": "c1a60e5af283",
-      "category": "industry",
-      "tldr": "PlatinumGames has given an official update on Hideki Kamiya's long-announced Project GG, and the news is negative.",
-      "why_it_matters": "The first update in nearly seven years suggests the project may be cancelled or stalled, so players should not expect it soon. Details of the update are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Project GG",
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-        "published_at": "2026-12-23T17:23:59.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-23T19:03:20.464Z"
     }
   ]
 }
