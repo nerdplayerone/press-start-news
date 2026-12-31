@@ -3424,5 +3424,14 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2411200/be22c58d9f42d3d349198e87b3c192998047b053/header.jpg?t=1794141969",
       "url": "https://store.steampowered.com/app/2411200/"
     }
+  },
+  "thick as thieves": {
+    "at": "2026-12-31T17:16:32.928Z",
+    "match": {
+      "appid": 3341000,
+      "name": "Thick As Thieves",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341000/1bb597a16a8b245b9849e8d14368d99ad46e3e24/header.jpg?t=1797417527",
+      "url": "https://store.steampowered.com/app/3341000/"
+    }
   }
 }

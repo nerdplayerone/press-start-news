@@ -1,7 +1,125 @@
 {
-  "generated_at": "2026-12-31T06:34:26.242Z",
+  "generated_at": "2026-12-31T17:16:32.934Z",
   "version": 1,
   "cards": [
+    {
+      "id": "79dbf15249e8",
+      "category": "industry",
+      "tldr": "Russia has declared Metro developer 4A Games an undesirable organisation.",
+      "why_it_matters": "The designation comes weeks before Metro 2039 releases, so players should watch whether the game's launch or availability is affected in Russia. Further details are still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Metro 2039",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+        "published_at": "2026-12-31T16:57:30.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6998fb70f896b0f155061de0b472a8262bd06ef9/header.jpg?t=1796980775",
+        "steam_appid": 2590240,
+        "steam_url": "https://store.steampowered.com/app/2590240/"
+      },
+      "created_at": "2026-12-31T17:16:11.182Z"
+    },
+    {
+      "id": "677267c0e909",
+      "category": "release",
+      "tldr": "Mega Man: Dual Override is a preview piece asking whether the game marks a lasting return for the series.",
+      "why_it_matters": "Fans of action platformers may want to keep it on their radar, but no release details are given, and it is still unknown whether more Mega Man games will follow.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "Mega Man: Dual Override",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
+        "published_at": "2026-12-31T16:00:38.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4223290/114281b3bfaf6f8d3bdd74b732a265b2bed423fc/header.jpg?t=1797466971",
+        "steam_appid": 4223290,
+        "steam_url": "https://store.steampowered.com/app/4223290/"
+      },
+      "created_at": "2026-12-31T17:16:12.124Z"
+    },
+    {
+      "id": "059d3b5762ac",
+      "category": "release",
+      "tldr": "A cryptic New Year video teases the next chapter of Stalker 2: Heart of Chornobyl.",
+      "why_it_matters": "The teaser points to 2027, so no release date is confirmed yet. Keep an eye out for an official announcement before planning a purchase or wishlist.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+        "published_at": "2026-12-31T15:41:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1797411860",
+        "steam_appid": 1643320,
+        "steam_url": "https://store.steampowered.com/app/1643320/"
+      },
+      "created_at": "2026-12-31T17:16:15.407Z"
+    },
+    {
+      "id": "17a3dfd89a16",
+      "category": "industry",
+      "tldr": "Warren Spector's stealth heist game Thick as Thieves has been released as open source.",
+      "why_it_matters": "With active development over, the code is now public, so fans may see community projects or ports. Players should not expect new content from OtherSide Entertainment.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Thick as Thieves",
+      "source": {
+        "outlet": "Eurogamer",
+        "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+        "published_at": "2026-12-31T14:57:00.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3341000/1bb597a16a8b245b9849e8d14368d99ad46e3e24/header.jpg?t=1797417527",
+        "steam_appid": 3341000,
+        "steam_url": "https://store.steampowered.com/app/3341000/"
+      },
+      "created_at": "2026-12-31T17:16:16.370Z"
+    },
+    {
+      "id": "dbe32544448e",
+      "category": "release",
+      "tldr": "A preview argues that The Duskbloods is FromSoftware's biggest gamble since Sekiro, and a unique Switch 2 title.",
+      "why_it_matters": "A 2027 preview of a unique FromSoftware action game on Switch 2 is worth noting. Release details beyond the preview are still unknown, so it is one to watch.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": "The Duskbloods",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
+        "published_at": "2026-12-31T14:00:42.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-31T17:16:21.357Z"
+    },
+    {
+      "id": "885ce81301fb",
+      "category": "hardware",
+      "tldr": "PC Gamer has published its 2026 hardware awards, highlighting standout PC gaming hardware from a difficult year.",
+      "why_it_matters": "Useful for spotting well-regarded PC parts before buying, though the summary names no specific products, so the individual winners remain unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+        "published_at": "2026-12-31T12:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2026-12-31T17:16:24.616Z"
+    },
     {
       "id": "0d005d4a2b5b",
       "category": "release",
@@ -788,124 +906,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-25T01:24:23.329Z"
-    },
-    {
-      "id": "bcace1609cd0",
-      "category": "release",
-      "tldr": "Report: a remake of The Simpsons Hit & Run is returning, though the style of remake is still unclear.",
-      "why_it_matters": "Fans of the original action game should watch for details on what the remake changes. The exact scope of the update is still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "The Simpsons: Hit & Run",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-        "published_at": "2026-12-24T14:00:44.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4231510/8bd3efe535e928bc8d5bd19bdc44cfe6df36142b/header.jpg?t=1796961703",
-        "steam_appid": 4231510,
-        "steam_url": "https://store.steampowered.com/app/4231510/"
-      },
-      "created_at": "2026-12-24T18:50:13.934Z"
-    },
-    {
-      "id": "172bdbcd060e",
-      "category": "release",
-      "tldr": "Zeverland, a zombie survival sandbox, is set to launch in Early Access on PC via Steam.",
-      "why_it_matters": "Set for February 17, 2027, on Steam. Worth wishlisting if you like survival sandboxes, though details beyond the launch date are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Zeverland",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
-        "published_at": "2026-12-24T13:35:56.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3371050/7ffaeb76a70a95024d9fd1172c878b49cde712fd/header.jpg?t=1798169648",
-        "steam_appid": 3371050,
-        "steam_url": "https://store.steampowered.com/app/3371050/"
-      },
-      "created_at": "2026-12-25T18:46:37.558Z"
-    },
-    {
-      "id": "8f8f50c6d944",
-      "category": "release",
-      "tldr": "A Raiden I, II and DX Collection has been announced, featuring nine versions of the classic shooters.",
-      "why_it_matters": "Shmup fans can add this to their wishlist, though the platforms and release date are not yet confirmed. Details on pricing and timing are still unknown.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": "Raiden I•II•DX Collection",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced",
-        "published_at": "2026-12-24T13:10:19.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-24T18:50:19.843Z"
-    },
-    {
-      "id": "a0f82f25ce7c",
-      "category": "industry",
-      "tldr": "AI-powered malware attacks hit the Steam Workshop page for indie top-down shooter Brotato and the ROM website Vimm's Lair.",
-      "why_it_matters": "If you use the Brotato Steam Workshop or Vimm's Lair, be cautious with downloads from them until the affected pages are confirmed safe. Details of the damage are still unknown.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Brotato",
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-        "published_at": "2026-12-24T12:40:10.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/f98281910016f8924be37cce3d4b119f5223a358/header.jpg?t=1797559420",
-        "steam_appid": 1942280,
-        "steam_url": "https://store.steampowered.com/app/1942280/"
-      },
-      "created_at": "2026-12-24T18:50:26.110Z"
-    },
-    {
-      "id": "72a924601fd7",
-      "category": "industry",
-      "tldr": "Pearl Abyss's CEO has announced a new MMO set in the Desert franchise, following Crimson Desert's success.",
-      "why_it_matters": "Players of Black Desert Online or Crimson Desert may want to watch for details, but no platforms, dates or gameplay have been revealed yet.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": null,
-      "source": {
-        "outlet": "Eurogamer",
-        "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-        "published_at": "2026-12-24T10:00:50.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-24T10:31:42.184Z"
-    },
-    {
-      "id": "5163ca4dc9f8",
-      "category": "release",
-      "tldr": "A second trailer and new screenshots have been released for Shade of the Marionette: The Story of Piyorita.",
-      "why_it_matters": "Only a trailer and screenshots are confirmed so far, with no release details in the summary. Watch for a date or platforms before deciding to wishlist.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Shade of the Marionette: The Story of Piyorita",
-      "source": {
-        "outlet": "Gematsu",
-        "url": "https://www.gematsu.com/2026/12/shade-of-the-marionette-the-story-of-piyorita-second-trailer-screenshots",
-        "published_at": "2026-12-24T08:15:24.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034390/d950b2347a07ed6d0377404df8071226f3b27fd4/header.jpg?t=1794452186",
-        "steam_appid": 5034390,
-        "steam_url": "https://store.steampowered.com/app/5034390/"
-      },
-      "created_at": "2026-12-24T18:50:32.427Z"
     }
   ]
 }
