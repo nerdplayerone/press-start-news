@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-31T23:40:14.505Z",
+  "generated_at": "2027-01-01T07:03:11.647Z",
   "version": 1,
   "cards": [
+    {
+      "id": "f084cbbf0eaa",
+      "category": "industry",
+      "tldr": "The Queen's Domain developers have said they want to make a Resident Evil-style game next.",
+      "why_it_matters": "No title, platform or date is given yet, so there is nothing to wishlist. Action and survival fans should watch for an announcement, as details are still unknown.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+        "published_at": "2026-12-31T20:43:37.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2027-01-01T07:03:08.862Z"
+    },
     {
       "id": "79dbf15249e8",
       "category": "industry",
