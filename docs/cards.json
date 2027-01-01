@@ -1,7 +1,41 @@
 {
-  "generated_at": "2027-01-01T17:31:19.074Z",
+  "generated_at": "2027-01-01T23:46:32.258Z",
   "version": 1,
   "cards": [
+    {
+      "id": "5b9dbb05a1e9",
+      "category": "hardware",
+      "tldr": "PC Gamer previews expected announcements at CES 2027, including next-gen Intel and AMD CPUs and OLED gaming monitors.",
+      "why_it_matters": "Nothing is confirmed yet, so there is no product to buy or wait for. Watch for CPU and monitor launches if you plan a PC upgrade.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+        "published_at": "2027-01-01T18:00:00.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2027-01-01T23:46:29.407Z"
+    },
+    {
+      "id": "fb55c3e39382",
+      "category": "release",
+      "tldr": "Skyblivion, the Oblivion remake, now has a release date and over 30 minutes of new footage.",
+      "why_it_matters": "A fan remake of a major RPG now has a firm date, so players can plan to try it. The footage shows how far development has progressed.",
+      "relevance": 4,
+      "confidence": "high",
+      "game_name": "Skyblivion",
+      "source": {
+        "outlet": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+        "published_at": "2027-01-01T17:50:25.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2027-01-01T23:46:30.973Z"
+    },
     {
       "id": "c307103e75e3",
       "category": "industry",
