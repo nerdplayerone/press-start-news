@@ -1,7 +1,45 @@
 {
-  "generated_at": "2027-01-02T06:34:20.198Z",
+  "generated_at": "2027-01-02T16:21:22.789Z",
   "version": 1,
   "cards": [
+    {
+      "id": "1dce236dfe0e",
+      "category": "release",
+      "tldr": "VGC has published a roundup of big video game releases scheduled for 2027.",
+      "why_it_matters": "Useful for planning wishlists and budgets, but the summary names no specific titles, so the details are still unknown until you check the full list.",
+      "relevance": 3,
+      "confidence": "low",
+      "game_name": null,
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/upcoming-game-release-dates/",
+        "published_at": "2027-01-02T15:33:33.000Z"
+      },
+      "also_on": [],
+      "image": null,
+      "created_at": "2027-01-02T16:21:06.662Z"
+    },
+    {
+      "id": "bad9f02760cd",
+      "category": "industry",
+      "tldr": "Russia has labelled Metro developer 4A Games an undesirable organisation.",
+      "why_it_matters": "Russian players and streamers may face risk for supporting Metro 2039, so anyone in Russia should weigh that before engaging with it. Further detail on enforcement is still unknown.",
+      "relevance": 3,
+      "confidence": "high",
+      "game_name": "Metro 2039",
+      "source": {
+        "outlet": "VGC",
+        "url": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
+        "published_at": "2027-01-02T11:36:35.000Z"
+      },
+      "also_on": [],
+      "image": {
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/6998fb70f896b0f155061de0b472a8262bd06ef9/header.jpg?t=1796980775",
+        "steam_appid": 2590240,
+        "steam_url": "https://store.steampowered.com/app/2590240/"
+      },
+      "created_at": "2027-01-02T16:21:14.130Z"
+    },
     {
       "id": "5b9dbb05a1e9",
       "category": "hardware",
@@ -826,116 +864,6 @@
       "also_on": [],
       "image": null,
       "created_at": "2026-12-26T21:56:53.141Z"
-    },
-    {
-      "id": "0e26789bfc7d",
-      "category": "release",
-      "tldr": "Virtua Fighter Crossroads is previewed as a fresh fighting game ahead of 2027.",
-      "why_it_matters": "Fighting fans should add it to their watchlist. Release details and platforms are not covered in this preview, so wishlisting is premature for now.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Virtua Fighter Crossroads",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-        "published_at": "2026-12-26T16:00:54.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-26T17:42:38.136Z"
-    },
-    {
-      "id": "180b30e4b2e6",
-      "category": "hardware",
-      "tldr": "Razer's Wolverine V4 Pro controller has been reviewed as a strong improvement on the V3 Pro, with extra customisation.",
-      "why_it_matters": "Players who own the V3 Pro may want to weigh the upgrade. The summary gives no price or release details yet, so check availability before buying.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-        "published_at": "2026-12-26T16:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-26T21:56:57.734Z"
-    },
-    {
-      "id": "fe81ece5b522",
-      "category": "release",
-      "tldr": "Fable, the long-delayed game from Playground, is now reportedly due in February.",
-      "why_it_matters": "This is a preview piece asking whether Fable can match Lionhead's classics. Watch for confirmed platforms and a firm date, as the release has slipped many times before.",
-      "relevance": 3,
-      "confidence": "high",
-      "game_name": "Fable",
-      "source": {
-        "outlet": "VGC",
-        "url": "https://www.videogameschronicle.com/features/fable-2027/",
-        "published_at": "2026-12-26T14:00:32.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/d2ffd7e15a91f3e5485601d3d876988ba3a859d7/header.jpg?t=1796847027",
-        "steam_appid": 2769570,
-        "steam_url": "https://store.steampowered.com/app/2769570/"
-      },
-      "created_at": "2026-12-26T21:56:58.722Z"
-    },
-    {
-      "id": "ac8c800cce1f",
-      "category": "hardware",
-      "tldr": "PC Gamer's hardware awards name the Intel Core Ultra 7 270K Plus the best gaming CPU of 2026.",
-      "why_it_matters": "If you are planning a PC upgrade, this processor is the award pick, though the input gives no performance figures or price to compare against rivals.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
-        "published_at": "2026-12-26T14:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-26T17:42:46.942Z"
-    },
-    {
-      "id": "c156a22d1c3e",
-      "category": "hardware",
-      "tldr": "PC Gamer's hardware awards name the Acer Predator Atlas 8 the best gaming handheld of 2026.",
-      "why_it_matters": "Handheld buyers have a recognised pick for 2026, and the summary credits the new Intel handheld chips for the win. Worth a look if you want a portable PC.",
-      "relevance": 4,
-      "confidence": "low",
-      "game_name": null,
-      "source": {
-        "outlet": "PC Gamer",
-        "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
-        "published_at": "2026-12-26T12:00:00.000Z"
-      },
-      "also_on": [],
-      "image": null,
-      "created_at": "2026-12-26T17:42:51.027Z"
-    },
-    {
-      "id": "a323d661875b",
-      "category": "industry",
-      "tldr": "Bulkhead CEO Joe Brammer discusses the studio's move to independence from Tencent, in a year-end interview.",
-      "why_it_matters": "A studio leaving a major publisher can affect future Wardogs plans, though the summary gives no details on what changes. Players may want to watch for announcements.",
-      "relevance": 3,
-      "confidence": "low",
-      "game_name": "Wardogs",
-      "source": {
-        "outlet": "GamesIndustry.biz",
-        "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
-        "published_at": "2026-12-26T11:55:00.000Z"
-      },
-      "also_on": [],
-      "image": {
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1794488577",
-        "steam_appid": 1867240,
-        "steam_url": "https://store.steampowered.com/app/1867240/"
-      },
-      "created_at": "2026-12-26T17:42:53.002Z"
     }
   ]
 }
